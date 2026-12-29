@@ -1,0 +1,5 @@
+# Local source material — not part of the public site
+Adını Feriha Koydum Deep Trivia.pdf
+.DS_Store
+node_modules/
+*.log

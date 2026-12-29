@@ -1,0 +1,11 @@
+{
+  "name": "feriha-trivia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Adını Feriha Koydum · Derin Trivia — 50 soruluk Türkçe bilgi sınavı (GitHub Pages)",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

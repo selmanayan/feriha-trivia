@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selmanayan.github.io/feriha-trivia/sitemap.xml

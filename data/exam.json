@@ -1,0 +1,631 @@
+{
+ "meta": {
+  "title": "Adını Feriha Koydum · Derin Trivia",
+  "total": 50,
+  "perTier": 10,
+  "tiers": 5,
+  "source": "Adını Feriha Koydum Derin Trivia Dosyası",
+  "disclaimer": "Resmî olmayan hayran sınavı. Adını Feriha Koydum (2011–2012) ve Adını Feriha Koydum: Emir’in Yolu (2012) üzerine hazırlanmıştır."
+ },
+ "tiers": [
+  {
+   "id": 1,
+   "name": "Tekrar İzleme Eşiği",
+   "range": "1–10",
+   "blurb": "Açılış on sorusu, genel olay özetlerini devre dışı bırakıp kesin mahalle işaretlerini, erken dönem karakter ipuçlarını, gömülü yan hikâyeleri, sembolik kıyafet detaylarını ve tek izleyişte birbirine karışan bölüme özgü dönüm noktalarını yokluyor."
+  },
+  {
+   "id": 2,
+   "name": "Mikro Olay Örgüsü, Gizli Geçmişler ve Aile Efsaneleri",
+   "range": "11–20",
+   "blurb": "Zorluk burada keskin biçimde artıyor. Bu soruları çözmek için tek sahnede geçen aile itiraflarını, arka planda kalmış ebeveynleri, yöresel mutfak detaylarını, tıbbi kurguyu ve tedirgin edici davranış ayrıntılarını hatırlamak gerekiyor."
+  },
+  {
+   "id": 3,
+   "name": "Kesin Rakamlar, Bina Rehberi, Saat Kayıtları ve Kült Replikler",
+   "range": "21–30",
+   "blurb": "Üçüncü seviyede genel izlenimler tamamen iflas ediyor. Bu on soru; kesin Türk lirası ve dolar tutarlarını, pırlanta kalite derecelerini, daire ve otel oda numaralarını, güvenlik kamerası saatlerini, klinik terimleri ve birebir kült replikleri talep ediyor."
+  },
+  {
+   "id": 4,
+   "name": "Ses Mimarisi, Gerçek Mekânlar, Kadro Değişimleri ve Emir’in Yolu",
+   "range": "31–40",
+   "blurb": "Burada arşiv bölgesine giriliyor: 4. seviye ekran dışı ustalığı ölçüyor. Film müziği albüm künyeleri, ses teorisi verileri, gerçek İstanbul adresleri, ortada sessizce yaşanan oyuncu değişimleri, sanat yönetimi mikro detayları ve Emir’in Yolu’nun kanonu."
+  },
+  {
+   "id": 5,
+   "name": "İmkânsız: Devamlılık Hataları, Yayın Anomalileri, Set Krizleri ve 2026 Hukuk Tarihi",
+   "range": "41–50",
+   "blurb": "Bu son seviye, Adını Feriha Koydum uzmanlığının zirvesi. Bu on engeli ancak yönetmen künyelerini, takvim tuhaflıklarını, kamera arkası röportajlarını, kare kare devamlılık hatalarını, dizinin uluslararası satış geçmişini ve 2026’daki güncel hukuki gelişmeleri inceleyen hayranlar aşabilir."
+  }
+ ],
+ "ranks": [
+  {
+   "min": 0,
+   "max": 9,
+   "level": "Sıradan İzleyici",
+   "title": "Bodrum Katı Ziyaretçisi",
+   "profile": "Diziyi bir kez izledi; merkezdeki aşkları ve büyük ölümleri hatırlıyor ama mikro olay örgüsünün ayrıntılarını kaçırıyor."
+  },
+  {
+   "min": 10,
+   "max": 21,
+   "level": "Sadık Hayran",
+   "title": "Etiler Sakini",
+   "profile": "Diziyi birkaç kez baştan sona izledi; kilit replikleri, yan olayları ve 2. sezonun ana ters köşelerini hatırlıyor."
+  },
+  {
+   "min": 22,
+   "max": 34,
+   "level": "Ansiklopedik Uzman",
+   "title": "Aksoy Apartmanı Yöneticisi",
+   "profile": "Daire numaralarını, kesin TL ve dolar tutarlarını, klinik teşhisleri ve yan karakterlerin aile geçmişini takip ediyor."
+  },
+  {
+   "min": 35,
+   "max": 44,
+   "level": "Arşiv Ustası",
+   "title": "Medyapım Senaryo Süpervisörü",
+   "profile": "Müzik albümü künyelerine, çekim adreslerine, oyuncu değişimlerine, lisanslı şarkılara ve Emir’in Yolu bilgilerine hâkim."
+  },
+  {
+   "min": 45,
+   "max": 50,
+   "level": "Büyük Usta",
+   "title": "AFK Efsanelerinin Veliahtı",
+   "profile": "Devamlılık hatalarını, tek cumartesi yayınını, jeneriğin BPM’ini ve 2026 hukuk tarihini ezbere biliyor."
+  }
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "tier": 1,
+   "text": "Rıza Yılmaz’ın kapıcı olarak çalıştığı Etiler’deki lüks apartmanın tam adı nedir ve girişinin tam karşısında hangi halka açık park yer alır?",
+   "options": [
+    "İlhanlı Apartmanı ve Etiler Kent Parkı",
+    "Sarrafoğlu Apartmanı ve Etiler Çamlık Parkı",
+    "Aksoy Apartmanı ve Etiler Kültür Parkı",
+    "Aksoy Apartmanı ve Etiler Çamlık Parkı"
+   ]
+  },
+  {
+   "id": 2,
+   "tier": 1,
+   "text": "4. bölümde Sanem, Cansu’yu en sevdiği kulüpte geçirilecek bir gece için özel tasarım bir kıyafet alarak şaşırtır. Zehra’nın, Cansu’nun bu kıyafeti giymeyi kesinlikle reddedeceğini hemen söylemesine yol açan görsel özellik tam olarak nedir?",
+   "options": [
+    "Kıyafet mor renkteydi.",
+    "Kıyafet fuşya renkteydi.",
+    "Kıyafet lila renkteydi.",
+    "Kıyafet bordo renkteydi."
+   ]
+  },
+  {
+   "id": 3,
+   "tier": 1,
+   "text": "10. ve 11. bölümlerde Hande, Feriha ile Koray’ı birlikte fotoğraflamaları için paparazziler tutup Emir’in güvenini sarstıktan sonra, Feriha üniversiteden sınıf arkadaşı Günce’yle ilgili hangi sırrı kendi ilişkisinin bedelini ödeyerek saklamıştı?",
+   "options": [
+    "Günce, Emir’den hamile kalmış ve kürtaj olmuştu.",
+    "Günce, Koray’dan hamile kalmış ve kürtaj olmuştu.",
+    "Günce, Koray’dan hamile kalmış; bebeği aldırmamıştı.",
+    "Günce, Levent’ten hamile kalmış ve kürtaj olmuştu."
+   ]
+  },
+  {
+   "id": 4,
+   "tier": 1,
+   "text": "Feriha ile Emir’in 67. bölüm finalindeki ikinci düğünlerinde Feriha, beline geleneksel kırmızı kurdele yerine hangi sıra dışı renkte kuşak takar ve bu kuşağın geleneksel olarak hangi romantik anlamı simgelediği söylenir?",
+   "options": [
+    "Mavi kuşak — sevdiğin kişiye ikinci bir şans vermeyi simgeler.",
+    "Yeşil kuşak — yeniden doğan bir aşkı ve umudu simgeler.",
+    "Turkuaz kuşak — aynı sevdiğin kişiyle ikinci kez evlenmeyi simgeler.",
+    "Mavi kuşak — aynı sevdiğin kişiyle ikinci kez evlenmeyi simgeler."
+   ]
+  },
+  {
+   "id": 5,
+   "tier": 1,
+   "text": "32. bölüm aynı bölüm içinde iki büyük şok yaşatır: Feriha’nın kapıcının kızı olduğu herkes tarafından öğrenilir ve ailenin büyük bir reisi ölür. 32. bölümde hangi karakter ölür ve ölümcül kalp krizini tetikleyen ihanet tam olarak nedir?",
+   "options": [
+    "Ünal Sarrafoğlu — Sanem’i Levent’le yakaladığında.",
+    "Haldun İlhanlı — Sanem’i Levent’le yakaladığında.",
+    "Haldun İlhanlı — Feriha’nın kapıcının kızı olduğunu öğrendiğinde.",
+    "Haldun İlhanlı — Cansu’nun Kuruçeşme’de trafiğe daldığını duyduğunda."
+   ]
+  },
+  {
+   "id": 6,
+   "tier": 1,
+   "text": "Rüya Çelik 59–60. bölümlerde doğum yapar ve bebeğin hastane beşiğine, Emir’in çocuğun babası olduğunu iddia eden kocaman bir “Sarrafoğlu” tabelası asar. DNA testi bebeğin gerçek biyolojik babasının kim olduğunu doğrular? (Hem adını hem de tam mesleğini belirtin.)",
+   "options": [
+    "Savaş — Rüya’nın beslenme koçu",
+    "Serdar — Rüya’nın spor hocası",
+    "Savaş — Rüya’nın spor hocası",
+    "Savaş — Rüya’nın dans hocası"
+   ]
+  },
+  {
+   "id": 7,
+   "tier": 1,
+   "text": "Emir, babasının gece hayatı imparatorluğu Hills’ten bağımsız para kazanmak için bağlarını kopardıktan sonra 64–65. bölümlerde hangi zor durumdaki gece kulübünü canlandırmaya çalışır ve 64. bölümde Ece’nin bedenindeki hangi kalıcı iz Yavuz Sancaktar’ın rahatsızlığını tetikler?",
+   "options": [
+    "Night — Ece’nin bileğindeki Emir dövmesi",
+    "Night — Ece’nin omzundaki Emir dövmesi",
+    "Hills — Ece’nin boynundaki Emir dövmesi",
+    "Night — Ece’nin boynundaki Emir dövmesi"
+   ]
+  },
+  {
+   "id": 8,
+   "tier": 1,
+   "text": "64. bölümün üç sarsıcı ters köşesinden ikisinde, Feriha’nın geniş ev halkı çevresinden iki kişi gün ışığında Emir ile Feriha’nın evinde gizli bir ilişki yaşar, ardından bavullarını toplayıp birlikte taksiyle kaçar. Hangi iki karakter birlikte kaçar?",
+   "options": [
+    "Seher ve Yavuz",
+    "Seher ve Akif",
+    "Gülsüm ve Levent",
+    "Seher ve Veysel"
+   ]
+  },
+  {
+   "id": 9,
+   "tier": 1,
+   "text": "51. bölümde Emir ile Feriha’yı aynı anda iki kriz vurur: Çiftin hiç ayrılmadığını öğrenen Cansu hangi ölümcül eylemi gerçekleştirir ve aynı bölümde Emir’i, Feriha’yla nasıl konuşacağını bilemez hâlde bırakan hangi şaşırtıcı kişisel ihtimal sarsar?",
+   "options": [
+    "Cansu, Feriha’nın yemeğini zehirler; Emir, Aysun’un hastalığının nüksettiğini öğrenir.",
+    "Cansu, Feriha’nın yemeğine ilaç katar; Emir, kısır olabileceğini öğrenir.",
+    "Cansu, Feriha’nın yemeğini zehirler; Emir, baba olma ihtimaliyle sarsılır.",
+    "Cansu, Feriha’nın çantasına uyuşturucu koyar; Emir, baba olma ihtimaliyle sarsılır."
+   ]
+  },
+  {
+   "id": 10,
+   "tier": 1,
+   "text": "44. bölümde Hande’nin bastığı Koray’ın Gülsüm’le acele evliliğinin ardından, 64. bölümdeki boşanma görüşmelerinde Akif ayrılığı maddi bir kazanca çevirmeye çalışırken, Gülsüm’ün saklamak istediği tek mütevazı eşya nedir?",
+   "options": [
+    "Koray’ın ilk hediyesi olan tek bir kolye",
+    "Koray’ın düğünde taktığı tek bir kol düğmesi",
+    "Koray’ın kokusunu taşıyan tek bir yastık",
+    "Koray’ın kokusunu taşıyan tek bir atkı"
+   ]
+  },
+  {
+   "id": 11,
+   "tier": 2,
+   "text": "Rıza ile Zehra’nın 3. bölümde Mehmet’in araba kazası borcunu ödemek için miras kalan köy arazisini satmak üzerine hararetli tartışmasında Zehra, ikizler doğmadan önce yaşanan hangi yıkıcı aile trajedisini açıklar?",
+   "options": [
+    "İki bebeğini kucağına bile almadan toprağa vermişti.",
+    "Dört bebeğini kucağına bile almadan toprağa vermişti.",
+    "Üç bebeğini kucağına bile almadan toprağa vermişti.",
+    "İki oğlunu yoksulluk yüzünden komşuya vermişti."
+   ]
+  },
+  {
+   "id": 12,
+   "tier": 2,
+   "text": "3. bölümde Rıza, köydeki arazi tapusunu krediye teminat olarak göstermek umuduyla bir bankaya gittiğinde, kredi görevlisi neden talebi reddeder? Özellikle, bu tapunun mülkiyetini kaç kardeş paylaşmaktadır?",
+   "options": [
+    "Tapu, yedi kardeş arasında paylaşılan ortak bir miras tapusuydu.",
+    "Tapu, üç kardeş arasında paylaşılan ortak bir miras tapusuydu.",
+    "Tapu, beş kardeş arasında paylaşılan ortak bir miras tapusuydu.",
+    "Tapu, dört kardeş arasında paylaşılan ortak bir miras tapusuydu."
+   ]
+  },
+  {
+   "id": 13,
+   "tier": 2,
+   "text": "3. bölümde Emir’in arabasını hurdaya çevirdiği için Mehmet karakolda sorgulanırken, görevlilerin olayı düşüncesiz bir kaçamak yerine kasten hırsızlık olarak değerlendirmesine yol açan, Mehmet’in üzerinde bulunan hangi somut fiziksel delildir?",
+   "options": [
+    "Emir’in arabasının gazeteden kesilmiş bir ilanı",
+    "Emir’in arabasının fotokopiyle çoğaltılmış ruhsatı",
+    "Emir’in arabası adına düzenlenmiş sigorta poliçesi",
+    "Emir’in arabasının dergiden kesilmiş bir fotoğrafı"
+   ]
+  },
+  {
+   "id": 14,
+   "tier": 2,
+   "text": "16. bölümde Ünal kendisini bir saat beklettikten sonra Aysun Sarrafoğlu ona hangi kesin tıbbi teşhisi, klinik evresiyle birlikte itiraf eder?",
+   "options": [
+    "Rahim ağzı kanseri — 2. evre",
+    "Meme kanseri — 2. evre",
+    "Meme kanseri — 3. evre",
+    "Meme kanseri — 1. evre"
+   ]
+  },
+  {
+   "id": 15,
+   "tier": 2,
+   "text": "Halil’in annesi ile babasının tam adları nedir ve Halil hangi tür dükkânı işletir? (Seher’in “incikler boncuklar” diyerek gezmeye bayıldığı yer.)",
+   "options": [
+    "Annesi Şerife, babası Yunus — kuyumcu dükkânı",
+    "Annesi Şerife, babası Yunus — tuhafiye dükkânı",
+    "Annesi Şerife, babası Hasan — tuhafiye dükkânı",
+    "Annesi Hatice, babası Yunus — tuhafiye dükkânı"
+   ]
+  },
+  {
+   "id": 16,
+   "tier": 2,
+   "text": "42. bölümde Feriha’yı bağlı ve esir tutarken Halil, annesinin ona uyguladığı hangi korkunç çocukluk işkencesini Feriha’ya itiraf eder ve ağzındaki bandı çıkarmayı unuttuğunu fark etmeden önce ona hangi kahvaltılığı pişirir?",
+   "options": [
+    "Eteğine taktığı çuvaldızı etine batırır, ağzına vururdu — yumurtanın kayısı",
+    "Çorabına taktığı örgü şişini etine batırır, ağzına vururdu — yumurtanın kayısı",
+    "Eteğine taktığı yorgan iğnesini etine batırır, ağzına vururdu — yumurtanın kayısı",
+    "Eteğine taktığı yorgan iğnesini etine batırır, ağzına vururdu — sahanda yumurta"
+   ]
+  },
+  {
+   "id": 17,
+   "tier": 2,
+   "text": "Halil 43. bölümde Emir’i de yakalayıp (uyuşturucu iğnelerle etkisiz hâle getirerek ve Feriha’yı gelinliğe zorlayarak) psikozunu tırmandırdığında, işkence amacıyla Emir’in bedeninde hangi malzemeyi eritir?",
+   "options": [
+    "Eritilmiş plastik",
+    "Kaynar reçine",
+    "Eritilmiş kurşun",
+    "Eritilmiş balmumu"
+   ]
+  },
+  {
+   "id": 18,
+   "tier": 2,
+   "text": "27. bölümde Zehra’yı gizlice işe alan genç kadın Sophie Zehra kimdir, anne ve babasından hangi çifte milliyeti miras almıştır ve 34. bölümde neden acı acı “İyiyken Zehra’m, kötüyken Sofi” diyerek sitem eder?",
+   "options": [
+    "Hasan’ın yeğeni; annesi Belçikalı, babası Türk; Hasan ona yalnızca kızgınken “Sofi” der.",
+    "Hasan’ın kızı; annesi Türk, babası Belçikalı; Hasan ona yalnızca kızgınken “Sofi” der.",
+    "Hasan’ın kızı; annesi Belçikalı, babası Türk; Hasan ona yalnızca sevgi gösterirken “Sofi” der.",
+    "Hasan’ın kızı; annesi Belçikalı, babası Türk; Hasan ona yalnızca kızgınken “Sofi” der."
+   ]
+  },
+  {
+   "id": 19,
+   "tier": 2,
+   "text": "27. bölümde Zehra, Sophie’ye yöresel yemeklerden söz ederken aralarında sıra dışı bir geleneksel tatlı da bulunan üç spesiyalitenin adını söyler. Bu üç yemeğin tamamını ve tatlıyı yapmak için Zehra’nın gerekli olduğunu söylediği yakılmış odunun tam türünü yazın.",
+   "options": [
+    "Firikli dolma, içli köfte, kül tatlısı — meşe ağacı",
+    "Firikli dolma, fellah köftesi, kabak tatlısı — meşe ağacı",
+    "Firikli dolma, fellah köftesi, kül tatlısı — çam ağacı",
+    "Firikli dolma, fellah köftesi, kül tatlısı — meşe ağacı"
+   ]
+  },
+  {
+   "id": 20,
+   "tier": 2,
+   "text": "Levent Seymen’in babasının tam adı nedir? (Sanem, 34. bölümde Levent’in diplomalarını alıp işe dönme kararıyla alay ederken bu ismi anar.) Levent’in küçük kardeşi Bülent ise 39. bölümde anneleri Nevbahar’ın ani davranışı karşısında şaşkına dönüp hangi popüler kültür kıyamet göndermesini yapar?",
+   "options": [
+    "Kemal Seymen — Nostradamus kehanetleri",
+    "Kadir Seymen — 2012 Maya takvimi",
+    "Kemal Seymen — 2012 Maya takvimi",
+    "Kemal Seymen — 2012 Nibiru gezegeni"
+   ]
+  },
+  {
+   "id": 21,
+   "tier": 3,
+   "text": "Mehmet’in araba kazası borcuyla ilgili üç kesin Türk lirası rakamını yazın: (a) 3. bölümde Emir’in lüks arabasının belirtilen değeri; (b) Rıza’nın ödemeyi üstlendiği toplam tamir borcu; (c) 34. bölüme gelindiğinde hâlâ ödenmemiş kalan kesin bakiye.",
+   "options": [
+    "(a) 350.000 TL · (b) 70.000 TL · (c) 25.000 TL",
+    "(a) 300.000 TL · (b) 70.000 TL · (c) 35.000 TL",
+    "(a) 300.000 TL · (b) 75.000 TL · (c) 25.000 TL",
+    "(a) 300.000 TL · (b) 70.000 TL · (c) 25.000 TL"
+   ]
+  },
+  {
+   "id": 22,
+   "tier": 3,
+   "text": "Emir’in Feriha için aldığı tektaş nişan yüzüğünün (Mehmet çalıp Seher’e vermişti) dört kesin özelliğini yazın: karat ağırlığı, pırlanta renk kalitesi, dolar cinsinden değeri ve kuyumcunun Aysun’a yüzüğü Emir’in hangi ayda aldığını söylediği takvim ayı.",
+   "options": [
+    "3 karat · G renk kalitesi · 45.000 $ · Haziran",
+    "3 karat · H renk kalitesi · 45.000 $ · Temmuz",
+    "3 karat · H renk kalitesi · 45.000 $ · Haziran",
+    "3 karat · H renk kalitesi · 54.000 $ · Haziran"
+   ]
+  },
+  {
+   "id": 23,
+   "tier": 3,
+   "text": "Feriha ile Cansu’nun Etiler’deki apartmanında numaralandırılmış dört daire için kesin sakin rehberini yeniden kurun: (a) 8 numaralı dairede kim oturur; (b) 40. bölümden önce 10 numaralı dairede kim oturur; (c) 39. bölümde 9 numaralı daireden hangi sakin ayrılır (ve güneye taşınırken hangi yeni mesleğe başlayacaktır); (d) 40. bölümdeki apartman oylamasında 2 numaralı daireye neden ulaşılamaz?",
+   "options": [
+    "(a) 8: Cansu ve Sanem İlhanlı · (b) 10: Emir Sarrafoğlu · (c) 9: Selin Hanım, ekolojik tarım · (d) 2: sakini hastanede",
+    "(a) 8: Cansu ve Sanem İlhanlı · (b) 9: Emir Sarrafoğlu · (c) 10: Selin Hanım, ekolojik tarım · (d) 2: sakini yurt dışında",
+    "(a) 8: Cansu ve Sanem İlhanlı · (b) 10: Emir Sarrafoğlu · (c) 9: Selin Hanım, moda tasarımcılığı · (d) 2: sakini yurt dışında",
+    "(a) 8: Cansu ve Sanem İlhanlı · (b) 10: Emir Sarrafoğlu · (c) 9: Selin Hanım, ekolojik tarım · (d) 2: sakini yurt dışında"
+   ]
+  },
+  {
+   "id": 24,
+   "tier": 3,
+   "text": "40. bölümde Etiler’deki dairesinin anahtarını teslim ettikten sonra Emir bir otele yerleşir. Otel oda numarası tam olarak kaçtır?",
+   "options": [
+    "1026",
+    "1206",
+    "1260",
+    "1216"
+   ]
+  },
+  {
+   "id": 25,
+   "tier": 3,
+   "text": "42. bölümde yılbaşı gecesi Halil’in Feriha’yı kaçırdığı anın MOBESE güvenlik kamerası görüntülerini inceleyen görevliler: (a) görüntülerde kayıtlı kesin saat damgası nedir; (b) polise yalan söyleyen sessiz tanık olarak kamerada teşhis edilen apartman sakini kimdir; (c) Halil’in saklanma evinde oturan kadın, arama emriyle gelen görevlilere hangi kesin bahane hikâyesini anlatır?",
+   "options": [
+    "(a) 24:12 · (b) Cansu İlhanlı · (c) Kocası Irak’ta kamyon şoförü, hasta oğlu yatakta",
+    "(a) 24:21 · (b) Cansu İlhanlı · (c) Kocası Almanya’da işçi, hasta kızı yatakta",
+    "(a) 24:21 · (b) Selin Hanım · (c) Kocası Irak’ta kamyon şoförü, hasta oğlu yatakta",
+    "(a) 24:21 · (b) Cansu İlhanlı · (c) Kocası Irak’ta kamyon şoförü, hasta oğlu yatakta"
+   ]
+  },
+  {
+   "id": 26,
+   "tier": 3,
+   "text": "Cansu İlhanlı hakkında iki aşırı özgül detayı yanıtlayın: (a) 11. bölümde Koray ile Cansu çevrimiçi ortamda anonim sohbete başladığında, okulla ilgili soruları savuşturmak için diyalogda açıkça hangi klasik internet sohbet kısaltması kullanılır; (b) 27. bölümde Cansu Kuruçeşme’de bir kulübün yakınında trafiğe dalıp beyin MR’ı temiz çıktığında, doktorlar Haldun’a hangi kesin psikiyatrik teşhisle ilişkili bir durumdan söz eder?",
+   "options": [
+    "(a) ASL · (b) Bipolar bozuklukla ilişkili bir teşhis",
+    "(a) AFK · (b) Histrionik kişilik bozukluğuyla ilişkili bir teşhis",
+    "(a) LOL · (b) Borderline kişilik bozukluğuyla ilişkili bir teşhis",
+    "(a) ASL · (b) Borderline kişilik bozukluğuyla ilişkili bir teşhis"
+   ]
+  },
+  {
+   "id": 27,
+   "tier": 3,
+   "text": "İki aşırı özgül üniversite detayını yanıtlayın: (a) 16. bölümde Emir ile Feriha’yı eşleştiren İşletme Kulübü dönem projesinin tam içeriği ve hiyerarşik yapısı nedir; (b) 33–34. bölümlerde İlker şikâyetçi olmadığı hâlde Emir’in üniversiteden uzaklaştırma almasına yol açan, Emir’in İlker’e verdiği yüz yaralanması tam olarak nedir?",
+   "options": [
+    "(a) Birinci sınıflar üst sınıflarla eşleşip gerçek bir kafeyi eşit ortaklıkla yönetti · (b) Burnunu kırdı",
+    "(a) Üst sınıflar birinci sınıflarla eşleşip hayalî bir şirketi üst-ast hiyerarşisiyle yönetti · (b) Çenesini kırdı",
+    "(a) Üst sınıflar birinci sınıflarla eşleşip hayalî bir şirketi üst-ast hiyerarşisiyle yönetti · (b) Kolunu kırdı",
+    "(a) Üst sınıflar birinci sınıflarla eşleşip hayalî bir şirketi üst-ast hiyerarşisiyle yönetti · (b) Burnunu kırdı"
+   ]
+  },
+  {
+   "id": 28,
+   "tier": 3,
+   "text": "59–60. bölümlerde Mehmet’in kapıda güvenlik görevlisi olarak çalıştığı ve Emir’in maskesinin ardındaki Feriha’yı tanıyamadığı şifreli maskeli partinin tam sloganı neydi ve 64. bölümde Emir, Aysun’u Ünal’ı öpmek üzereyken yakaladığında Aysun uzun süredir sakladığı hangi kişisel sırrı ağzından kaçırır?",
+   "options": [
+    "Slogan: “Gerçek yüzünü göster” · Aysun, ikinci kocasından çoktan boşanmış olduğunu itiraf etti.",
+    "Slogan: “Gerçek yüzünü göster” · Aysun, Ünal’la evlenmek için ikinci kocasını terk ettiğini itiraf etti.",
+    "Slogan: “Gerçek yüzünü göster” · Aysun, Ünal’la gizlice nişanlandığını itiraf etti.",
+    "Slogan: “Yüzündeki maskeyi çıkar” · Aysun, ikinci kocasından çoktan boşanmış olduğunu itiraf etti."
+   ]
+  },
+  {
+   "id": 29,
+   "tier": 3,
+   "text": "7. bölümde Rıza gece vardiyalarında taksi şoförlüğü yapmaya başlar (“emanet para”yı vermeyi reddederken soyulur). Ortaköy’e bir yolculuk için söylenen kesin ücret nedir ve taksi vardiyası Mehmet’in borcuna aylık hangi kazanç aralığıyla katkı sağlar?",
+   "options": [
+    "Yaklaşık 15 TL · ayda 1.000–1.500 TL",
+    "Yaklaşık 10 TL · ayda 1.500–2.000 TL",
+    "Yaklaşık 20 TL · ayda 1.000–1.500 TL",
+    "Yaklaşık 10 TL · ayda 1.000–1.500 TL"
+   ]
+  },
+  {
+   "id": 30,
+   "tier": 3,
+   "text": "Üç kült repliğin tamamı için konuşanı, muhatabını ve sahne bağlamını belirleyin: (a) “Kelebekleri çok severim, Allah’ın güzel mahlukları”; (b) “Sen değil saçını boyatmak, elinde benim fotoğrafımla estetik bile yaptırsan ben olamazsın”; (c) “Bir de bayıl istiyorsan Feriha” (c repliği için tam bölüm numarasını da yazın).",
+   "options": [
+    "(a) Halil → Seher (kelebekli toka) · (b) Hande → Gülsüm (saç boyatma) · (c) Emir → Feriha, 34. bölüm",
+    "(a) Halil → Feriha (kelebekli toka) · (b) Hande → Gülsüm (saç boyatma) · (c) Emir → Feriha, 41. bölüm",
+    "(a) Halil → Feriha (kelebekli toka) · (b) Hande → Gülsüm (saç boyatma) · (c) Emir → Feriha, 34. bölüm",
+    "(a) Halil → Feriha (kelebekli toka) · (b) Hande → Gülsüm (nişan yüzüğü) · (c) Emir → Feriha, 34. bölüm"
+   ]
+  },
+  {
+   "id": 31,
+   "tier": 4,
+   "text": "2012’de ADA Müzik tarafından yayımlanan ve 39. Altın Kelebek Ödülleri’nde En İyi Dizi Müziği ödülünü kazanan resmî Adını Feriha Koydum (Orijinal Film Müziği) albümünün ana bestecileri Nail Yurtsever ve Cem Tuncer’di. Albümde tam olarak kaç parça yer alır ve 3. parça (Kader) ile 4. parçada (Esaretin Böylesi) adı geçen iki dış besteci kimlerdir?",
+   "options": [
+    "36 parça · Turhan Yapıştıran (Kader) ve Deniz Aksoy (Esaretin Böylesi)",
+    "38 parça · Turhan Yapıştıran (Esaretin Böylesi) ve Deniz Aksoy (Kader)",
+    "38 parça · Turhan Yapıştıran (Kader) ve Deniz Aksoy (Esaretin Böylesi)",
+    "38 parça · Ozan Doğulu (Kader) ve Deniz Aksoy (Esaretin Böylesi)"
+   ]
+  },
+  {
+   "id": 32,
+   "tier": 4,
+   "text": "İmza vokal parçası Beni Unutma’nın hem vokalistini hem söz yazarını yazın; ayrıca açılış jeneriğinin (Adını Feriha Koydum Jenerik) müzik tonunu ve temposunu (BPM) belirtin.",
+   "options": [
+    "Eylem Aktaş · Günay Çoban · Si minör, 68 BPM",
+    "Eylem Aktaş · Günay Çoban · La minör, 68 BPM",
+    "Eylem Aktaş · Günay Çoban · Si minör, 86 BPM",
+    "Eylem Aktaş · Yıldız Tilbe · Si minör, 68 BPM"
+   ]
+  },
+  {
+   "id": 33,
+   "tier": 4,
+   "text": "Şu dört lisanslı Türkçe pop/rock şarkısını dizide kullanıldığı kesin bölümle eşleştirin: (a) Teoman – Uçurtmalar; (b) Model – Değmesin Ellerimiz; (c) Günseli Deniz – Kalp Ağrısı (Sezen Aksu imzalı); (d) Sezen Aksu – Dua.",
+   "options": [
+    "(a) 12. bölüm · (b) 4. bölüm · (c) 53. bölüm · (d) 67. final / 68. gala",
+    "(a) 4. bölüm · (b) 12. bölüm · (c) 53. bölüm · (d) 66. final / 67. gala",
+    "(a) 4. bölüm · (b) 12. bölüm · (c) 52. bölüm · (d) 67. final / 68. gala",
+    "(a) 4. bölüm · (b) 12. bölüm · (c) 53. bölüm · (d) 67. final / 68. gala"
+   ]
+  },
+  {
+   "id": 34,
+   "tier": 4,
+   "text": "İstanbul’daki iki gerçek özel üniversite, Feriha ile Emir’in üniversitesi için kampüs olarak kullanıldı. İlk bölümlerde önce hangi üniversite kullanıldı, sonrasında kalıcı çekim kampüsü hangisi oldu? (Her iki üniversitenin adını ve İstanbul’daki ilçelerini yazın.)",
+   "options": [
+    "Önce İstanbul Bilgi Üniversitesi (Eyüp) · kalıcı olarak Beykent Üniversitesi (Sarıyer)",
+    "Önce Beykent Üniversitesi (Sarıyer) · kalıcı olarak İstanbul Bilgi Üniversitesi (Eyüp)",
+    "Önce İstanbul Bilgi Üniversitesi (Şişli) · kalıcı olarak Beykent Üniversitesi (Sarıyer)",
+    "Önce Kadir Has Üniversitesi (Fatih) · kalıcı olarak Beykent Üniversitesi (Sarıyer)"
+   ]
+  },
+  {
+   "id": 35,
+   "tier": 4,
+   "text": "Dizide tekrar eden dört mekânın çekildiği gerçek yerleri (ilçe/il bilgileriyle) belirleyin: (a) Haldun’un ilk oteli (Feriha’nın garsonluk yaptığı ve Hande’nin doğum günü partisini verdiği yer); (b) Ünal’ın ilk bölümlerdeki “Hills” gece kulübü; (c) Hande’nin ailesinin kır evi/çiftliği; (d) “Emir ile Feriha’nın bankı”nın bulunduğu, İstanbul ili dışındaki hastane.",
+   "options": [
+    "(a) A’jia Hotel (Kuruçeşme/Beşiktaş) · (b) 8th Hill (Kanlıca/Beykoz) · (c) Kozanoğlu Çiftliği (Beykoz) · (d) Anadolu Sağlık Merkezi (Gebze/Kocaeli)",
+    "(a) A’jia Hotel (Kanlıca/Beykoz) · (b) 8th Hill (Kuruçeşme/Beşiktaş) · (c) Kozanoğlu Çiftliği (Şile/İstanbul) · (d) Anadolu Sağlık Merkezi (Gebze/Kocaeli)",
+    "(a) A’jia Hotel (Kanlıca/Beykoz) · (b) 8th Hill (Kuruçeşme/Beşiktaş) · (c) Kozanoğlu Çiftliği (Beykoz) · (d) Anadolu Sağlık Merkezi (Gebze/Kocaeli)",
+    "(a) A’jia Hotel (Kanlıca/Beykoz) · (b) Reina (Kuruçeşme/Beşiktaş) · (c) Kozanoğlu Çiftliği (Beykoz) · (d) Anadolu Sağlık Merkezi (Gebze/Kocaeli)"
+   ]
+  },
+  {
+   "id": 36,
+   "tier": 4,
+   "text": "Orijinal 67 bölüm boyunca üç tekrar eden karakter yeni oyuncularla değiştirildi. Bu üç karakterin adını, hem önceki hem de sonraki oyuncusuyla birlikte yazın.",
+   "options": [
+    "Ünal Sarrafoğlu: Eray Özbal → Murat Onuk · Gülsüm: Türkü Turan → Pelin Ermiş · Tülin Atabeyli: Ebru Unurtan → Çiğdem İrtem",
+    "Ünal Sarrafoğlu: Eray Özbal → Murat Onuk · Gülsüm: Türkü Turan → Çiğdem İrtem · Tülin Atabeyli: Ebru Unurtan → Pelin Ermiş",
+    "Ünal Sarrafoğlu: Murat Onuk → Eray Özbal · Gülsüm: Türkü Turan → Pelin Ermiş · Tülin Atabeyli: Ebru Unurtan → Çiğdem İrtem",
+    "Ünal Sarrafoğlu: Eray Özbal → Murat Onuk · Gülsüm: Pelin Ermiş → Türkü Turan · Tülin Atabeyli: Ebru Unurtan → Çiğdem İrtem"
+   ]
+  },
+  {
+   "id": 37,
+   "tier": 4,
+   "text": "Kamera arkasına dair iki kadro bilgisini yanıtlayın: (a) Pis Yedili’de Günçiçek “Cimbom” Seymen rolüyle başrole yükselecek hangi geleceğin Türk TV yıldızı, Deniz adlı bir karakterle konuk oyuncu olarak yer aldı; (b) Lara Atabeyli’yi canlandıran hangi kadrolu oyuncu, dizinin iki senaristinden birinin öz kızıdır? (Hem oyuncunun hem senaristin adını yazın.)",
+   "options": [
+    "(a) Eda Ece · (b) Feyza Civelek ve Tomris Giritlioğlu",
+    "(a) Eda Ece · (b) Feyza Civelek ve Melis Civelek",
+    "(a) Bensu Soral · (b) Feyza Civelek ve Melis Civelek",
+    "(a) Hande Erçel · (b) Feyza Civelek ve Melis Civelek"
+   ]
+  },
+  {
+   "id": 38,
+   "tier": 4,
+   "text": "67. bölümdeki düğün çekimlerinin ardından 13 bölümlük devam serisi Adını Feriha Koydum: Emir’in Yolu (68–80. bölümler) başladığında Feriha’nın katili resmî olarak kimdir? 68. bölüm galasında ayrıca şu beş şaşırtıcı gelişme yaşanır: (a) Mehmet hangi ülkeye yerleşti; (b) Gülsüm’ün yeni mesleği, bulunduğu bölge ve Kaan’ın velayeti ne oldu; (c) Rıza’nın İstanbul’a getirdiği köylü kızın adı ve Feriha’yla yakınlığı nedir; (d) Feriha’nın mezarının hemen yanında kimin babasının mezarı bulunur; (e) Zehra’yla ilgili tuhaf eksiklik nedir?",
+   "options": [
+    "Katil: Ece · (a) Türkmenistan · (b) Doğu Anadolu’da öğretmen, Kaan Koray’da · (c) Sütkardeşi Zülal · (d) Yavuz’un babası · (e) Zehra için mezar gösterilmedi",
+    "Katil: Halil · (a) Türkmenistan · (b) Batı Anadolu’da öğretmen, Kaan Koray’da · (c) Sütkardeşi Zülal · (d) Yavuz’un babası · (e) Zehra için mezar gösterilmedi",
+    "Katil: Halil · (a) Azerbaycan · (b) Doğu Anadolu’da öğretmen, Kaan Koray’da · (c) Sütkardeşi Zülal · (d) Yavuz’un babası · (e) Zehra için mezar gösterilmedi",
+    "Katil: Halil · (a) Türkmenistan · (b) Doğu Anadolu’da öğretmen, Kaan Koray’da · (c) Sütkardeşi Zülal · (d) Yavuz’un babası · (e) Zehra için mezar gösterilmedi"
+   ]
+  },
+  {
+   "id": 39,
+   "tier": 4,
+   "text": "Emir’in Yolu’na geçişteki zaman atlaması nedeniyle iki genç erkek karakter, Ömer Yılmaz ve Emir’in küçük kardeşi Can, daha yaşlı oyuncularla değiştirildi. Hem 1–2. sezonlardaki orijinal oyuncuların hem de Emir’in Yolu’ndaki yeni oyuncuların adlarını yazın.",
+   "options": [
+    "Ömer: Kaan Olcay → Onur Kaya · Can: Artun Çağlar → Doruk Özdemir",
+    "Ömer: Onur Kaya → Artun Çağlar · Can: Doruk Özdemir → Kaan Olcay",
+    "Ömer: Artun Çağlar → Onur Kaya · Can: Kaan Olcay → Doruk Özdemir",
+    "Ömer: Artun Çağlar → Doruk Özdemir · Can: Kaan Olcay → Onur Kaya"
+   ]
+  },
+  {
+   "id": 40,
+   "tier": 4,
+   "text": "Sanat yönetimi analistleri, Yılmazların bodrum katındaki dairesine yoksulluk ile özlem arasındaki gerilimi yansıtan belirli mikro detaylar yerleştirdi. Ailenin yemek masası ve Feriha’nın odasındaki dört imza detayı belirleyin: yemek sandalyelerinde dikkat çeken nedir, Ömer aile yemeklerinde neyin üzerinde oturur, Feriha ne tür bir gardırop kullanır ve kızının küçücük odasında ne gibi abartılı bir lüks eşya durur?",
+   "options": [
+    "Herkes farklı, uyumsuz sandalyede · Ömer taburede · Feriha bez dolapta · gümüş işlemeli boy aynası",
+    "Herkes aynı takım sandalyede · Ömer taburede · Feriha bez dolapta · altın varaklı dev boy aynası",
+    "Herkes farklı, uyumsuz sandalyede · Ömer taburede · Feriha bez dolapta · altın varaklı dev boy aynası",
+    "Herkes farklı, uyumsuz sandalyede · Ömer ahşap bir kasada · Feriha bez dolapta · altın varaklı dev boy aynası"
+   ]
+  },
+  {
+   "id": 41,
+   "tier": 5,
+   "text": "Pek çok süper hayran bilir ki 1. sezonu Merve Girgin, 2. sezonu Barış Yöş yönetti. Ancak orijinal 67 bölümlük seride yalnızca iki bölümün yönetmenliğini üstlenen üçüncü bir isim de vardı. Bu üçüncü yönetmen kimdir ve tam olarak hangi iki bölümü yönetti?",
+   "options": [
+    "Cem Karcı — 25 ve 26. bölümler",
+    "Tolga Kutluay — 26 ve 27. bölümler",
+    "Tolga Kutluay — 25 ve 26. bölümler",
+    "Tolga Kutluay — 24 ve 25. bölümler"
+   ]
+  },
+  {
+   "id": 42,
+   "tier": 5,
+   "text": "Adını Feriha Koydum, 67 bölümlük Show TV serüveni boyunca Cuma 20.00 kuşağına demir atmıştı; tek istisna Cumartesi yayınlanan bir bölümdü. O tek cumartesi yayınının tam bölüm numarasını ve kesin takvim tarihini belirleyin.",
+   "options": [
+    "52. bölüm — 17 Mart 2012, Cumartesi",
+    "51. bölüm — 17 Mart 2012, Cumartesi",
+    "52. bölüm — 24 Mart 2012, Cumartesi",
+    "52. bölüm — 10 Mart 2012, Cumartesi"
+   ]
+  },
+  {
+   "id": 43,
+   "tier": 5,
+   "text": "Dizinin geçiş dönemine ait üç kesin sektör verisini yazın: (a) 67. bölüm sezon finalinin kesin ulusal reyting oranı; (b) 13 bölümlük Emir’in Yolu serüveninin kesin başlangıç ve bitiş tarihleri; (c) Hazal Kaya’nın iki sezonluk sözleşmesi dolduktan sonra Adını Feriha Koydum’dan ayrılıp başrolünde oynamak için geçtiği ATV tarihî dizisinin tam adı ve canlandırdığı karakter.",
+   "options": [
+    "(a) 7,95 · (b) 7 Eylül – 23 Kasım 2012 · (c) Son Yaz - Balkanlar 1912, Emine",
+    "(a) 7,95 · (b) 7 Eylül – 30 Kasım 2012 · (c) Bir Zamanlar Osmanlı: Kıyam, Emine",
+    "(a) 9,57 · (b) 7 Eylül – 30 Kasım 2012 · (c) Son Yaz - Balkanlar 1912, Emine",
+    "(a) 7,95 · (b) 7 Eylül – 30 Kasım 2012 · (c) Son Yaz - Balkanlar 1912, Emine"
+   ]
+  },
+  {
+   "id": 44,
+   "tier": 5,
+   "text": "Çağatay Ulusoy, Best Model of Turkey yarışmasını hangi kesin tarihte kazandı ve aynı gece Adını Feriha Koydum’un başrol teklifini aldı? Ayrıca arkadaşları onu yarışmaya girmeye ikna etmeden önce, koç olma hayaliyle 7 yıl boyunca hangi lisanslı sporu yapmıştı?",
+   "options": [
+    "15 Ekim 2010 — 7 yıl lisanslı voleybol",
+    "15 Ekim 2011 — 7 yıl lisanslı basketbol",
+    "15 Eylül 2010 — 7 yıl lisanslı basketbol",
+    "15 Ekim 2010 — 7 yıl lisanslı basketbol"
+   ]
+  },
+  {
+   "id": 45,
+   "tier": 5,
+   "text": "Hazal Kaya ile Çağatay Ulusoy arasındaki boy farkını ortak planlarda görsel olarak azaltmak için ekip Hazal Kaya’ya hangi fiziksel nesnenin üzerine çıkartıyordu ve iki başrol için belgelenen kesin boylar (santimetre/metre) nedir?",
+   "options": [
+    "Ahşap takoz · Hazal Kaya 1,62 m, Çağatay Ulusoy 1,84 m",
+    "Ahşap takoz · Hazal Kaya 1,58 m, Çağatay Ulusoy 1,84 m",
+    "Ahşap takoz · Hazal Kaya 1,58 m, Çağatay Ulusoy 1,88 m",
+    "Lastik platform · Hazal Kaya 1,58 m, Çağatay Ulusoy 1,84 m"
+   ]
+  },
+  {
+   "id": 46,
+   "tier": 5,
+   "text": "2. sezonun kamera arkasında yaşanan iki tarihî krizi yanıtlayın: (a) iki kadın oyuncuya 2. sezon sırasında gerçek hayatta meme kanseri teşhisi konduğunda prodüksiyon her bir oyuncunun çalışma programını ve görünümünü nasıl farklı biçimlerde yönetti; (b) hangi yardımcı oyuncu, Hazal Kaya’yı senaryodaki bekaret kontrolü sahnesini çekmeyi reddettiği için kamuoyu önünde eleştirdi, Hazal’ın annesinin kurucu ortağı olduğu hangi kadın sığınağı vakfını gerekçe gösterdi ve Hazal’ın senaryoya dayalı asıl itirazı neydi?",
+   "options": [
+    "(a) Vahide Perçin tedavi için ayrıldı (Zehra köye gitti), Deniz Uğur perukla döndü · (b) Ayşegül Çıdamlı Mor Çatı’yı gösterdi; Kaya, senaryonun travmayı işlemeyip Feriha’yı hemen sevgilisine göndermesini eleştirdi",
+    "(a) Vahide Perçin tedavi için ayrıldı (Zehra köye gitti), Deniz Uğur perukla döndü · (b) Ayşegül Çıdamlı Mor Çatı’yı gösterdi; Kaya, senaryoda Feriha’nın hamile bırakılmasını sakıncalı buldu",
+    "(a) Vahide Perçin perukla döndü, Deniz Uğur tedavi için ayrıldı (Zehra köye gitti) · (b) Ayşegül Çıdamlı Mor Çatı’yı gösterdi; Kaya, senaryonun travmayı işlemeyip Feriha’yı hemen sevgilisine göndermesini eleştirdi",
+    "(a) Vahide Perçin tedavi için ayrıldı (Zehra köye gitti), Deniz Uğur perukla döndü · (b) Ayşegül Çıdamlı Uçan Süpürge’yi gösterdi; Kaya, senaryonun travmayı işlemeyip Feriha’yı hemen sevgilisine göndermesini eleştirdi"
+   ]
+  },
+  {
+   "id": 47,
+   "tier": 5,
+   "text": "Devamlılık Hataları (Eşyalar ve Kameralar): Keskin gözlü izleyicilerin yakaladığı iki efsanevi teknik hatayı belirleyin: (a) Feriha ile Cansu ekranda hangi imkânsız resmî belge hatasını paylaşır; (b) 1. sezon finalinde (24. bölüm) Hande ile Koray arasındaki yakınlaşma sahnesinde hangi prodüksiyon ekipmanı kadraja girer ve bunu hangi görsel mekanizma üzerinden yapar?",
+   "options": [
+    "(a) Feriha ile Cansu’nun aynı T.C. kimlik numarası · (b) Stüdyo kamerası, yatak odası aynasının yansımasından kadraja girer",
+    "(a) Feriha ile Cansu’nun aynı doğum tarihi ve ana adı · (b) Stüdyo kamerası, yatak odası aynasının yansımasından kadraja girer",
+    "(a) Feriha ile Cansu’nun aynı T.C. kimlik numarası · (b) Stüdyo kamerası, kapı aralığından doğrudan kadraja girer",
+    "(a) Feriha ile Cansu’nun aynı T.C. kimlik numarası · (b) Boom mikrofon, yatak odası aynasının yansımasından kadraja girer"
+   ]
+  },
+  {
+   "id": 48,
+   "tier": 5,
+   "text": "Devamlılık Hataları (Kaybolan Yaralar ve Ani Bakım): 2. sezondaki üç ünlü yüz devamlılığı hatasını belirleyin: (a) 41. bölümde (30 Aralık 2011) Emir’in kaş yarasına ardışık üç sahnede ne olur; (b) Koray’ın düğün salonunun içi ile hemen dışı arasında Emir’in bakımında hangi ani değişim yaşanır; (c) 46. bölümde Mehmet’in dayağından kalan Feriha’nın yüz yaralarına, yaşlı bir çift ve kartopu savaşının geçtiği ardışık üç sahnede ne olur?",
+   "options": [
+    "(a) 41: Kaş yarası dışarıda kaybolur, evde geri gelir · (b) Düğün: İçeride tıraşlı, dışarıda sakallı · (c) 46: Feriha’nın yaraları kartopu savaşında kaybolur, sonra geri gelir",
+    "(a) 41: Kaş yarası dışarıda kaybolur, evde geri gelir · (b) Düğün: İçeride sakallı, dışarıda tıraşlı · (c) 46: Feriha’nın yaraları kartopu savaşında kaybolur, sonra geri gelir",
+    "(a) 41: Kaş yarası içeride kaybolur, dışarıda geri gelir · (b) Düğün: İçeride sakallı, dışarıda tıraşlı · (c) 46: Feriha’nın yaraları kartopu savaşında kaybolur, sonra geri gelir",
+    "(a) 41: Kaş yarası dışarıda kaybolur, evde geri gelir · (b) Düğün: İçeride sakallı, dışarıda tıraşlı · (c) 46: Feriha’nın yaraları kartopu savaşı boyunca belirginleşir, sonra kaybolur"
+   ]
+  },
+  {
+   "id": 49,
+   "tier": 5,
+   "text": "Küresel televizyon dağıtımında: (a) Adını Feriha Koydum, 70’ten fazla ülkeye satılmak üzere toplam kaç uluslararası bölüme yeniden kurgulandı; (b) 15 Eylül 2015’te Zee Zindagi TV’de hangi tarihî televizyon ilkini gerçekleştirdi; (c) dizi Bulgaristan, Litvanya ve Çekya’da tamamen değiştirilmiş hangi yerelleştirilmiş adlarla yayınlandı?",
+   "options": [
+    "(a) 147 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
+    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
+    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk dönem dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
+    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné osudy"
+   ]
+  },
+  {
+   "id": 50,
+   "tier": 5,
+   "text": "2026’nın Son Patronu: Şubat 2026’da Medyapım’a karşı Adını Feriha Koydum hakkında 14 yıldır süren telif davası, dizinin senaryosuyla ünlü bir Türk romanı arasında benzerlik bulunduğu gerekçesiyle sonuçlandı. Dört ayrıntının tamamını yazın: (a) davayı ilk açan iki aile üyesiyle birlikte deneyimli yazar kimdir; (b) romanın tam adı nedir; (c) kararın ardından yazarı şahsen ziyaret eden üç yapım/senaryo ismi kimlerdir; (d) uzlaşmanın parçası olarak Medyapım hangi 10 yıllık hayırsever sponsorluğu üstlendi?",
+   "options": [
+    "(a) Gülten Dayıoğlu — oğlu Murat ve eşi Cevdet Dayıoğlu · (b) Fadiş · (c) Fatih Aksoy, Melis Civelek, Murat Saygı · (d) Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıllık ana sponsorluk",
+    "(a) Gülten Dayıoğlu — oğlu Murat ve eşi Cevdet Dayıoğlu · (b) Yeşil Kiraz · (c) Fatih Aksoy, Melis Civelek, Murat Saygı · (d) Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıllık ana sponsorluk",
+    "(a) Gülten Dayıoğlu — oğlu Murat ve eşi Cevdet Dayıoğlu · (b) Yeşil Kiraz · (c) Fatih Aksoy, Melis Civelek, Murat Saygı · (d) Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 5 yıllık ana sponsorluk",
+    "(a) Gülten Dayıoğlu — oğlu Murat ve yeğeni Cevdet Dayıoğlu · (b) Yeşil Kiraz · (c) Fatih Aksoy, Melis Civelek, Murat Saygı · (d) Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıllık ana sponsorluk"
+   ]
+  }
+ ]
+}
