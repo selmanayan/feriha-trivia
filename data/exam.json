@@ -30,13 +30,13 @@
    "id": 4,
    "name": "Ses Mimarisi, Gerçek Mekânlar, Kadro Değişimleri ve Emir’in Yolu",
    "range": "31–40",
-   "blurb": "Burada arşiv bölgesine giriliyor: 4. seviye ekran dışı ustalığı ölçüyor. Film müziği albüm künyeleri, ses teorisi verileri, gerçek İstanbul adresleri, ortada sessizce yaşanan oyuncu değişimleri, sanat yönetimi mikro detayları ve Emir’in Yolu’nun kanonu."
+   "blurb": "Burada arşiv bölgesine giriliyor: 4. seviye ekran dışı ustalığı ölçüyor. Film müziği albüm künyeleri, lisanslı dizi şarkıları, gerçek İstanbul adresleri, ortada sessizce yaşanan oyuncu değişimleri, sanat yönetimi mikro detayları ve Emir’in Yolu’nun kanonu."
   },
   {
    "id": 5,
    "name": "İmkânsız: Devamlılık Hataları, Yayın Anomalileri, Set Krizleri ve 2026 Hukuk Tarihi",
    "range": "41–50",
-   "blurb": "Bu son seviye, Adını Feriha Koydum uzmanlığının zirvesi. Bu on engeli ancak yönetmen künyelerini, takvim tuhaflıklarını, kamera arkası röportajlarını, kare kare devamlılık hatalarını, dizinin uluslararası satış geçmişini ve 2026’daki güncel hukuki gelişmeleri inceleyen hayranlar aşabilir."
+   "blurb": "Bu son seviye, Adını Feriha Koydum uzmanlığının zirvesi. Bu on engeli ancak yönetmen künyelerini, yayın verilerini, kamera arkası röportajlarını, kare kare devamlılık hatalarını, Emir’in Yolu’nun karanlık hikâye detaylarını, dizinin uluslararası satış geçmişini ve 2026’daki güncel hukuki gelişmeleri inceleyen hayranlar aşabilir."
   }
  ],
  "ranks": [
@@ -73,7 +73,7 @@
    "max": 50,
    "level": "Büyük Usta",
    "title": "AFK Efsanelerinin Veliahtı",
-   "profile": "Devamlılık hatalarını, tek cumartesi yayınını, jeneriğin BPM’ini ve 2026 hukuk tarihini ezbere biliyor."
+   "profile": "Devamlılık hatalarını, Emir’in Yolu’nun kadro ve hikâye detaylarını, set krizlerini ve 2026 hukuk tarihini ezbere biliyor."
   }
  ],
  "questions": [
@@ -531,12 +531,12 @@
   {
    "id": 42,
    "tier": 5,
-   "text": "Adını Feriha Koydum, 67 bölümlük Show TV serüveni boyunca Cuma 20.00 kuşağına demir atmıştı; tek istisna Cumartesi yayınlanan bir bölümdü. O tek cumartesi yayınının tam bölüm numarasını ve kesin takvim tarihini belirleyin.",
+   "text": "Emir’in Yolu’nda Ünal Sarrafoğlu’nun hayatına son verdiği gece hangi mekânın açılışı yapılır ve Ünal’ı bu noktaya getiren sebep nedir?",
    "options": [
-    "52. bölüm — 17 Mart 2012, Cumartesi",
-    "51. bölüm — 17 Mart 2012, Cumartesi",
-    "52. bölüm — 24 Mart 2012, Cumartesi",
-    "52. bölüm — 10 Mart 2012, Cumartesi"
+    "Yavuz Sancaktar’ın gece kulübünün açılışı — Yavuz’un yaptıklarına daha fazla dayanamaması",
+    "Emir Sarrafoğlu’nun yeni kulübünün açılışı — Yavuz’un yaptıklarına daha fazla dayanamaması",
+    "Emir Sarrafoğlu’nun yeni kulübünün açılışı — Emir’in kendisiyle bütün bağlarını koparması",
+    "Yavuz Sancaktar’ın gece kulübünün açılışı — Emir’in kendisiyle bütün bağlarını koparması"
    ]
   },
   {
