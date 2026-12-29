@@ -421,12 +421,12 @@
   {
    "id": 32,
    "tier": 4,
-   "text": "İmza vokal parçası Beni Unutma’nın hem vokalistini hem söz yazarını yazın; ayrıca açılış jeneriğinin (Adını Feriha Koydum Jenerik) müzik tonunu ve temposunu (BPM) belirtin.",
+   "text": "Emir’in Yolu kadrosuna katılan şu dört oyuncuyu canlandırdıkları karakterlerle eşleştirin: Gizem Karaca, Furkan Andıç, Zeynep Çamcı ve Damla Debre.",
    "options": [
-    "Eylem Aktaş · Günay Çoban · Si minör, 68 BPM",
-    "Eylem Aktaş · Günay Çoban · La minör, 68 BPM",
-    "Eylem Aktaş · Günay Çoban · Si minör, 86 BPM",
-    "Eylem Aktaş · Yıldız Tilbe · Si minör, 68 BPM"
+    "Gizem Karaca — Güneş Sancaktar · Furkan Andıç — Selim Sarrafoğlu · Zeynep Çamcı — Can Serter · Damla Debre — Pınar",
+    "Gizem Karaca — Selim Sarrafoğlu · Furkan Andıç — Güneş Sancaktar · Zeynep Çamcı — Can Serter · Damla Debre — Pınar",
+    "Gizem Karaca — Güneş Sancaktar · Furkan Andıç — Selim Sarrafoğlu · Zeynep Çamcı — Pınar · Damla Debre — Can Serter",
+    "Gizem Karaca — Güneş Sancaktar · Furkan Andıç — Can Serter · Zeynep Çamcı — Selim Sarrafoğlu · Damla Debre — Pınar"
    ]
   },
   {
