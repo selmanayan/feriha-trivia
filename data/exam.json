@@ -36,7 +36,7 @@
    "id": 5,
    "name": "İmkânsız: Devamlılık Hataları, Yayın Anomalileri, Set Krizleri ve 2026 Hukuk Tarihi",
    "range": "41–50",
-   "blurb": "Bu son seviye, Adını Feriha Koydum uzmanlığının zirvesi. Bu on engeli ancak yönetmen künyelerini, yayın verilerini, kamera arkası röportajlarını, kare kare devamlılık hatalarını, Emir’in Yolu’nun karanlık hikâye detaylarını, dizinin uluslararası satış geçmişini ve 2026’daki güncel hukuki gelişmeleri inceleyen hayranlar aşabilir."
+   "blurb": "Bu son seviye, Adını Feriha Koydum uzmanlığının zirvesi. Bu on engeli ancak yönetmen künyelerini, yayın verilerini, kamera arkası röportajlarını, kare kare devamlılık hatalarını, Emir’in Yolu’nun karanlık hikâye detaylarını, kilit sahne anlarını ve 2026’daki güncel hukuki gelişmeleri inceleyen hayranlar aşabilir."
   }
  ],
  "ranks": [
@@ -608,12 +608,12 @@
   {
    "id": 49,
    "tier": 5,
-   "text": "Küresel televizyon dağıtımında: (a) Adını Feriha Koydum, 70’ten fazla ülkeye satılmak üzere toplam kaç uluslararası bölüme yeniden kurgulandı; (b) 15 Eylül 2015’te Zee Zindagi TV’de hangi tarihî televizyon ilkini gerçekleştirdi; (c) dizi Bulgaristan, Litvanya ve Çekya’da tamamen değiştirilmiş hangi yerelleştirilmiş adlarla yayınlandı?",
+   "text": "24. bölümde Emir’in evlenme teklifine Feriha’nın ilk tepkisi ne olur?",
    "options": [
-    "(a) 147 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
-    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
-    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk dönem dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné životy",
-    "(a) 174 bölüm · (b) Hint televizyonunda yayınlanan ilk Türk dizisi · (c) Bulgaristan: Огледален свят, Litvanya: Turtuolė Vargšė, Çekya: Vyměněné osudy"
+    "Teklifi sevinçle kabul eder ve yüzüğü hemen parmağına takar.",
+    "Ne evet ne hayır diyebilir; yüzüğü evleneceği zaman takacağını söyler.",
+    "Kabul eder ama yüzüğü takmayı babası Rıza’nın onayına bırakır.",
+    "Teklifi kesin bir dille reddeder ve yüzüğü Emir’e geri verir."
    ]
   },
   {
