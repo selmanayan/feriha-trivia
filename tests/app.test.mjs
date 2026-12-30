@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { Window } from 'happy-dom';
 
+import { resetDataCache } from '../assets/js/data.js';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 const EXAM_TEXT = read('data/exam.json');
@@ -18,7 +20,7 @@ const APP_URL = new URL('../assets/js/app.js', import.meta.url).href;
 let appSeq = 0;
 const wait = (ms = 30) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function createApp({ legacy = false, state = null, hash = '#/' } = {}) {
+async function createApp({ legacy = false, state = null, hash = '#/', keyOverride = null } = {}) {
   const window = new Window({ url: `http://127.0.0.1:4173/${hash}` });
   window.document.body.innerHTML = BODY_HTML;
   window.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
@@ -45,11 +47,16 @@ async function createApp({ legacy = false, state = null, hash = '#/' } = {}) {
   }
   Object.defineProperty(globalThis, 'navigator', { value: window.navigator, configurable: true });
 
-  // data.js caches successful loads for the whole test process; serve both files by name.
+  // data.js caches successful loads for the whole test process; reset it per app so
+  // each test can serve an independent key (including keyOverride) through fetch.
+  resetDataCache();
+  // Serve both files by name; the fetch mock rejects anything unexpected (no network).
   globalThis.fetch = async (input) => {
     const path = String(input);
     if (path.includes('exam.json')) return { ok: true, json: async () => JSON.parse(EXAM_TEXT) };
-    if (path.includes('key.json')) return { ok: true, json: async () => JSON.parse(KEY_TEXT) };
+    if (path.includes('key.json')) {
+      return { ok: true, json: async () => (keyOverride ? JSON.parse(JSON.stringify(keyOverride)) : JSON.parse(KEY_TEXT)) };
+    }
     throw new Error(`unexpected fetch: ${path}`);
   };
 
@@ -247,6 +254,130 @@ test('results review filters combine by status and tier, show an empty state, an
     first.dispatchEvent(new app.window.Event('toggle'));
     await wait(10);
     assert.equal(app.q('[data-toggle-all]').textContent, 'Hepsini Aç');
+  } finally {
+    await app.close();
+  }
+});
+
+test('photo and embeddable video evidence render in the exam reveal and results review, opening the lightbox and swapping to an iframe', async () => {
+  const keyOverride = JSON.parse(KEY_TEXT);
+  const media = [
+    {
+      type: 'photo',
+      id: 'q01-aksoy-apartmani',
+      caption: 'Aksoy Apartmanı’nın Etiler’deki girişi; karşısında Çamlık Parkı görünür.',
+      credit: 'Resmî tanıtım karesi',
+      sourceLabel: 'Resmî kaynak · 2011',
+      sourceUrl: 'https://example.com/aksoy',
+      src: 'assets/evidence/q01/q01-aksoy-apartmani-1400.webp',
+      thumb: 'assets/evidence/q01/q01-aksoy-apartmani-480.webp',
+      width: 1400,
+      height: 900,
+      visualKind: 'frame',
+      alt: 'Aksoy Apartmanı’nın giriş kapısı ve karşısındaki park',
+    },
+    {
+      type: 'video',
+      id: 'q01-sahne-video',
+      caption: '(a) Rıza, apartmanın önünde parkı işaret ediyor.',
+      credit: 'Resmî YouTube kanalı',
+      sourceLabel: 'YouTube · 1. bölüm',
+      sourceUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=95s',
+      provider: 'youtube',
+      videoId: 'dQw4w9WgXcQ',
+      title: 'Rıza apartmanın önünde parkı gösteriyor',
+      channel: 'Resmî Kanal',
+      start: 95,
+      end: 155,
+      poster: 'assets/evidence/q01/q01-sahne-video-poster-640.webp',
+      posterWidth: 640,
+      posterHeight: 360,
+      embed: true,
+    },
+  ];
+  keyOverride.answers['1'].media = media;
+  const app = await createApp({ keyOverride });
+  try {
+    app.click('.hero__actions [data-start]');
+    await wait();
+    app.q('input[name="answer"][value="d"]').click();
+    await wait(10);
+    app.click('[data-lock]');
+    await wait(50);
+
+    const revealBlock = app.q('.reveal__block');
+    const revealGallery = revealBlock.querySelector('[data-evidence-gallery]');
+    assert.ok(revealGallery, 'gallery renders inside the reveal evidence block');
+    assert.match(revealGallery.querySelector('.evidence-gallery__title').textContent, /Fotoğraf ve video kanıtı/);
+    assert.match(revealGallery.querySelector('.evidence-gallery__count').textContent, /2 öğe/);
+    assert.ok(revealGallery.querySelector('[data-evidence-open]'));
+    assert.ok(revealGallery.querySelector('[data-evidence-play]'));
+    assert.equal(revealBlock.querySelectorAll('.evidence').length, 1, 'existing evidence paragraphs stay');
+    assert.match(revealBlock.querySelector('.evidence').textContent, /Aksoy Apartmanı/);
+    assert.ok(app.q('.reveal .plate-card'), 'existing atlas plate card stays');
+    assert.ok(revealBlock.innerHTML.indexOf('data-evidence-gallery') < revealBlock.innerHTML.indexOf('class="evidence"'), 'gallery sits above evidence paragraphs');
+    assert.equal(revealGallery.querySelectorAll('iframe').length, 0, 'no iframe before click');
+    assert.ok([...revealGallery.querySelectorAll('img')].every((img) => !/^https?:/i.test(img.getAttribute('src') || '')), 'initial images are local only');
+
+    // Photo lightbox from the exam reveal.
+    const photoTrigger = revealGallery.querySelector('[data-evidence-open]');
+    photoTrigger.click();
+    await wait(10);
+    assert.equal(app.q('#evidence-dialog').open, true);
+    assert.equal(app.q('#evidence-dialog #evidence-title').textContent.trim(), 'Görsel kanıt · Soru 1');
+    assert.equal(app.q('#evidence-dialog .evidence-viewer__count').textContent.trim(), '1 / 1');
+    assert.equal(app.q('#evidence-dialog [data-evidence-viewer-img]').getAttribute('src'), media[0].src);
+    app.click('#evidence-dialog [data-evidence-close]');
+    await wait(10);
+    assert.equal(app.q('#evidence-dialog').open, false);
+    assert.equal(app.document.activeElement, photoTrigger, 'focus returns to the reveal trigger');
+
+    // Click-to-play swaps the video card's poster for the nocookie iframe.
+    const play = revealGallery.querySelector('[data-evidence-play]');
+    play.click();
+    await wait(10);
+    const iframe = revealGallery.querySelector('iframe');
+    assert.ok(iframe);
+    assert.equal(iframe.getAttribute('src'), 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0&playsinline=1&start=95&end=155');
+    assert.equal(app.document.activeElement, revealGallery.querySelector('.evidence-card__player'));
+
+    // Finish early via the map and confirm the same gallery appears in the results review.
+    app.click('[data-open-map]');
+    await wait(10);
+    app.click('[data-map-finish]');
+    await wait(10);
+    app.click('[data-confirm-yes]');
+    await wait(80);
+    assert.equal(app.window.location.hash, '#/sonuc');
+
+    const reviewItem = app.q('#review-q-1');
+    const reviewEvidence = reviewItem.querySelector('.ritem__evidence');
+    const reviewGallery = reviewEvidence.querySelector('[data-evidence-gallery]');
+    assert.ok(reviewGallery, 'gallery renders inside the review evidence block');
+    assert.match(reviewGallery.querySelector('.evidence-gallery__count').textContent, /2 öğe/);
+    const reviewParas = [...reviewEvidence.children].filter((el) => el.tagName === 'P' && !el.classList.contains('mono-label'));
+    assert.equal(reviewParas.length, 1, 'existing review evidence paragraph stays');
+    assert.match(reviewParas[0].textContent, /Yılmaz ailesinin bodrum/);
+    assert.ok(reviewEvidence.innerHTML.indexOf('data-evidence-gallery') < reviewEvidence.innerHTML.indexOf('Yılmaz ailesinin bodrum'), 'review gallery sits above evidence paragraphs');
+    assert.ok(reviewItem.querySelector('.ritem__plate'), 'existing review atlas button stays');
+    assert.equal(reviewGallery.querySelectorAll('iframe').length, 0, 'review starts with no iframe');
+
+    const reviewPhoto = reviewGallery.querySelector('[data-evidence-open]');
+    reviewPhoto.click();
+    await wait(10);
+    assert.equal(app.q('#evidence-dialog').open, true);
+    assert.equal(app.q('#evidence-dialog #evidence-title').textContent.trim(), 'Görsel kanıt · Soru 1');
+    app.click('#evidence-dialog [data-evidence-close]');
+    await wait(10);
+    assert.equal(app.q('#evidence-dialog').open, false);
+    assert.equal(app.document.activeElement, reviewPhoto);
+
+    reviewGallery.querySelector('[data-evidence-play]').click();
+    await wait(10);
+    const reviewIframe = reviewGallery.querySelector('iframe');
+    assert.ok(reviewIframe, 'review video clicks swap to an iframe');
+    assert.equal(reviewIframe.getAttribute('src'), 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0&playsinline=1&start=95&end=155');
+    assert.equal(reviewGallery.querySelectorAll('iframe').length, 1);
   } finally {
     await app.close();
   }
