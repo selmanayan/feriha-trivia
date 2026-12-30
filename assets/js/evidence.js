@@ -60,6 +60,8 @@ function localAsset(value) {
   return LOCAL_ASSET_RE.test(s) ? s : '';
 }
 
+// Evidence timecodes differ from store.js formatDuration on purpose: seconds-based
+// (not ms), elapsed-timer style (0:05, 1:35, 1:02:05) with unpadded minutes.
 export function formatTimecode(seconds) {
   if (!validInteger(seconds, 0)) return '';
   const h = Math.floor(seconds / 3600);
@@ -172,7 +174,7 @@ function sourceLinkHtml(item) {
 }
 
 function rangeHtml(item) {
-  if (!(item.start > 0)) return '';
+  if (!(item.start > 0) && !(item.end > 0)) return '';
   const start = formatTimecode(item.start);
   const text = item.end > 0
     ? `Doğrulanan aralık · ${start}–${formatTimecode(item.end)}`
@@ -184,7 +186,7 @@ function photoCardHtml(item) {
   return `<figure class="evidence-card evidence-card--photo" data-evidence-card data-evidence-type="photo" data-evidence-id="${esc(item.id)}">
     <button type="button" class="evidence-card__media" data-evidence-open data-evidence-id="${esc(item.id)}" aria-label="Büyüt: ${esc(item.badge)} — ${esc(item.caption)}" style="aspect-ratio:${item.width} / ${item.height}">
       <img class="evidence-card__img" src="${esc(item.thumb)}" width="${item.width}" height="${item.height}" alt="${esc(item.alt)}" loading="lazy" decoding="async" data-evidence-thumb>
-      <span class="evidence-card__fallback" aria-hidden="true">Görsel önizlemesi yüklenemedi</span>
+      <span class="evidence-card__fallback">Görsel önizlemesi yüklenemedi</span>
       <span class="evidence-card__zoom" aria-hidden="true">${SVG.zoom}<span>Büyüt</span></span>
     </button>
     <figcaption class="evidence-card__body">
@@ -198,7 +200,7 @@ function photoCardHtml(item) {
 
 function videoCardHtml(item) {
   const posterImg = `<img class="evidence-card__img" src="${esc(item.poster)}" width="${item.posterWidth}" height="${item.posterHeight}" alt="" loading="lazy" decoding="async" data-evidence-poster>`;
-  const fallback = '<span class="evidence-card__fallback" aria-hidden="true">Video önizlemesi yüklenemedi</span>';
+  const fallback = '<span class="evidence-card__fallback">Video önizlemesi yüklenemedi</span>';
   const ratio = `style="aspect-ratio:${item.posterWidth} / ${item.posterHeight}"`;
 
   let frame;
@@ -384,6 +386,8 @@ export function createEvidence({ dialog, getMedia } = {}) {
     if (nextIndex < 0 || nextIndex >= photos.length) return;
     index = nextIndex;
     renderViewer(delta > 0 ? 'next' : 'prev');
+    const item = photos[index];
+    announce(`Görsel ${index + 1} / ${photos.length}: ${item.badge} — ${item.caption}`);
   }
 
   function open(qid, evidenceId, trigger) {
@@ -451,21 +455,22 @@ export function createEvidence({ dialog, getMedia } = {}) {
     return true;
   }
 
+  const questionIdFor = (el) => {
+    const holder = el.closest('[data-question-id]');
+    return holder?.dataset?.questionId ?? el.dataset.questionId ?? '';
+  };
+
   function onClick(e) {
     const target = e.target;
     if (!target || typeof target.closest !== 'function') return;
     const photoBtn = target.closest('[data-evidence-open]');
     if (photoBtn) {
-      const holder = photoBtn.closest('[data-question-id]');
-      const qid = holder?.dataset?.questionId ?? photoBtn.dataset.questionId ?? '';
-      open(qid, (photoBtn.dataset.evidenceId || '').trim(), photoBtn);
+      open(questionIdFor(photoBtn), (photoBtn.dataset.evidenceId || '').trim(), photoBtn);
       return;
     }
     const playBtn = target.closest('[data-evidence-play]');
     if (playBtn) {
-      const holder = playBtn.closest('[data-question-id]');
-      const qid = holder?.dataset?.questionId ?? playBtn.dataset.questionId ?? '';
-      playVideo(playBtn, qid);
+      playVideo(playBtn, questionIdFor(playBtn));
     }
   }
 

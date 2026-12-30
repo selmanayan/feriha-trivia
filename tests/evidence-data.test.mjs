@@ -372,6 +372,13 @@ export function validateMediaItem({ qid, item, root: baseRoot }) {
     if (!VISUAL_KINDS.has(item.visualKind)) {
       errors.push(`${label}: visualKind must be one of ${[...VISUAL_KINDS].join(', ')}`);
     }
+    if (
+      item.visualKind === 'comparison'
+      && typeof item.caption === 'string'
+      && !item.caption.toLocaleLowerCase('tr-TR').includes('karşılaştırma')
+    ) {
+      errors.push(`${label}: comparison caption must mention "karşılaştırma"`);
+    }
     checkText(errors, `${label} alt`, item.alt, 20, 240);
     if (typeof item.alt === 'string') {
       const lowerAlt = item.alt.trim().toLocaleLowerCase('tr-TR');
@@ -537,7 +544,7 @@ export function validateEvidenceTree({ root: baseRoot, referencedAssets, allowed
   return errors;
 }
 
-export function validateMediaData({ key, root: baseRoot }) {
+export function validateMediaData({ key, root: baseRoot, exam }) {
   const errors = [];
   const answers = key?.answers;
   if (!isPlainObject(answers)) return ['key.answers must be an object'];
@@ -591,6 +598,9 @@ export function validateMediaData({ key, root: baseRoot }) {
     }
   }
 
+  if (exam !== undefined && exam !== null) {
+    errors.push(...validateCaptionPrefixes({ exam, key }));
+  }
   errors.push(...validateEvidenceTree({ root: baseRoot, referencedAssets, allowedFolders }));
   return errors;
 }
@@ -604,6 +614,88 @@ export function collectMediaEntries(key) {
     }
   }
   return entries;
+}
+
+function partPrefixProblem(inner, partCount) {
+  if (!inner) return 'empty selector';
+  const maxCode = 96 + partCount;
+  const maxLetter = String.fromCharCode(maxCode);
+  const seen = new Set();
+  for (const raw of inner.split(',')) {
+    const token = raw.trim();
+    if (!token) return 'empty selector';
+    const single = /^([a-z])$/.exec(token);
+    const range = /^([a-z])\s*([–-])\s*([a-z])$/.exec(token);
+    let letters;
+    if (single) {
+      letters = [single[1]];
+    } else if (range) {
+      const start = range[1].charCodeAt(0);
+      const end = range[3].charCodeAt(0);
+      if (start > end) return `reversed range "${token}"`;
+      letters = [];
+      for (let code = start; code <= end; code += 1) letters.push(String.fromCharCode(code));
+    } else {
+      return `unknown selector "${token}"`;
+    }
+    for (const letter of letters) {
+      if (letter.charCodeAt(0) > maxCode) return `part letter ${letter} out of range a–${maxLetter}`;
+      if (seen.has(letter)) return `duplicate part letter ${letter}`;
+      seen.add(letter);
+    }
+  }
+  return null;
+}
+
+export function validateCaptionPrefixes({ exam, key } = {}) {
+  const errors = [];
+  const questions = exam?.questions;
+  if (!Array.isArray(questions)) return ['exam.questions must be an array to validate caption prefixes'];
+  for (const question of questions) {
+    if (!isPlainObject(question)) continue;
+    const parts = Array.isArray(question.parts) ? question.parts : [];
+    if (!parts.length) continue;
+    const answer = isPlainObject(key?.answers) ? key.answers[String(question.id)] : undefined;
+    const media = Array.isArray(answer?.media) ? answer.media : [];
+    if (!media.length) continue;
+    const qNN = String(question.id).padStart(2, '0');
+    for (const item of media) {
+      if (!isPlainObject(item)) continue;
+      const label = `Q${qNN}${typeof item.id === 'string' && item.id ? ` ${item.id}` : ''}`;
+      const caption = typeof item.caption === 'string' ? item.caption : '';
+      const match = /^\(([^)]*)\)/.exec(caption);
+      if (!match) {
+        errors.push(`${label}: caption missing part prefix "(a)", "(a, b)", "(a–c)" or "(Bağlam)"`);
+        continue;
+      }
+      const inner = match[1];
+      if (inner === 'Bağlam') continue;
+      const problem = partPrefixProblem(inner, parts.length);
+      if (problem) errors.push(`${label}: caption has invalid part prefix "(${inner})": ${problem}`);
+    }
+  }
+  return errors;
+}
+
+export function validateEvidenceJsLeakage({ source, entries = [] } = {}) {
+  const errors = [];
+  if (typeof source !== 'string') return ['assets/js/evidence.js source must be provided as text'];
+  const concretePath = /assets\\?\/evidence\\?\/q[0-9]{2}(?![0-9])/.exec(source);
+  if (concretePath) {
+    errors.push(`assets/js/evidence.js must not hard-code a concrete evidence path (found ${JSON.stringify(concretePath[0])})`);
+  }
+  for (const { item } of entries) {
+    if (!isPlainObject(item)) continue;
+    for (const field of ['id', 'videoId', 'sourceUrl', 'caption', 'alt']) {
+      const value = item[field];
+      if (typeof value !== 'string' || value.length < 3) continue;
+      const escapedValue = JSON.stringify(value).slice(1, -1);
+      if (source.includes(value) || (escapedValue !== value && source.includes(escapedValue))) {
+        errors.push(`assets/js/evidence.js leaks ${field} from ${item.id || '(unnamed)'}: ${JSON.stringify(value)}`);
+      }
+    }
+  }
+  return errors;
 }
 
 export function validateLeakage({ examRaw, shellSources = {}, entries = [] }) {
@@ -1118,6 +1210,9 @@ test('photo visualKind is an enum and alt enforces length plus banned prefixes',
   for (const kind of ['frame', 'document', 'location', 'portrait', 'comparison']) {
     expectValidationPasses(t, (key) => {
       photoOf(key).visualKind = kind;
+      if (kind === 'comparison') {
+        photoOf(key).caption = 'Karşılaştırma: Aksoy Apartmanı girişi ve park.';
+      }
     }, `visualKind ${kind}`);
   }
   expectValidationErrors(t, (key) => { photoOf(key).visualKind = 'photo'; }, /visualKind must be one of/, 'invalid visualKind');
@@ -1136,6 +1231,97 @@ test('photo visualKind is an enum and alt enforces length plus banned prefixes',
   expectValidationPasses(t, (key) => {
     photoOf(key).alt = 'Fotoğrafçıların çektiği Aksoy Apartmanı girişi';
   }, 'alt may mention fotoğrafçı without banned prefix');
+});
+
+test('comparison photos must mention karşılaştırma in their caption', (t) => {
+  expectValidationErrors(t, (key) => {
+    photoOf(key).visualKind = 'comparison';
+  }, /comparison caption must mention "karşılaştırma"/, 'comparison caption without the word');
+  expectValidationPasses(t, (key) => {
+    photoOf(key).visualKind = 'comparison';
+    photoOf(key).caption = 'Karşılaştırma: iki kare yan yana.';
+  }, 'comparison caption with capitalized Karşılaştırma');
+  expectValidationPasses(t, (key) => {
+    photoOf(key).visualKind = 'comparison';
+    photoOf(key).caption = 'İki karenin karşılaştırma derlemesi burada görülür.';
+  }, 'comparison caption with lowercase karşılaştırma');
+});
+
+test('caption prefixes on multi-part questions must name proven parts or Bağlam', () => {
+  const examFor = (partCount) => ({
+    questions: [
+      { id: 1, parts: Array.from({ length: partCount }, (_, i) => ({ label: `Parça ${i + 1}` })) },
+      { id: 2, parts: [] },
+    ],
+  });
+  const keyWith = (captions, qid = '1') => ({
+    answers: {
+      [qid]: { media: captions.map((caption, i) => ({ id: `q0${qid}-item-${i}`, caption })) },
+    },
+  });
+  const prefixErrors = (partCount, caption) => validateCaptionPrefixes({
+    exam: examFor(partCount),
+    key: keyWith([caption]),
+  });
+
+  for (const caption of [
+    '(a) Birinci parçayı kanıtlar.',
+    '(a, b) İki parçayı birlikte kanıtlar.',
+    '(a–c) Üç parçayı aralıkla kanıtlar.',
+    '(a-c) Üç parçayı tire aralığıyla kanıtlar.',
+    '(a–d) Dört parçayı kapsar.',
+    '(b, d) İkinci ve dördüncü parçayı kanıtlar.',
+    '(Bağlam) Sorunun bağlamını gösterir.',
+  ]) {
+    assert.deepEqual(prefixErrors(4, caption), [], `valid prefix: ${caption}`);
+  }
+  assert.deepEqual(prefixErrors(2, '(a, b) İki parçayı birlikte kanıtlar.'), [], 'two-part list');
+  assert.deepEqual(prefixErrors(2, '(b) Yalnızca ikinci parçayı kanıtlar.'), [], 'two-part single');
+
+  const missing = prefixErrors(2, 'Parça öneki olmayan bir açıklama.');
+  assert.ok(missing.some((e) => /missing part prefix/.test(e)), JSON.stringify(missing));
+  const notAtStart = prefixErrors(4, 'Açıklama (a) ortada kalıyor.');
+  assert.ok(notAtStart.some((e) => /missing part prefix/.test(e)), JSON.stringify(notAtStart));
+
+  const invalidCases = [
+    ['out of range', 2, '(c) İki parçalı soruda üçüncü harf.', /out of range/],
+    ['unknown letter', 4, '(e) Dört parçalı soruda bilinmeyen harf.', /out of range/],
+    ['unknown token', 4, '(A) Büyük harf geçersizdir.', /unknown selector/],
+    ['reversed range', 4, '(c–a) Ters aralık geçersizdir.', /reversed range/],
+    ['duplicate list', 4, '(a, a) Yinelenen harf geçersizdir.', /duplicate part letter/],
+    ['duplicate range', 4, '(a–c, b) Aralıkla yinelenen harf.', /duplicate part letter/],
+    ['empty selector', 4, '(a,) Boş seçici geçersizdir.', /empty selector/],
+    ['lowercase context', 4, '(bağlam) Yanlış yazım.', /unknown selector/],
+  ];
+  for (const [name, parts, caption, pattern] of invalidCases) {
+    const errors = prefixErrors(parts, caption);
+    assert.ok(
+      errors.some((e) => /invalid part prefix/.test(e) && pattern.test(e)),
+      `${name}: ${JSON.stringify(errors)}`,
+    );
+  }
+
+  assert.deepEqual(validateCaptionPrefixes({
+    exam: examFor(2),
+    key: keyWith(['Parça öneki olmayan açıklama.'], '2'),
+  }), [], 'non-part question needs no prefix');
+  assert.deepEqual(validateCaptionPrefixes({
+    exam: { questions: [{ id: 1, parts: [{ label: 'Bir' }] }] },
+    key: { answers: {} },
+  }), [], 'question without media needs no prefix');
+});
+
+test('validateMediaData enforces caption prefixes only when exam is supplied', (t) => {
+  const { root: base, key } = makeFixture(t);
+  const exam = { questions: [{ id: 1, parts: [{ label: 'Apartman' }, { label: 'Park' }] }] };
+  assert.deepEqual(validateMediaData({ key, root: base }), [], 'prefix rule skipped without exam');
+  const errors = validateMediaData({ key, root: base, exam });
+  assert.ok(
+    errors.some((e) => /Q01 q01-aksoy-apartmani: caption missing part prefix/.test(e)),
+    JSON.stringify(errors),
+  );
+  photoOf(key).caption = '(a, b) Aksoy Apartmanı’nın Etiler’deki girişi; karşısında Çamlık Parkı görünür.';
+  assert.deepEqual(validateMediaData({ key, root: base, exam }), []);
 });
 
 test('video provider and videoId formats are enforced per provider', (t) => {
@@ -1386,9 +1572,43 @@ test('leakage checks catch media fields, ids, source data and hard-coded shell r
   }
 });
 
+test('evidence.js leakage scan covers ids, videoIds, sources, captions, alts and concrete paths', (t) => {
+  const { key } = makeFixture(t);
+  const entries = collectMediaEntries(key);
+  const cleanSource = 'const LOCAL_ASSET_RE = /^assets\\/evidence\\/(?:[A-Za-z0-9][A-Za-z0-9._-]*\\/)*[A-Za-z0-9][A-Za-z0-9._-]*\\.(?:webp|png|jpe?g|avif)(?![\\s\\S])/i;';
+  assert.deepEqual(
+    validateEvidenceJsLeakage({ source: cleanSource, entries }),
+    [],
+    'generic assets/evidence/ validation prefix is allowed',
+  );
+  for (const { item } of entries) {
+    for (const field of ['id', 'videoId', 'sourceUrl', 'caption', 'alt']) {
+      const value = item[field];
+      if (typeof value !== 'string' || value.length < 3) continue;
+      const leaked = validateEvidenceJsLeakage({ source: `const leaked = ${JSON.stringify(value)};`, entries });
+      assert.ok(
+        leaked.some((e) => e.includes(`leaks ${field}`)),
+        `evidence.js leak ${field} from ${item.id}: ${JSON.stringify(leaked)}`,
+      );
+    }
+  }
+  for (const concrete of [
+    'const src = "assets/evidence/q01/q01-aksoy-apartmani-480.webp";',
+    'const rx = /^assets\\/evidence\\/q01\\/x\\.webp$/;',
+  ]) {
+    const errors = validateEvidenceJsLeakage({ source: concrete, entries });
+    assert.ok(
+      errors.some((e) => /concrete evidence path/.test(e)),
+      `concrete path in ${concrete}: ${JSON.stringify(errors)}`,
+    );
+  }
+});
+
 test('real data/key.json evidence media and assets pass offline validation (empty media is valid)', () => {
   const key = JSON.parse(readFileSync(join(root, 'data/key.json'), 'utf8'));
-  assert.deepEqual(validateMediaData({ key, root }), []);
+  const exam = JSON.parse(readFileSync(join(root, 'data/exam.json'), 'utf8'));
+  assert.deepEqual(validateMediaData({ key, root, exam }), []);
+  assert.deepEqual(validateCaptionPrefixes({ exam, key }), [], 'caption prefixes are validated explicitly');
 });
 
 test('real data/exam.json and runtime shell files do not leak evidence media', () => {
@@ -1398,4 +1618,10 @@ test('real data/exam.json and runtime shell files do not leak evidence media', (
     SHELL_FILES.map((file) => [file, readFileSync(join(root, file), 'utf8')]),
   );
   assert.deepEqual(validateLeakage({ examRaw, shellSources, entries: collectMediaEntries(key) }), []);
+});
+
+test('real assets/js/evidence.js hard-codes no media ids, videoIds, sources, captions, alts or concrete paths', () => {
+  const key = JSON.parse(readFileSync(join(root, 'data/key.json'), 'utf8'));
+  const source = readFileSync(join(root, 'assets/js/evidence.js'), 'utf8');
+  assert.deepEqual(validateEvidenceJsLeakage({ source, entries: collectMediaEntries(key) }), []);
 });
