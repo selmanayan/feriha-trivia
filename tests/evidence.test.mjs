@@ -335,14 +335,18 @@ test('link-out video card uses a normal external anchor and never a play button'
   }
 });
 
-test('video time range shows only when start is positive and handles a missing end', () => {
+test('video time range renders for positive starts and for ranges that start at 0:00', () => {
   const withEnd = mediaGalleryHtml([video({ embed: false, start: 95, end: 155 })], { questionId: 1 });
-  assert.match(withEnd, /1:35–2:35/);
+  assert.match(withEnd, /Doğrulanan aralık · 1:35–2:35/);
   const openEnded = mediaGalleryHtml([video({ embed: false, start: 95, end: undefined })], { questionId: 1 });
-  assert.match(openEnded, /1:35/);
+  assert.match(openEnded, /Doğrulanan an · 1:35/);
   assert.doesNotMatch(openEnded, /1:35–/);
   const fromZero = mediaGalleryHtml([video({ embed: false, start: 0, end: undefined })], { questionId: 1 });
   assert.doesNotMatch(fromZero, /evidence-card__range/);
+  const zeroToEnd = mediaGalleryHtml([video({ embed: false, start: 0, end: 270 })], { questionId: 1 });
+  assert.match(zeroToEnd, /Doğrulanan aralık · 0:00–4:30/);
+  const zeroToEndShort = mediaGalleryHtml([video({ embed: false, start: 0, end: 98 })], { questionId: 1 });
+  assert.match(zeroToEndShort, /Doğrulanan aralık · 0:00–1:38/);
 });
 
 test('embed-flagged video with an invalid id degrades to a link-out card or is dropped', async () => {
@@ -480,6 +484,8 @@ test('lightbox navigation uses photos only, disables at the ends, and responds t
     assert.equal(prev().disabled, true);
     assert.equal(next().disabled, false);
 
+    const live = () => h.document.querySelector('[data-evidence-live], .evidence-live');
+
     next().click();
     assert.equal(h.dialog.querySelector('.evidence-viewer__count').textContent.trim(), '2 / 2');
     assert.equal(h.dialog.querySelector('[data-evidence-viewer-img]').getAttribute('src'), secondPhoto.src);
@@ -487,6 +493,7 @@ test('lightbox navigation uses photos only, disables at the ends, and responds t
     assert.equal(h.dialog.querySelector('.evidence-viewer__badge, .evidence-badge').textContent.trim(), 'Belge');
     assert.equal(prev().disabled, false);
     assert.equal(next().disabled, true);
+    assert.equal(live().textContent, `Görsel 2 / 2: Belge — ${secondPhoto.caption}`);
 
     // At the last photo ArrowRight does not wrap or close.
     h.dialog.dispatchEvent(new h.window.KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true, cancelable: true }));
@@ -496,6 +503,7 @@ test('lightbox navigation uses photos only, disables at the ends, and responds t
     h.dialog.dispatchEvent(new h.window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true, cancelable: true }));
     assert.equal(h.dialog.querySelector('.evidence-viewer__count').textContent.trim(), '1 / 2');
     assert.equal(h.dialog.querySelector('[data-evidence-viewer-img]').getAttribute('src'), photo().src);
+    assert.equal(live().textContent, `Görsel 1 / 2: Sahne karesi — ${photo().caption}`);
 
     // ArrowLeft at the first photo stays put too.
     h.dialog.dispatchEvent(new h.window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true, cancelable: true }));
@@ -613,10 +621,17 @@ test('broken gallery thumbnails mark only their card, and a broken poster keeps 
     assert.equal(photoCard.classList.contains('is-broken'), true);
     assert.equal(videoCard.classList.contains('is-broken'), false);
     assert.equal(cards[2].classList.contains('is-broken'), false);
-    assert.ok(photoCard.querySelector('.evidence-card__fallback'));
+    const photoFallback = photoCard.querySelector('.evidence-card__fallback');
+    assert.ok(photoFallback);
+    assert.equal(photoFallback.hasAttribute('aria-hidden'), false);
+    assert.match(photoFallback.textContent, /Görsel önizlemesi yüklenemedi/);
 
     videoCard.querySelector('[data-evidence-poster]').dispatchEvent(new h.window.Event('error'));
     assert.equal(videoCard.classList.contains('is-broken'), true);
+    const videoFallback = videoCard.querySelector('.evidence-card__fallback');
+    assert.ok(videoFallback);
+    assert.equal(videoFallback.hasAttribute('aria-hidden'), false);
+    assert.match(videoFallback.textContent, /Video önizlemesi yüklenemedi/);
     const play = videoCard.querySelector('[data-evidence-play]');
     assert.ok(play, 'play affordance survives a broken poster');
     play.click();
