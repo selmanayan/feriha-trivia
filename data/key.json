@@ -867,6 +867,44 @@
       ],
       "evidence": [
         "3. bölümde Ünal, bir tamirciye 300.000 TL’lik araba teslim ettiği için köpürür; Rıza ise Veysel’e tamir faturasının 70.000 TL olduğunu söyler. 34. bölüme gelindiğinde diyalog, 25.000 TL’nin hâlâ ödenmediğini doğrular: “Sizin de 70 bin lira borcunuz var ha? 25 bin kaldı.”"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q21-ep3-araba-tamir",
+          "provider": "youtube",
+          "videoId": "kQ4Y6EPljPk",
+          "title": "Adını Feriha Koydum 3. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1614,
+          "end": 1636,
+          "poster": "assets/evidence/q21/q21-ep3-araba-tamir-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=kQ4Y6EPljPk&t=1614s",
+          "sourceLabel": "Resmî bölüm · 3. bölüm 26:54",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a, b) 3. bölümde tamir borcu konuşulurken 70.000 TL ve arabanın 300.000 TL değerinde olduğu söylenir."
+        },
+        {
+          "type": "video",
+          "id": "q21-ep34-kalan-bakiye",
+          "provider": "youtube",
+          "videoId": "EPA02wTaonI",
+          "title": "Adını Feriha Koydum 34. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1931,
+          "end": 1942,
+          "poster": "assets/evidence/q21/q21-ep34-kalan-bakiye-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=EPA02wTaonI&t=1931s",
+          "sourceLabel": "Resmî bölüm · 34. bölüm 32:11",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(c) 34. bölümde 70.000 TL'lik borcun 25.000 TL'sinin kaldığı söylenir."
+        }
       ]
     },
     "22": {
@@ -879,6 +917,44 @@
       ],
       "evidence": [
         "27. bölümde yüzüğün değeri “3 karat. H kalite 45 bin dolar” diye geçer. 34. bölümde Aysun yüzüğü geri satmaya çalışırken kuyumcu önce “Çok özel bir tasarımımız. Haziran’da sanırım Emir Bey almıştı.” der; yüzüğü inceleyince “Bu bizim Emir Bey’e sattığımız yüzük değil. Bu yüzük sahte.” diye ekler. Emir, sahte olduğu anlaşılan yüzüğü öfkeyle denize fırlatır."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q22-ep27-yuzuk-degeri",
+          "provider": "youtube",
+          "videoId": "BU4Ne-qtkWM",
+          "title": "Adını Feriha Koydum 27. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 4784,
+          "end": 4796,
+          "poster": "assets/evidence/q22/q22-ep27-yuzuk-degeri-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=BU4Ne-qtkWM&t=4784s",
+          "sourceLabel": "Resmî bölüm · 27. bölüm 01:19:44",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a–c) 27. bölümde kuyumcuda yüzüğün değeri 3 karat, H kalite ve 45.000 dolar olarak açıklanır."
+        },
+        {
+          "type": "video",
+          "id": "q22-ep34-haziran-kuyumcu",
+          "provider": "youtube",
+          "videoId": "EPA02wTaonI",
+          "title": "Adını Feriha Koydum 34. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1205,
+          "end": 1225,
+          "poster": "assets/evidence/q22/q22-ep34-haziran-kuyumcu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=EPA02wTaonI&t=1205s",
+          "sourceLabel": "Resmî bölüm · 34. bölüm 00:20:05",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(d) 34. bölümde kuyumcu, yüzüğü Haziran'da Emir Bey'in aldığını söyler; Aysun cam tezgâhta görülür."
+        }
       ]
     },
     "23": {
@@ -892,7 +968,63 @@
       "evidence": [
         "1. ve 42. bölümdeki polis kayıtlarına göre İlhanlılar 8 numaralı dairede oturur. 40. bölümde Emir, 10 numaralı daireden (“on numara”) çıkar. 39. bölümde 9 numaralı dairedeki Selin Hanım, ekolojik tarım için güneye taşınır. 40. bölümde 2 numaralı daireye, sakini yurt dışında olduğu için ulaşılamaz; oylamaya sekiz daire kalır."
       ],
-      "plate": "aksoy"
+      "plate": "aksoy",
+      "media": [
+        {
+          "type": "video",
+          "id": "q23-cansu-8-numara",
+          "provider": "youtube",
+          "videoId": "b2TBh9T_xhs",
+          "title": "Emir, Feriha için karakolda - Adını Feriha Koydum 42. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 158,
+          "end": 170,
+          "poster": "assets/evidence/q23/q23-cansu-8-numara-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=b2TBh9T_xhs&t=158s",
+          "sourceLabel": "Resmî klip · 42. bölüm 02:38",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 42. bölümde Cansu'nun aynı apartmanda, 8 numarada oturduğu söylenir."
+        },
+        {
+          "type": "video",
+          "id": "q23-emir-10-numara",
+          "provider": "youtube",
+          "videoId": "nhCh7YdJgSU",
+          "title": "Adını Feriha Koydum 40. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2117,
+          "end": 2131,
+          "poster": "assets/evidence/q23/q23-emir-10-numara-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=nhCh7YdJgSU&t=2117s",
+          "sourceLabel": "Resmî bölüm · 40. bölüm 35:17",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 40. bölümde anahtarın verildiği ve 10 numaradaki çocuğun taşındığı, dairesini göstermek üzere birinin geleceği söylenir."
+        },
+        {
+          "type": "video",
+          "id": "q23-selin-9-numara",
+          "provider": "youtube",
+          "videoId": "ob5auOJ5mS8",
+          "title": "Adını Feriha Koydum 39. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2042,
+          "end": 2060,
+          "poster": "assets/evidence/q23/q23-selin-9-numara-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=ob5auOJ5mS8&t=2042s",
+          "sourceLabel": "Resmî bölüm · 39. bölüm 34:02",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(c) 39. bölümde 9 numaradaki Selin Hanım'ın güneye taşınıp ekolojik tarımla uğraşacağı söylenir."
+        }
+      ]
     },
     "24": {
       "correctId": "b",
@@ -902,7 +1034,27 @@
       "evidence": [
         "40. bölümde 10 numaralı dairesinin anahtarını teslim eden Emir, otelin resepsiyonuna giriş yapar ve kendisine açıkça 1206 numaralı oda verilir: “Oda istiyorum da. Kaç numara? 1206.”"
       ],
-      "plate": "aksoy"
+      "plate": "aksoy",
+      "media": [
+        {
+          "type": "video",
+          "id": "q24-otel-1206",
+          "provider": "youtube",
+          "videoId": "nhCh7YdJgSU",
+          "title": "Adını Feriha Koydum 40. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2136,
+          "end": 2145,
+          "poster": "assets/evidence/q24/q24-otel-1206-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=nhCh7YdJgSU&t=2136s",
+          "sourceLabel": "Resmî bölüm · 40. bölüm 35:36",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "40. bölümde Emir otel resepsiyonunda oda ister; oda numarası 1206 olarak söylenir."
+        }
+      ]
     },
     "25": {
       "correctId": "d",
@@ -913,6 +1065,62 @@
       ],
       "evidence": [
         "42. bölümdeki polis kayıtları, yılbaşı gecesi kaçırma anını 24:21 olarak saptar. MOBESE görüntüleri Cansu İlhanlı’yı teşhis eder ve Cansu’nun mazeretini çürütür. Görevliler Halil’in daha önce kullandığı saklanma evini arama emriyle ararken içerideki kadın, Halil’i korumak için kocasının Irak’ta kamyon şoförü olduğunu ve içeriden gelen seslerin hasta oğlundan geldiğini iddia eder."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q25-mobese-2421",
+          "provider": "youtube",
+          "videoId": "3m-eMO0qpQc",
+          "title": "Adını Feriha Koydum 42. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1609,
+          "end": 1618,
+          "poster": "assets/evidence/q25/q25-mobese-2421-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=3m-eMO0qpQc&t=1609s",
+          "sourceLabel": "Resmî bölüm · 42. bölüm 26:49",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 42. bölümde polis memuru, kaçırılma olayının saat 24:21'de gerçekleştiğini söyler; görüntüde saat damgası görünmez."
+        },
+        {
+          "type": "video",
+          "id": "q25-mobese-cansu",
+          "provider": "youtube",
+          "videoId": "3m-eMO0qpQc",
+          "title": "Adını Feriha Koydum 42. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2123,
+          "end": 2133,
+          "poster": "assets/evidence/q25/q25-mobese-cansu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=3m-eMO0qpQc&t=2123s",
+          "sourceLabel": "Resmî bölüm · 42. bölüm 35:23",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 42. bölümde polis memuru, MOBESE kayıtlarından kimliği tespit edilen kişinin Cansu İlhanlı olduğunu söyler."
+        },
+        {
+          "type": "video",
+          "id": "q25-irak-kamyon-bahane",
+          "provider": "youtube",
+          "videoId": "3m-eMO0qpQc",
+          "title": "Adını Feriha Koydum 42. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2390,
+          "end": 2407,
+          "poster": "assets/evidence/q25/q25-irak-kamyon-bahane-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=3m-eMO0qpQc&t=2390s",
+          "sourceLabel": "Resmî bölüm · 42. bölüm 39:50",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(c) Kapıdaki kadın, eşinin Irak'a kamyon götürdüğünü ve oğluyla yalnız yaşadığını söyler; polis arama emrini bildirir."
+        }
       ]
     },
     "26": {
@@ -923,6 +1131,72 @@
       ],
       "evidence": [
         "11. bölümde anonim çevrimiçi sohbet, okulla ilgili soruları “ASL’ye döndü iş” (Age/Sex/Location: yaş/cinsiyet/konum) diyerek savuşturur. 27. bölümde Emir’in doğum gününde Feriha’yla öpüşmesinin ardından Cansu kendini Kuruçeşme’de trafiğin ortasına atar; beyin MR’ı temiz çıkar ve doktorlar Haldun’a Borderline kişilik bozukluğuyla ilişkili bir teşhisten söz eder."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q26-asl-sohbet",
+          "provider": "youtube",
+          "videoId": "wyEjwiBux8w",
+          "title": "Adını Feriha Koydum 11. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 4490,
+          "end": 4506,
+          "poster": "assets/evidence/q26/q26-asl-sohbet-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=wyEjwiBux8w&t=4490s",
+          "sourceLabel": "Resmî bölüm · 11. bölüm 01:14:50",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 11. bölümdeki çevrimiçi sohbette 'ASL'ye döndü iş' yanıtı geçer; Cansu'nun dizüstü bilgisayarında sohbet penceresi görülür."
+        },
+        {
+          "type": "photo",
+          "id": "q26-asl-ekran",
+          "src": "assets/evidence/q26/q26-asl-ekran-1400.webp",
+          "thumb": "assets/evidence/q26/q26-asl-ekran-480.webp",
+          "width": 1280,
+          "height": 720,
+          "visualKind": "frame",
+          "alt": "Dizüstü bilgisayar ekranında sohbet penceresi: Koray Onat'ın 'asl ye döndü iş' yazan mesajı ve altında yanıt kutusu.",
+          "caption": "(a) Sohbet ekranında Koray'ın mesajı 'asl ye döndü iş' (ASL'ye döndü iş) olarak okunur; kısaltma ekranda yazılıdır.",
+          "credit": "Adını Feriha Koydum resmî Dailymotion kanalı · Medyapım",
+          "sourceUrl": "https://www.dailymotion.com/video/x8p1b3g?start=4512",
+          "sourceLabel": "Dailymotion · 11. bölüm 01:15:12"
+        },
+        {
+          "type": "video",
+          "id": "q26-borderline-teshis",
+          "provider": "youtube",
+          "videoId": "BU4Ne-qtkWM",
+          "title": "Adını Feriha Koydum 27. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1798,
+          "end": 1823,
+          "poster": "assets/evidence/q26/q26-borderline-teshis-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=BU4Ne-qtkWM&t=1798s",
+          "sourceLabel": "Resmî bölüm · 27. bölüm 29:58",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 27. bölümde doktor, muayene odasında Cansu için 'borderline kişilik bozukluğu' ile ilişkili teşhisten söz eder."
+        },
+        {
+          "type": "photo",
+          "id": "q26-muayene-odasi",
+          "src": "assets/evidence/q26/q26-muayene-odasi-1400.webp",
+          "thumb": "assets/evidence/q26/q26-muayene-odasi-480.webp",
+          "width": 1280,
+          "height": 720,
+          "visualKind": "frame",
+          "alt": "Kısa siyah saçlı, beyaz önlüklü kadın doktor geniş pencereli aydınlık bir odada yakın planda konuşuyor; arkasında manzara uzanıyor.",
+          "caption": "(b) 27. bölümdeki muayene odasında beyaz önlüklü kadın doktor yakın planda konuşur; 'borderline kişilik bozukluğu' teşhisi bu sahnede dile getirilir.",
+          "credit": "Adını Feriha Koydum resmî Dailymotion kanalı · Medyapım",
+          "sourceUrl": "https://www.dailymotion.com/video/x6pzv2z?start=1804",
+          "sourceLabel": "Dailymotion · 27. bölüm 00:30:04"
+        }
       ]
     },
     "27": {
@@ -933,6 +1207,44 @@
       ],
       "evidence": [
         "16. bölümde İşletme Kulübü’nün dönem ödevi, üst sınıf öğrencileriyle birinci sınıfları eşleştirip hayalî bir şirket kurup yönetmelerini içerir. 33–34. bölümlerde Emir, İlker’in burnunu kırdığı için üniversite disiplinine girer ve İlker şikâyetçi olmamasına rağmen uzaklaştırma cezası alır."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q27-isletme-kulubu-projesi",
+          "provider": "youtube",
+          "videoId": "mdyixrMtD_8",
+          "title": "Adını Feriha Koydum 16. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 1777,
+          "end": 1811,
+          "poster": "assets/evidence/q27/q27-isletme-kulubu-projesi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=mdyixrMtD_8&t=1777s",
+          "sourceLabel": "Resmî bölüm · 16. bölüm 29:37",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 16. bölümde hoca, üst sınıflarla birinci sınıfların eşleştiği ve hayalî şirketin üst-ast ilişkisiyle yürütüleceği dönem projesini anlatır."
+        },
+        {
+          "type": "video",
+          "id": "q27-emir-ilker-burun",
+          "provider": "youtube",
+          "videoId": "SPdf__1Dulw",
+          "title": "Adını Feriha Koydum 33. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 5874,
+          "end": 5892,
+          "poster": "assets/evidence/q27/q27-emir-ilker-burun-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=SPdf__1Dulw&t=5874s",
+          "sourceLabel": "Resmî bölüm · 33. bölüm 01:37:54",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 33. bölümde telefon konuşmasında Emir'in İlker'in burnunu kırdığı ve okuldan uzaklaştırma alacağı söylenir."
+        }
       ]
     },
     "28": {
@@ -943,6 +1255,44 @@
       ],
       "evidence": [
         "59–60. bölümler üzerine 2012’de yayımlanan incelemeler, Emir’in şifreli maskeli partisinin “Gerçek yüzünü göster” afişiyle duyurulduğunu kaydeder. 64. bölüm üzerine bir inceleme ise Emir Aysun ile Ünal’ı öpüşmek üzereyken yakaladığında paniğe kapılan Aysun’un, ikinci kocasından aylar önce gizlice boşandığını ağzından kaçırdığını aktarır."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q28-parola-gercek-yuzunu-goster",
+          "provider": "youtube",
+          "videoId": "2uHPxy7A2qk",
+          "title": "Adını Feriha Koydum 59. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 3966,
+          "end": 3990,
+          "poster": "assets/evidence/q28/q28-parola-gercek-yuzunu-goster-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=2uHPxy7A2qk&t=3966s",
+          "sourceLabel": "Resmî bölüm · 59. bölüm 01:06:06",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 59. bölümde Emir telefonda maskeli partinin parolasını 'Gerçek yüzünü göster' olarak söyler; partiye parolayla girileceği anlatılır."
+        },
+        {
+          "type": "video",
+          "id": "q28-aysun-aylar-once-bosandim",
+          "provider": "youtube",
+          "videoId": "cItmc6hyRQU",
+          "title": "Emir, Aysun ve Ünal'ı öpüşürken gördü - Adını Feriha Koydum 64. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 230,
+          "end": 243,
+          "poster": "assets/evidence/q28/q28-aysun-aylar-once-bosandim-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=cItmc6hyRQU&t=230s",
+          "sourceLabel": "Resmî klip · 64. bölüm 03:50",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 64. bölümde Aysun, oğlu Emir'e 'Dokunma bana... Oğlum bak ben aylar önce boşandım' diyerek boşandığını söyler."
+        }
       ]
     },
     "29": {
@@ -953,6 +1303,58 @@
       ],
       "evidence": [
         "7. bölümdeki diyalog, Ortaköy’e taksi ücretini yaklaşık 10 TL olarak tahmin eder (“10 lira civarı”) ve Rıza’nın gece vardiyalarının Mehmet’in borcuna ayda 1.000–1.500 TL kazandırdığını belirtir (“ayda bir, bir buçuk lira”). Ardından Rıza sokakta soyguncuların saldırısına uğrar."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q29-ortakoy-on-lira",
+          "provider": "youtube",
+          "videoId": "6OgjiB02h9c",
+          "title": "Adını Feriha Koydum 7. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 5824,
+          "end": 5838,
+          "poster": "assets/evidence/q29/q29-ortakoy-on-lira-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=6OgjiB02h9c&t=5824s",
+          "sourceLabel": "Resmî bölüm · 7. bölüm 01:37:04",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 7. bölümde taksi şoförü Rıza, Ortaköy'e gitmenin ücretini '10 lira civarı' olarak söyler."
+        },
+        {
+          "type": "video",
+          "id": "q29-aylik-kazanc",
+          "provider": "youtube",
+          "videoId": "6OgjiB02h9c",
+          "title": "Adını Feriha Koydum 7. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 5421,
+          "end": 5434,
+          "poster": "assets/evidence/q29/q29-aylik-kazanc-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=6OgjiB02h9c&t=5421s",
+          "sourceLabel": "Resmî bölüm · 7. bölüm 01:30:21",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(b) 7. bölümde gece taksisinin aylık katkısının 1.000–1.500 TL olduğu söylenir; elde banknotlar sayılırken bu katkıdan söz edilir."
+        },
+        {
+          "type": "photo",
+          "id": "q29-aylik-para",
+          "src": "assets/evidence/q29/q29-aylik-para-1400.webp",
+          "thumb": "assets/evidence/q29/q29-aylik-para-480.webp",
+          "width": 1280,
+          "height": 720,
+          "visualKind": "frame",
+          "alt": "Koyu gri çizgili kazaklı bir adamın elleri, koltuğunda tuttuğu Türk lirası banknotları sayarken yakın planda görülüyor.",
+          "caption": "(b) 7. bölümde bir adamın elinde saydığı Türk lirası banknotlar görülür; aylık 1.000–1.500 TL'lik katkı bu sahnedeki konuşmada geçer.",
+          "credit": "Adını Feriha Koydum resmî Dailymotion kanalı · Medyapım",
+          "sourceUrl": "https://www.dailymotion.com/video/x6pztjl?start=5422",
+          "sourceLabel": "Dailymotion · 7. bölüm 01:30:22"
+        }
       ]
     },
     "30": {
@@ -965,6 +1367,44 @@
       ],
       "evidence": [
         "Halil, Feriha’yı okula götürürken ona verdiği kelebekli tokayla birlikte “Kelebekleri çok severim, Allah’ın güzel mahlukları” der. Hande, kendisine özenip saçını boyayan Gülsüm’e “Sen değil saçını boyatmak, elinde benim fotoğrafımla estetik bile yaptırsan ben olamazsın” diye çıkışır. Emir ise “Bir de bayıl istiyorsan Feriha” repliğini 34. bölümdeki yüzleşmede söyler."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q30-kelebek-repligi",
+          "provider": "youtube",
+          "videoId": "k-iqHg7uaes",
+          "title": "Halil, Feriha’ya hediye veriyor - Adını Feriha Koydum 13. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 60,
+          "end": 78,
+          "poster": "assets/evidence/q30/q30-kelebek-repligi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=k-iqHg7uaes&t=60s",
+          "sourceLabel": "Resmî klip · 13. bölüm 01:00",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(a) 13. bölümde Halil, Feriha'ya hediye verir; paketten çıkan kelebekli tokayı görünce 'Kelebekleri çok severim, Allah'ın güzel mahlukları' der."
+        },
+        {
+          "type": "video",
+          "id": "q30-bir-de-bayil",
+          "provider": "youtube",
+          "videoId": "EPA02wTaonI",
+          "title": "Adını Feriha Koydum 34. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 2386,
+          "end": 2396,
+          "poster": "assets/evidence/q30/q30-bir-de-bayil-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "sourceUrl": "https://www.youtube.com/watch?v=EPA02wTaonI&t=2386s",
+          "sourceLabel": "Resmî bölüm · 34. bölüm 39:46",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "caption": "(c) 34. bölümde Emir, Feriha'ya 'Bir de bayıl istiyorsan Feriha' diye seslenir."
+        }
       ]
     },
     "31": {
