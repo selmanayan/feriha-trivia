@@ -202,7 +202,7 @@
         "Rüya’nın hocası olduğu alan: Spor"
       ],
       "evidence": [
-        "Rüya ile annesi Hülya, bebeğin hastane beşiğine kocaman bir “Sarrafoğlu” tabelası asacak kadar gösterişli bir babalık planı kurar; ancak Emir’in DNA testi bebeğin biyolojik babasının aslında Rüya’nın eski erkek arkadaşı ve spor hocası Savaş olduğunu doğrular."
+        "Rüya ile annesi Hülya, bebeğin hastane beşiğine kocaman bir “Sarrafoğlu” tabelası asacak kadar gösterişli bir babalık planı kurar; ancak Emir’in DNA testi bebeğin biyolojik babasının Rüya’nın spor hocası Savaş olduğunu doğrular."
       ],
       "media": [
         {
@@ -394,7 +394,7 @@
         "Koray’ın kokusunu taşıyan yastık"
       ],
       "evidence": [
-        "Hande, 44. bölümde Koray ile Gülsüm’ün düğününü basar. 64. bölümdeki boşanma görüşmelerinde Akif ayrılığı maddi bir kazanca çevirmeye çalışırken Gülsüm parayı reddeder ve yalnızca Koray’ın kokusunun sinmiş tek bir yastığı ister: “Koray’ın kokusunun olduğu tek bir yastık.” Bu istek Koray’ı derinden etkiler."
+        "Hande, 44. bölümde Koray ile Gülsüm’ün düğününü basar. 64. bölümdeki boşanma görüşmelerinde Akif ayrılığı maddi bir kazanca çevirmeye çalışırken Gülsüm parayı reddeder ve Koray’dan yattığı koltuktaki yastığı ister: “Yattığın koltuktaki yastığı alabilir miyim?” Bu istek Koray’ı derinden etkiler."
       ],
       "media": [
         {
@@ -1250,11 +1250,11 @@
     "28": {
       "correctId": "a",
       "answer": [
-        "Maskeli partinin sloganı: “Gerçek yüzünü göster”",
+        "Maskeli partinin parolası: “Gerçek yüzünü göster”",
         "Aysun’un itirafı: İkinci kocasından çoktan boşandığı"
       ],
       "evidence": [
-        "59–60. bölümler üzerine 2012’de yayımlanan incelemeler, Emir’in şifreli maskeli partisinin “Gerçek yüzünü göster” afişiyle duyurulduğunu kaydeder. 64. bölüm üzerine bir inceleme ise Emir Aysun ile Ünal’ı öpüşmek üzereyken yakaladığında paniğe kapılan Aysun’un, ikinci kocasından aylar önce gizlice boşandığını ağzından kaçırdığını aktarır."
+        "Emir, 59. bölümde telefonda partinin parolasını “Gerçek yüzünü göster” diye söyler; misafirler bu parolayla içeri girer. 64. bölümde Emir, Aysun’u Ünal’ı öpmek üzereyken yakaladığında paniğe kapılan Aysun, ikinci kocasından aylar önce boşandığını ağzından kaçırır."
       ],
       "media": [
         {
@@ -1445,6 +1445,42 @@
           "height": 880,
           "visualKind": "document",
           "alt": "Apple Music albüm sayfası: Adını Feriha Koydum film müziği kapağı, Cem Tuncer ve Nail Yurtsever adları, 3. sırada Kader ve 4. sırada Esaretin Böylesi (feat. Deniz Aksoy)."
+        },
+        {
+          "type": "video",
+          "id": "q31-kader-ses-videosu",
+          "provider": "youtube",
+          "videoId": "8XfZ-Mcu1CQ",
+          "title": "Adını Feriha Koydum / Kader #adamüzik",
+          "channel": "Ada Müzik",
+          "start": 0,
+          "end": 137,
+          "poster": "assets/evidence/q31/q31-kader-ses-videosu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": true,
+          "sourceUrl": "https://www.youtube.com/watch?v=8XfZ-Mcu1CQ",
+          "sourceLabel": "Resmî ses videosu · 02:17",
+          "credit": "Ada Müzik",
+          "caption": "Ada Müzik’in resmî “Kader” videosu; başlıkta parça adı ve Ada Müzik künyesi yer alır. Kapaktaki müzik künyesi Nail Yurtsever ile Cem Tuncer’i gösterir; 3. parçanın CD kitapçığındaki besteci künyesi için ADA Müzik belgesine bakılır."
+        },
+        {
+          "type": "video",
+          "id": "q31-esaretin-boylesi-ses-videosu",
+          "provider": "youtube",
+          "videoId": "aQjaoDPNUzg",
+          "title": "Adını Feriha Koydum / Deniz Aksoy - Esaretin Böylesi #adamüzik",
+          "channel": "Ada Müzik",
+          "start": 0,
+          "end": 133,
+          "poster": "assets/evidence/q31/q31-esaretin-boylesi-ses-videosu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": true,
+          "sourceUrl": "https://www.youtube.com/watch?v=aQjaoDPNUzg",
+          "sourceLabel": "Resmî ses videosu · 02:13",
+          "credit": "Ada Müzik",
+          "caption": "Ada Müzik’in resmî “Esaretin Böylesi” videosu; başlıkta Deniz Aksoy’un adı ve Ada Müzik künyesi yer alır. Video, albümün 4. parçasını Deniz Aksoy’un yorumuyla yayımlar."
         }
       ]
     },
@@ -1485,7 +1521,7 @@
         "Sezen Aksu – Dua: 67. final / 68. gala"
       ],
       "evidence": [
-        "Türk dizi müziği kayıtlarına göre Teoman’ın Uçurtmalar’ı 4. bölümde, Model’in Değmesin Ellerimiz’i 12. bölümde (resmî YouTube klipleriyle doğrulanır), Sezen Aksu’nun kaleminden çıkan Günseli Deniz şarkısı Kalp Ağrısı 53. bölümde, Sezen Aksu’nun 20 yıllık parçası Dua ise 67. bölümdeki düğün finalinden 68. bölüme (Emir’in Yolu 1. bölüm) geçişte kullanılır."
+        "Türk dizi müziği kayıtlarına göre Teoman’ın Uçurtmalar’ı 4. bölümde, Model’in Değmesin Ellerimiz’i 12. bölümde (resmî YouTube klipleriyle doğrulanır), Sezen Aksu’nun kaleminden çıkan Günseli Deniz şarkısı Kalp Ağrısı 53. bölümde kullanılır. Gazetepress’in 29.06.2012 tarihli haberine göre Sezen Aksu’nun Dua adlı parçası ise 67. bölüm finalinde Feriha’nın düğününde vurulduğu anda çalar."
       ],
       "media": [
         {
@@ -1565,7 +1601,7 @@
         "Kalıcı kampüs: Beykent Üniversitesi (Sarıyer)"
       ],
       "evidence": [
-        "Yapım kayıtları ve çekim yeri rehberleri (callejerosdizis.com), ilk bölümlerdeki kampüs sahnelerinin İstanbul Bilgi Üniversitesi’nde (Kazım Karabekir Cd. No:13, Eyüp) çekildiğini, ardından çekimlerin kalıcı olarak Beykent Üniversitesi’ne (Hadım Koruyolu Cd. No:19, Ayazağa/Sarıyer) taşındığını doğruluyor."
+        "Çekim yeri rehberi Callejeros Dizis’e göre ilk bölümlerdeki kampüs sahneleri İstanbul Bilgi Üniversitesi’nin Kazım Karabekir Cd. No:13, Eyüp adresindeki kampüsünde çekildi; ardından çekimler kalıcı olarak Beykent Üniversitesi’ne (Hadım Koruyolu Cd. No:19, Ayazağa/Sarıyer) taşındı. 2011’deki bir basın haberi ise Bilgi Üniversitesi’nin Kuştepe (Şişli) kampüsünü anıyor; ilk kampüsün ilçesi kaynaklar arasında çelişiyor."
       ],
       "media": [
         {
@@ -1676,7 +1712,7 @@
         "Tülin Atabeyli: Ebru Unurtan → Çiğdem İrtem"
       ],
       "evidence": [
-        "Resmî kadro listeleri üç oyuncu değişimini de doğruluyor: Murat Onuk, 2. sezondan itibaren Eray Özbal’ın yerini aldı; Pelin Ermiş, Gülsüm rolünde Türkü Turan’ın yerine geçti; Çiğdem İrtem ise Lara’nın annesi Tülin Atabeyli rolünde Ebru Unurtan’ın yerini aldı."
+        "Kadro kayıtlarına göre Murat Onuk, 2. sezondan itibaren Eray Özbal’ın yerini aldı; Pelin Ermiş, Gülsüm rolünde Türkü Turan’ın yerine geçti; Çiğdem İrtem ise Lara’nın annesi Tülin Atabeyli rolünde Ebru Unurtan’ın yerini aldı. Yapımın kendi resmî kadro sayfası bu değişimlerden yalnızca Pelin Ermiş’i doğruluyor; diğer adlar ikincil kadro kayıtlarına dayanıyor."
       ]
     },
     "37": {
@@ -1742,7 +1778,7 @@
         "Gülsüm’ün öğretmen olduğu bölge: Doğu Anadolu"
       ],
       "evidence": [
-        "Resmî Adını Feriha Koydum kanalı Feriha’yı Halil’in vurduğunu doğruluyor. Emir’in Yolu 1. bölümde Mehmet Türkmenistan’a taşındı; Gülsüm Doğu Anadolu’da öğretmen oldu, Kaan’ı ise Koray büyütmeye başladı. Rıza, Feriha’nın köyden gelen sütkardeşi Zülal’i (Beril Kayar) İstanbul’a getirdi. Yavuz Sancaktar, Feriha’nınkiyle yan yana olan babasının mezarını ziyaret etti. Zehra da kurşunlarda öldü; ancak ona bir mezar gösterilmedi."
+        "Resmî Adını Feriha Koydum kanalı Feriha’yı Halil’in vurduğunu doğruluyor. 68. bölüm ve sonrasına dair ayrıntılar (Mehmet’in Türkmenistan’a taşınması, Gülsüm’ün Doğu Anadolu’da öğretmen olması, Kaan’ı Koray’ın büyütmeye başlaması) dönemin ikincil inceleme ve bölüm özetlerine dayanıyor. Rıza, Feriha’nın köyden gelen sütkardeşi Zülal’i (Beril Kayar) İstanbul’a getirdi. Zehra’nın da kurşunlarda öldüğü ve ona bir mezar gösterilmediği yalnızca ikincil bir dönem yazısında geçiyor."
       ],
       "plate": "kronoloji",
       "media": [
@@ -1785,7 +1821,7 @@
         "Feriha’nın aynası: Altın varaklı dev boy aynası"
       ],
       "evidence": [
-        "Yılmazların dairesinin The Sims 4’te yeniden yaratılması üzerine yapılan bir Onedio incelemesinde bu detaylar belgelenir: Birbirini tutmayan yemek sandalyeleri, Ömer’in masaya göre fazla alçak taburesi ve Feriha’nın bez dolabı; hepsinin karşısında Feriha’nın odasına hâkim olan görkemli altın varaklı ayna."
+        "Yılmazların dairesinin The Sims 4’te yeniden yaratılması üzerine yapılan bir Onedio incelemesinin metni, birbirini tutmayan yemek sandalyelerini, Ömer’in masaya göre fazla alçak taburesini ve Feriha’nın bez dolabını anlatır. İncelemedeki karelerde Feriha’nın odasında duvara yaslanmış, oymalı çerçeveli, altın renkli büyük bir boy aynası görünür; yazıda aynanın adı geçmez."
       ],
       "media": [
         {
@@ -1929,7 +1965,7 @@
         "Hazal Kaya’nın ATV dizisi (rolü): Son Yaz - Balkanlar 1912 (Emine)"
       ],
       "evidence": [
-        "67. bölüm finali 7,95 reyting aldı. Emir’in Yolu’nun 13 bölümü 7 Eylül – 30 Kasım 2012 arasında Cuma akşamları yayımlandı. Hazal Kaya, sözleşmesi bitince diziden ayrıldı ve ATV’nin Son Yaz - Balkanlar 1912 dizisinde Emine rolünü üstlendi."
+        "Onedio’nun 2026 tarihli derlemesine göre 67. bölüm finali 7,95 reyting aldı; bu rakam ikincil bir derleme olup TİAK tablosuyla doğrulanmadı. Emir’in Yolu’nun 13 bölümü 7 Eylül – 30 Kasım 2012 arasında Cuma akşamları yayımlandı. Hazal Kaya, ATV’nin Son Yaz - Balkanlar 1912 dizisinde Emine rolünü üstlendi; 2012’deki bir röportajında ekibin kendisi olmadan devam etme kararı aldığını söyledi."
       ],
       "plate": "kronoloji",
       "media": [
@@ -2067,7 +2103,7 @@
         "Hazal Kaya’nın itirazı: Travma işlenmiyor; Feriha hemen sevgilisiyle buluşmaya gidiyor"
       ],
       "evidence": [
-        "Vahide Perçin ile Deniz Uğur, 2. sezon boyunca meme kanseri tedavisi gördü. Vahide Perçin tedavi için diziden ayrıldı ve Zehra’nın köye gittiği söylendi; Deniz Uğur ise perukla ekrana döndü. Ayşegül Çıdamlı, Hazal Kaya’nın senaryodaki bekaret kontrolü sahnesini reddettiğini ve Kaya’nın annesinin kurucu ortaklarından olduğu Mor Çatı’yı gerekçe gösterdiğini öne sürdü. Kaya ise senaryo travmayı gereğince işleseydi sahneyi çekebileceğini, ancak Feriha’nın hemen ardından sevgilisiyle buluşmaya gönderildiği için itiraz ettiğini söyledi."
+        "Vahide Perçin (dönemin künyelerinde Vahide Gördüm) ile Deniz Uğur, 2. sezon boyunca meme kanseri tedavisi gördü. Vahide Perçin tedavi için diziden ayrıldı ve Zehra’nın köye gittiği söylendi; Deniz Uğur ise peruk olmadığını belirterek protez saçla ekrana döndü. Ayşegül Çıdamlı, Hazal Kaya’nın senaryodaki bekaret kontrolü sahnesini reddettiğini ve Kaya’nın annesinin kurucu ortaklarından olduğu Mor Çatı’yı gerekçe gösterdiğini öne sürdü. Kaya ise senaryo travmayı gereğince işleseydi sahneyi çekebileceğini, ancak Feriha’nın hemen ardından sevgilisiyle buluşmaya gönderildiği için itiraz ettiğini söyledi."
       ],
       "media": [
         {
@@ -2201,7 +2237,7 @@
         "Ne evet ne hayır diyebilir; yüzüğü evleneceği zaman takacağını söyler."
       ],
       "evidence": [
-        "24. bölümde Emir, Feriha’ya evlenme teklif eder ve yüzüğü verir. Teklif karşısında neye uğradığını şaşıran Feriha kararsız kalır; Zehra’ya “Kabul edemedim... Ne evet ne hayır diyemedim. Evleneceğim zaman takacağımı söyledim.” der. Yüzük Feriha’da kalır ama parmağına hemen takılmaz."
+        "24. bölümde Emir, Feriha’ya evlenme teklif eder ve yüzüğü verir. Teklif karşısında neye uğradığını şaşıran Feriha kararsız kalır; Zehra’ya kabul edemediğini, evet ya da hayır diyemediğini ve yüzüğü evleneceği zaman takacağını söylediğini anlatır. Yüzük Feriha’da kalır ama parmağına hemen takılmaz."
       ],
       "media": [
         {
@@ -2251,7 +2287,7 @@
         "Medyapım’ın sponsorluğu: 10 yıllık ana sponsorluk"
       ],
       "evidence": [
-        "Şubat 2026’da Türk mahkemeleri, 14 yıldır süren telif davasını sonuçlandırdı. Davayı ilk olarak Gülten Dayıoğlu’nun oğlu Murat Dayıoğlu ve merhum eşi Cevdet Dayıoğlu açtı. Mahkeme, Adını Feriha Koydum’un senaryosunun Gülten Dayıoğlu’nun Yeşil Kiraz romanıyla benzerlik ve bağlantı taşıdığına hükmetti (Birsen Altuntaş’ın Onedio ve BirGün’deki haberlerine göre). Kararın ardından Fatih Aksoy, Melis Civelek ve Murat Saygı, Dayıoğlu’nu şahsen ziyaret etti. Medyapım, Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıl boyunca ana sponsor olma sözü verdi; şirket ayrıca Dayıoğlu Sanat Ltd. ile ekran uyarlamaları ve biyografik bir belgesel geliştirmek üzere ilke anlaşması imzaladı."
+        "Şubat 2026’da Türk mahkemeleri, 14 yıldır süren telif davasını sonuçlandırdı. Mahkeme, Adını Feriha Koydum’un senaryosunun Gülten Dayıoğlu’nun Yeşil Kiraz romanıyla benzerlik ve bağlantı taşıdığına hükmetti (Birsen Altuntaş’ın haberine ve Cumhuriyet’in 14.02.2026 tarihli aktarımına göre). Kararın ardından Fatih Aksoy, Melis Civelek ve Murat Saygı, Dayıoğlu’nu şahsen ziyaret etti. Medyapım, Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıl boyunca ana sponsor olma sözü verdi; şirket ayrıca Dayıoğlu Sanat Ltd. ile ekran uyarlamaları ve biyografik bir belgesel geliştirmek üzere ilke anlaşması imzaladı. Not: Davayı ilk olarak Murat Dayıoğlu ile Cevdet Dayıoğlu’nun açtığı bilgisi doğrulanamadı; 2011’deki haberde davayı Gülten Dayıoğlu açmış görünüyor, 2026 haberleri ise Murat Dayıoğlu’nu yazarın avukatı olarak anıyor."
       ],
       "media": [
         {

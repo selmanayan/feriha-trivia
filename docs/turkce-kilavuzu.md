@@ -35,6 +35,7 @@ Kurallar:
 - `key.json` içindeki `correctId`, `exam.json` içindeki seçenek kimliğini (`a`, `b`, `c`, `d`) gösterir. Seçenekler her denemede karıştırıldığı için konum numarası kullanılmaz.
 - `answer` dizisi, doğru seçeneğin hücrelerini aynı sırayla ve `parts` etiketleriyle yansıtır.
 - `evidence` kısa bir açıklama ve bölüm kanıtı sunar. Kaynak tartışması ana anlatının önüne geçmemelidir.
+- Fotoğraf ve video kanıtları `data/key.json` içindeki `media` alanında tutulur; şema, boyut sınırları ve kaynak/atıf kuralları için [EVIDENCE.md](EVIDENCE.md) dosyasına bakın.
 - Cevap metni değiştirildiğinde `correctId` ve `answer` birlikte güncellenmelidir.
 
 ## 4. Yayın öncesi kontrol listesi

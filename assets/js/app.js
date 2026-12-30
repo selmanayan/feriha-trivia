@@ -225,7 +225,7 @@ function landingHtml() {
             <span class="hero__line">Koydum</span>
           </h1>
           <p class="hero__subtitle">50 soruluk bilgi sınavı: beş seviye, tek doğru cevap.</p>
-          <p class="hero__lead">Adını Feriha Koydum ve Emir’in Yolu üzerine 50 soru. Soruyu oku, seçeneğini işaretle ve cevabını kilitle. Doğru cevabı bölüm kanıtıyla birlikte hemen gör.</p>
+          <p class="hero__lead">Adını Feriha Koydum ve Emir’in Yolu üzerine 50 soru. Soruyu oku, seçeneğini işaretle ve cevabını kilitle. Doğru cevabı bölüm kanıtıyla, fotoğraf ve video kanıtlarıyla birlikte hemen gör.</p>
           <div class="hero__actions">
             <button type="button" class="btn btn--primary btn--lg" ${ctaAttr}>${ctaLabel} ${icon('arrowRight')}</button>
             <button type="button" class="btn btn--ghost btn--lg" data-scroll="nasil">Nasıl işler?</button>
@@ -275,7 +275,7 @@ function landingHtml() {
           <li class="step">
             <span class="step__num">02</span>
             <h3 class="step__title">Cevabını kilitle</h3>
-            <p class="step__text">“Cevabı kilitle”ye bastığında cevabın kesinleşir. Doğru cevabı ve bölüm kanıtını hemen görürsün. Kilitledikten sonra cevabını değiştiremezsin.</p>
+            <p class="step__text">“Cevabı kilitle”ye bastığında cevabın kesinleşir. Doğru cevabı, bölüm kanıtını ve varsa fotoğraf/video kanıtlarını hemen görürsün. Kilitledikten sonra cevabını değiştiremezsin.</p>
           </li>
           <li class="step">
             <span class="step__num">03</span>

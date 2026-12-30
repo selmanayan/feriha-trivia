@@ -317,11 +317,15 @@ export function createEvidence({ dialog, getMedia } = {}) {
       img.hidden = true;
       if (errorEl) errorEl.hidden = false;
     };
-    if (img.complete && img.naturalWidth > 0) done();
-    else {
-      img.addEventListener('load', done, { once: true });
-      img.addEventListener('error', fail, { once: true });
+    if (img.complete) {
+      // The image may have settled before the listener attaches (cache hit or cached
+      // error); in that case load/error events will never fire, so settle immediately.
+      if (img.naturalWidth > 0) done();
+      else fail();
+      return;
     }
+    img.addEventListener('load', done, { once: true });
+    img.addEventListener('error', fail, { once: true });
   }
 
   function viewerHtml(item) {
