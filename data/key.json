@@ -648,6 +648,36 @@
       ],
       "evidence": [
         "ADA Müzik etiketiyle yayımlanan (℗ 2012, 1 saat 12 dakika) 38 parçalık albüm, Nail Yurtsever ile Cem Tuncer’e 2012’de 39. Altın Kelebek Ödülleri’nde En İyi Dizi Müziği ödülünü kazandırdı. Resmî CD kitapçığı 3. parçanın (Kader) bestecisi olarak Turhan Yapıştıran’ı, 4. parçanın (Esaretin Böylesi) söz yazarı ve bestecisi olarak Deniz Aksoy’u gösteriyor; dijital mağaza künyeleri ise Yurtsever ile Tuncer’i albümün icracıları ve bestecileri arasında anıyor."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q31-ada-muzik-kunye",
+          "caption": "ADA Müzik'in 4 Nisan 2012 tarihli duyurusu: 38 eserlik albümde “Kader” Turhan Yapıştıran'a, “Esaretin Böylesi”nin söz ve müziği Deniz Aksoy'a ait.",
+          "credit": "ADA Müzik (resmî etiket blogu)",
+          "sourceLabel": "ADA Müzik · 04.04.2012",
+          "sourceUrl": "https://adamuzikyapim.blogspot.com/2012/04/adn-feriha-koydum-dizi-muzikleri-albumu.html",
+          "src": "assets/evidence/q31/q31-ada-muzik-kunye-1400.webp",
+          "thumb": "assets/evidence/q31/q31-ada-muzik-kunye-480.webp",
+          "width": 1400,
+          "height": 850,
+          "visualKind": "document",
+          "alt": "ADA Müzik blogunun 4 Nisan 2012 tarihli duyurusu: albüm kapağı ve 38 eserlik albümde Kader ile Esaretin Böylesi'nin kredi paragrafı."
+        },
+        {
+          "type": "photo",
+          "id": "q31-apple-music-liste",
+          "caption": "Apple Music albüm sayfası: 3. parça “Kader”, 4. parça “Esaretin Böylesi (feat. Deniz Aksoy)” olarak numaralı; kapakta Nail Yurtsever ve Cem Tuncer künyesi var.",
+          "credit": "Apple Music / ADA Müzik",
+          "sourceLabel": "Apple Music · albüm sayfası",
+          "sourceUrl": "https://music.apple.com/tr/album/ad%C4%B1n%C4%B1-feriha-koydum-orijinal-film-m%C3%BCzi%C4%9Fi/896872835",
+          "src": "assets/evidence/q31/q31-apple-music-liste-1400.webp",
+          "thumb": "assets/evidence/q31/q31-apple-music-liste-480.webp",
+          "width": 1400,
+          "height": 880,
+          "visualKind": "document",
+          "alt": "Apple Music albüm sayfası: Adını Feriha Koydum film müziği kapağı, Cem Tuncer ve Nail Yurtsever adları, 3. sırada Kader ve 4. sırada Esaretin Böylesi (feat. Deniz Aksoy)."
+        }
       ]
     },
     "32": {
@@ -660,6 +690,22 @@
       ],
       "evidence": [
         "Emir’in Yolu’nda kadroya katılan oyunculardan Gizem Karaca, Yavuz Sancaktar’ın kardeşi Güneş Sancaktar’ı; Furkan Andıç, Selim Sarrafoğlu’nu; Zeynep Çamcı, Can Serter’i; Damla Debre ise Pınar’ı canlandırdı. Dizi, 68–80. bölümler arasında bu yeni kadroyla devam etti."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q32-emirin-yolu-kadro",
+          "caption": "Med Yapım resmî kadro sayfası portreleri (karşılaştırma; üst sıra (a)-(b), alt sıra (c)-(d)): (a) Gizem Karaca–Güneş Sancaktar, (b) Furkan Andıç–Selim, (c) Zeynep Çamcı–Can, (d) Damla Debre–Pınar.",
+          "credit": "Med Yapım (yapımcı, resmî kadro sayfası)",
+          "sourceLabel": "Med Yapım · resmî kadro sayfası",
+          "sourceUrl": "https://medyapim.com/tv-programlari/adini-feriha-koydum/",
+          "src": "assets/evidence/q32/q32-emirin-yolu-kadro-1400.webp",
+          "thumb": "assets/evidence/q32/q32-emirin-yolu-kadro-480.webp",
+          "width": 976,
+          "height": 1400,
+          "visualKind": "comparison",
+          "alt": "Med Yapım kadro sayfasından dört oyuncu portresinin 2x2 karşılaştırma kompoziti: Gizem Karaca, Furkan Andıç, Zeynep Çamcı ve Damla Debre."
+        }
       ]
     },
     "33": {
@@ -672,6 +718,76 @@
       ],
       "evidence": [
         "Türk dizi müziği kayıtlarına göre Teoman’ın Uçurtmalar’ı 4. bölümde, Model’in Değmesin Ellerimiz’i 12. bölümde (resmî YouTube klipleriyle doğrulanır), Sezen Aksu’nun kaleminden çıkan Günseli Deniz şarkısı Kalp Ağrısı 53. bölümde, Sezen Aksu’nun 20 yıllık parçası Dua ise 67. bölümdeki düğün finalinden 68. bölüme (Emir’in Yolu 1. bölüm) geçişte kullanılır."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q33-ucurtmalar-bolum-4",
+          "caption": "4. bölümün finali (01:52:18–01:54:19): otomatik altyazıda Teoman'ın Uçurtmalar şarkısının sözleri akıyor; kare jenerik öncesi kırmızı ışıkta Feriha'yı gösteriyor.",
+          "credit": "Adını Feriha Koydum resmî YouTube kanalı (Medyapım)",
+          "sourceLabel": "YouTube · 4. bölüm · 01:52:18",
+          "sourceUrl": "https://www.youtube.com/watch?v=KrLItbrSnZs&t=6738s",
+          "provider": "youtube",
+          "videoId": "KrLItbrSnZs",
+          "title": "Adını Feriha Koydum 4. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 6738,
+          "poster": "assets/evidence/q33/q33-ucurtmalar-bolum-4-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "end": 6859
+        },
+        {
+          "type": "video",
+          "id": "q33-degmesin-ellerimiz-bolum-12",
+          "caption": "Resmî Adını Feriha Koydum kanalı, 12. bölüm klibini “Değmesin Ellerimiz - Model - Adını Feriha Koydum 12. Bölüm” başlığıyla yayımlıyor; karede Emir yakın planda.",
+          "credit": "Adını Feriha Koydum resmî YouTube kanalı (Medyapım)",
+          "sourceLabel": "YouTube · 12. bölüm klibi",
+          "sourceUrl": "https://www.youtube.com/watch?v=51c10PjcH-E",
+          "provider": "youtube",
+          "videoId": "51c10PjcH-E",
+          "title": "Değmesin Ellerimiz - Model - Adını Feriha Koydum 12. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 0,
+          "poster": "assets/evidence/q33/q33-degmesin-ellerimiz-bolum-12-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "end": 270
+        },
+        {
+          "type": "video",
+          "id": "q33-kalp-agrisi-bolum-53",
+          "caption": "53. bölümün sonu (≈01:45:25–01:47:10): Feriha gece sokakta, ardından jenerik; resmî Dailymotion klibinin 04:19'dan itibaren altyazısı Kalp Ağrısı sözlerini veriyor.",
+          "credit": "Adını Feriha Koydum resmî YouTube kanalı (Medyapım)",
+          "sourceLabel": "YouTube · 53. bölüm · 01:45:25",
+          "sourceUrl": "https://www.youtube.com/watch?v=_A8LHB1qTgY&t=6325s",
+          "provider": "youtube",
+          "videoId": "_A8LHB1qTgY",
+          "title": "Adını Feriha Koydum 53. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 6325,
+          "poster": "assets/evidence/q33/q33-kalp-agrisi-bolum-53-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "end": 6430
+        },
+        {
+          "type": "photo",
+          "id": "q33-gazetepress-dua",
+          "caption": "Gazetepress (29.06.2012): Feriha düğününde vurulduğu anda Sezen Aksu'nun “Dua” adlı parçası çalıyor; haberde bölüm numarası veya 68. gala geçmiyor.",
+          "credit": "Gazetepress",
+          "sourceLabel": "Gazetepress · 29.06.2012",
+          "sourceUrl": "https://gazetepress.com/2012/06/29/ferihanin-dugununde-calan-sarki-sezen-aksunun-kutlamasiydi/",
+          "src": "assets/evidence/q33/q33-gazetepress-dua-1400.webp",
+          "thumb": "assets/evidence/q33/q33-gazetepress-dua-480.webp",
+          "width": 1400,
+          "height": 1180,
+          "visualKind": "document",
+          "alt": "Gazetepress'in 29 Haziran 2012 tarihli haberi: Feriha'nın düğününde vurulduğu anda Sezen Aksu'nun Dua adlı parçası çalıyor; başlıkta Kutlama ve Dua adları var."
+        }
       ]
     },
     "34": {
@@ -682,6 +798,36 @@
       ],
       "evidence": [
         "Yapım kayıtları ve çekim yeri rehberleri (callejerosdizis.com), ilk bölümlerdeki kampüs sahnelerinin İstanbul Bilgi Üniversitesi’nde (Kazım Karabekir Cd. No:13, Eyüp) çekildiğini, ardından çekimlerin kalıcı olarak Beykent Üniversitesi’ne (Hadım Koruyolu Cd. No:19, Ayazağa/Sarıyer) taşındığını doğruluyor."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q34-bilgi-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre ilk bölümlerde Bilgi Üniversitesi (Eyüp) kullanıldı; sayfa ardından Beykent Üniversitesi'ne geçildiğini yazıyor.",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 26.05.2021)",
+          "sourceLabel": "Callejeros Dizis · 26.05.2021",
+          "sourceUrl": "https://callejerosdizis.com/istanbul-bilgi-universitesi/",
+          "src": "assets/evidence/q34/q34-bilgi-callejeros-1400.webp",
+          "thumb": "assets/evidence/q34/q34-bilgi-callejeros-480.webp",
+          "width": 1400,
+          "height": 1385,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in İstanbul Bilgi Üniversitesi sayfası: Emniyettepe, Kazım Karabekir Cd. No:13, Eyüp adresi ve ilk bölümlerdeki ilk üniversite olduğu notu."
+        },
+        {
+          "type": "photo",
+          "id": "q34-beykent-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre Bilgi'den sonra geçilen Beykent Üniversitesi (Sarıyer), dizinin finaline dek kullanılan kalıcı kampüs.",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 23.05.2021)",
+          "sourceLabel": "Callejeros Dizis · 23.05.2021",
+          "sourceUrl": "https://callejerosdizis.com/beykent-universitesi/",
+          "src": "assets/evidence/q34/q34-beykent-callejeros-1400.webp",
+          "thumb": "assets/evidence/q34/q34-beykent-callejeros-480.webp",
+          "width": 1114,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in Beykent Üniversitesi sayfası: Ayazağa, Hadım Koruyolu Cd. No:19, Sarıyer adresi ve Bilgi'den sonra kalıcı üniversite olduğu notu."
+        }
       ]
     },
     "35": {
@@ -694,6 +840,64 @@
       ],
       "evidence": [
         "Çekim yeri rehberlerine (callejerosdizis.com) göre Haldun’un ilk oteli A’jia Hotel (Kanlıca/Beykoz), Ünal’ın ilk dönem “Hills” kulübü 8th Hill (Kuruçeşme/Beşiktaş), Hande’nin ailesinin çiftliği Kozanoğlu Çiftliği (Beykoz), “Emir ile Feriha’nın bankı”nın bulunduğu hastane ise Gebze, Kocaeli’deki Anadolu Sağlık Merkezi’dir. A’jia Hotel’in adresi Türk butik otel kayıtlarıyla da doğrulanır."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q35-ajia-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre Haldun'un ilk oteli ve Feriha'nın çalıştığı yer A'jia Hotel (Kanlıca/Beykoz).",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 27.05.2021)",
+          "sourceLabel": "Callejeros Dizis · 27.05.2021",
+          "sourceUrl": "https://callejerosdizis.com/ajia-hotel/",
+          "src": "assets/evidence/q35/q35-ajia-callejeros-1400.webp",
+          "thumb": "assets/evidence/q35/q35-ajia-callejeros-480.webp",
+          "width": 1054,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in A'jia Hotel sayfası: Kanlıca, Beykoz adresi ve Haldun'un oteli olarak Feriha'nın çalıştığı yer notu."
+        },
+        {
+          "type": "photo",
+          "id": "q35-8th-hill-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre “Hills” kulübünü canlandıran mekân, Kuruçeşme/Beşiktaş'taki 8th Hill (Muallim Naci Cd. No:77).",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 27.05.2021)",
+          "sourceLabel": "Callejeros Dizis · 27.05.2021",
+          "sourceUrl": "https://callejerosdizis.com/8th-hill/",
+          "src": "assets/evidence/q35/q35-8th-hill-callejeros-1400.webp",
+          "thumb": "assets/evidence/q35/q35-8th-hill-callejeros-480.webp",
+          "width": 1217,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in 8th Hill sayfası: Kuruçeşme, Beşiktaş adresi ve Hills kulübünü canlandıran ilk bölüm mekânı notu."
+        },
+        {
+          "type": "photo",
+          "id": "q35-kozanoglu-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre Hande'nin arkadaşlarını ağırladığı kır evi, Beykoz'daki Kozanoğlu Çiftliği (Cumhuriyet Mh., Tambur Çk Sk No:13).",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 13.04.2021)",
+          "sourceLabel": "Callejeros Dizis · 13.04.2021",
+          "sourceUrl": "https://callejerosdizis.com/granja-kozanoglu-ciftligi-beykoz/",
+          "src": "assets/evidence/q35/q35-kozanoglu-callejeros-1400.webp",
+          "thumb": "assets/evidence/q35/q35-kozanoglu-callejeros-480.webp",
+          "width": 1342,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in Kozanoğlu Çiftliği sayfası: Beykoz adresi ve Hande'nin arkadaşlarını ağırladığı kır evi notu."
+        },
+        {
+          "type": "photo",
+          "id": "q35-asm-callejeros",
+          "caption": "Fan mekân rehberi Callejeros Dizis'e göre Emir ile Feriha'nın bankının hastanesi, Gebze/Kocaeli'deki Anadolu Sağlık Merkezi (İstanbul dışında).",
+          "credit": "Callejeros Dizis (fan mekân rehberi, 27.05.2021)",
+          "sourceLabel": "Callejeros Dizis · 27.05.2021",
+          "sourceUrl": "https://callejerosdizis.com/anadolu-saglik-merkezi/",
+          "src": "assets/evidence/q35/q35-asm-callejeros-1400.webp",
+          "thumb": "assets/evidence/q35/q35-asm-callejeros-480.webp",
+          "width": 1016,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Callejeros Dizis'in Anadolu Sağlık Merkezi sayfası: Gebze, Kocaeli adresi ve Emir ile Feriha'nın bankının bulunduğu hastane notu."
+        }
       ]
     },
     "36": {
@@ -716,6 +920,50 @@
       ],
       "evidence": [
         "Eda Ece, Pis Yedili’de Günçiçek “Cimbom” Seymen rolüyle başrole geçmeden önce Adını Feriha Koydum’da Deniz adlı bir karakterle konuk oyuncu olarak yer aldı. Lara Atabeyli’yi canlandıran Feyza Civelek, ortak senarist Melis Civelek’in kızıdır; Feyza, annesinin senaryo ekibiyle çalıştığı beş dizinin (Adını Feriha Koydum, Güllerin Savaşı, Bir Umut Yeter, Sol Yanım ve Kızılcık Şerbeti) ilkinde rol aldı."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q37-eda-ece-deniz",
+          "caption": "Onedio'nun 14.12.2020 tarihli derlemesi Eda Ece'nin Adını Feriha Koydum'da konuk oyuncu olduğunu belirtiyor; karede koyu saçlı, siyah kıyafetli Eda Ece var.",
+          "credit": "Onedio · 14.12.2020 (dizi karesi; kare © Medyapım–Show TV)",
+          "sourceLabel": "Onedio · 14.12.2020",
+          "sourceUrl": "https://onedio.com/haber/yildiz-argun-un-bilinmeyen-bir-yuzu-daha-varmis-biraz-esmer-ustelik-siyah-sacli-946846",
+          "src": "assets/evidence/q37/q37-eda-ece-deniz-1400.webp",
+          "thumb": "assets/evidence/q37/q37-eda-ece-deniz-480.webp",
+          "width": 1200,
+          "height": 1197,
+          "visualKind": "frame",
+          "alt": "Onedio derlemesindeki kare: siyah kıyafetli, koyu saçları toplu Eda Ece altın çerçeveli tablo önünde yandan bakıyor."
+        },
+        {
+          "type": "photo",
+          "id": "q37-feyza-civelek-lara",
+          "caption": "Feyza Civelek, yapımcı Med Yapım'ın resmî kadro sayfasında Lara rolüyle listeleniyor.",
+          "credit": "Med Yapım (yapımcı, resmî kadro sayfası)",
+          "sourceLabel": "Med Yapım · resmî kadro sayfası",
+          "sourceUrl": "https://medyapim.com/tv-programlari/adini-feriha-koydum/",
+          "src": "assets/evidence/q37/q37-feyza-civelek-lara-1400.webp",
+          "thumb": "assets/evidence/q37/q37-feyza-civelek-lara-480.webp",
+          "width": 800,
+          "height": 1147,
+          "visualKind": "portrait",
+          "alt": "Med Yapım kadro sayfasındaki portre: uzun kahverengi saçlı, kırmızı üst giyen Feyza Civelek objektife bakıyor."
+        },
+        {
+          "type": "photo",
+          "id": "q37-melis-civelek-cnn",
+          "caption": "CNN Türk (26.12.2025): Kızılcık Şerbeti'nin senaristi Melis Civelek, Feyza Civelek'in annesidir.",
+          "credit": "CNN Türk · 26.12.2025",
+          "sourceLabel": "CNN Türk · 26.12.2025",
+          "sourceUrl": "https://www.cnnturk.com/magazin/kizilcik-serbetinin-senaristi-kimdir-feyza-civelekin-annesi-melis-civelek-kimdir-2360755",
+          "src": "assets/evidence/q37/q37-melis-civelek-cnn-1400.webp",
+          "thumb": "assets/evidence/q37/q37-melis-civelek-cnn-480.webp",
+          "width": 1256,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "CNN Türk'ün 26.12.2025 tarihli haberi: başlıkta Kızılcık Şerbeti'nin senaristi ve Feyza Civelek'in annesi Melis Civelek soruluyor; ilk paragraf anneliği doğruluyor."
+        }
       ]
     },
     "38": {
@@ -728,7 +976,27 @@
       "evidence": [
         "Resmî Adını Feriha Koydum kanalı Feriha’yı Halil’in vurduğunu doğruluyor. Emir’in Yolu 1. bölümde Mehmet Türkmenistan’a taşındı; Gülsüm Doğu Anadolu’da öğretmen oldu, Kaan’ı ise Koray büyütmeye başladı. Rıza, Feriha’nın köyden gelen sütkardeşi Zülal’i (Beril Kayar) İstanbul’a getirdi. Yavuz Sancaktar, Feriha’nınkiyle yan yana olan babasının mezarını ziyaret etti. Zehra da kurşunlarda öldü; ancak ona bir mezar gösterilmedi."
       ],
-      "plate": "kronoloji"
+      "plate": "kronoloji",
+      "media": [
+        {
+          "type": "video",
+          "id": "q38-feriha-katili-halil",
+          "caption": "Resmî Adını Feriha Koydum kanalının 67. bölüm klibi; açıklamasında “Feriha, Halil tarafından vurularak öldürülüyor” deniyor. Karede düğünlük Feriha gözyaşlarıyla görülüyor.",
+          "credit": "Adını Feriha Koydum resmî YouTube kanalı (Medyapım)",
+          "sourceLabel": "YouTube · 67. bölüm",
+          "sourceUrl": "https://www.youtube.com/watch?v=y8wBY-BOsIw",
+          "provider": "youtube",
+          "videoId": "y8wBY-BOsIw",
+          "title": "Feriha'nın ölümü - Adını Feriha Koydum 67. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 0,
+          "poster": "assets/evidence/q38/q38-feriha-katili-halil-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false,
+          "end": 98
+        }
+      ]
     },
     "39": {
       "correctId": "c",
@@ -750,6 +1018,36 @@
       ],
       "evidence": [
         "Yılmazların dairesinin The Sims 4’te yeniden yaratılması üzerine yapılan bir Onedio incelemesinde bu detaylar belgelenir: Birbirini tutmayan yemek sandalyeleri, Ömer’in masaya göre fazla alçak taburesi ve Feriha’nın bez dolabı; hepsinin karşısında Feriha’nın odasına hâkim olan görkemli altın varaklı ayna."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q40-yilmazlar-yemek-masasi",
+          "caption": "Yılmazların yemek masası: herkes farklı, uyumsuz sandalyede; Ömer masaya zor yetişen beyaz örtülü bir taburede oturuyor.",
+          "credit": "Onedio · 26.08.2022 (dizi karesi; kare © Medyapım–Show TV)",
+          "sourceLabel": "Onedio · 26.08.2022",
+          "sourceUrl": "https://onedio.com/haber/insandaki-tum-mutlulugu-pipetle-ruhundan-emen-feriha-nin-odasi-the-sims-4-te-her-detayiyla-yeniden-yaratildi-1090387",
+          "src": "assets/evidence/q40/q40-yilmazlar-yemek-masasi-1400.webp",
+          "thumb": "assets/evidence/q40/q40-yilmazlar-yemek-masasi-480.webp",
+          "width": 1200,
+          "height": 674,
+          "visualKind": "frame",
+          "alt": "Yılmazların yuvarlak yemek masası: Zehra, Mehmet, Rıza ve Feriha farklı sandalyelerde, Ömer ise beyaz örtülü alçak bir taburede oturuyor."
+        },
+        {
+          "type": "photo",
+          "id": "q40-ferihanin-odasi",
+          "caption": "Feriha'nın küçük odası: yamulmuş bez dolap ve üzerine yığılmış yorganlar; duvarda altın renkli çerçeveli büyük boy ayna (Onedio, 26.08.2022).",
+          "credit": "Onedio · 26.08.2022 (dizi karesi; kare © Medyapım–Show TV)",
+          "sourceLabel": "Onedio · 26.08.2022",
+          "sourceUrl": "https://onedio.com/haber/insandaki-tum-mutlulugu-pipetle-ruhundan-emen-feriha-nin-odasi-the-sims-4-te-her-detayiyla-yeniden-yaratildi-1090387",
+          "src": "assets/evidence/q40/q40-ferihanin-odasi-1400.webp",
+          "thumb": "assets/evidence/q40/q40-ferihanin-odasi-480.webp",
+          "width": 1200,
+          "height": 648,
+          "visualKind": "frame",
+          "alt": "Feriha'nın odası: yamulmuş, kırmızı örtülü bez dolap; duvarda altın renkli işlemeli çerçeveli büyük boy ayna; Feriha telefonda."
+        }
       ]
     },
     "41": {
