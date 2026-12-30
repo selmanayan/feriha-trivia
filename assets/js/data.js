@@ -4,6 +4,11 @@
 
 const cache = new Map();
 
+// Drop memoised payloads so the next load fetches fresh JSON (used between test app boots).
+export function resetDataCache() {
+  cache.clear();
+}
+
 async function fetchJson(path) {
   const res = await fetch(path, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`${path} → HTTP ${res.status}`);

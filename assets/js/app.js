@@ -8,6 +8,7 @@ import {
   hasLegacyAttempt, clearLegacyAttempt,
 } from './store.js';
 import { createAtlas } from './atlas.js';
+import { createEvidence, mediaGalleryHtml } from './evidence.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const ROUTES = new Set(['#/sinav', '#/sonuc']);
@@ -60,6 +61,7 @@ const dom = {
   main: document.getElementById('main'),
   topbarActions: document.getElementById('topbar-actions'),
   atlas: document.getElementById('atlas-dialog'),
+  evidence: document.getElementById('evidence-dialog'),
   map: document.getElementById('map-dialog'),
   confirm: document.getElementById('confirm-dialog'),
   toast: document.getElementById('toast'),
@@ -68,6 +70,7 @@ const dom = {
 let exam = null;
 let key = null;
 let atlas = null;
+let evidence = null;
 let submitting = false;
 let routeSeq = 0;
 let toastTimer = null;
@@ -448,6 +451,7 @@ function renderExam() {
         </div>
         <div class="reveal__block">
           <p class="mono-label">Kanıt</p>
+          ${mediaGalleryHtml(ans.media, { questionId: q.id })}
           ${ans.evidence.map((p) => `<p class="evidence">${esc(p)}</p>`).join('')}
         </div>
         ${plate ? plateCardHtml(plate) : ''}
@@ -766,6 +770,7 @@ function reviewItemHtml(q, s, kind) {
       </div>
       <div class="ritem__evidence">
         <p class="mono-label">Kanıt · Seviye ${tier.id} · ${esc(tier.shortName || tier.name)}</p>
+        ${mediaGalleryHtml(ans.media, { questionId: q.id })}
         ${ans.evidence.map((p) => `<p>${esc(p)}</p>`).join('')}
       </div>
       ${plate ? `<button type="button" class="ritem__plate" data-atlas-card="${esc(plate.id)}">${icon('image')}<span>Rehber Paftası ${esc(plate.no)} · ${esc(plate.title)} — aç</span></button>` : ''}
@@ -1187,6 +1192,10 @@ async function boot() {
     return;
   }
   atlas = createAtlas({ dialog: dom.atlas, store, onUnlock: handleAtlasUnlock });
+  evidence = createEvidence({
+    dialog: dom.evidence,
+    getMedia: (id) => key?.answers?.[String(id)]?.media || [],
+  });
   bindEvents();
   renderRoute();
   window.setInterval(tickTimer, 1000);
