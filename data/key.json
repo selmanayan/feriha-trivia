@@ -438,6 +438,26 @@
       ],
       "evidence": [
         "3. bölümde Rıza’yla köy tarlalarını satmayı tartışan Zehra, ikizler doğmadan önce üç bebeğini kucağına almadan toprağa verdiğini anlatır: “Üç tane bebeğimi ben koynuma almadan toprağa verdim.”"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q11-zehra-uc-bebek",
+          "caption": "Zehra, Rıza’ya tarlayı satmamasını savunurken ikizler doğmadan önce üç bebeğini kucağına almadan toprağa verdiğini söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 54:21",
+          "sourceUrl": "https://www.youtube.com/watch?v=kQ4Y6EPljPk&t=3261s",
+          "provider": "youtube",
+          "videoId": "kQ4Y6EPljPk",
+          "title": "Adını Feriha Koydum 3. Bölüm — Zehra’nın Rıza’ya itirazı",
+          "channel": "Adını Feriha Koydum",
+          "start": 3261,
+          "end": 3301,
+          "poster": "assets/evidence/q11/q11-zehra-uc-bebek-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "12": {
@@ -447,6 +467,40 @@
       ],
       "evidence": [
         "3. bölümde bankada Rıza, yalnızca kendi hissesi üzerinden kredi isterken “Beş kardeşiz” diyerek durumu açıklar; ancak kredi görevlisi ortak mülkiyetli bir tapuyu teminat olarak kabul etmez."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q12-banka-hisseli-tapu",
+          "caption": "Rıza bankada hisseli tapuyu teminat göstermek ister; tapunun beş kardeş arasında paylaşıldığını söyler, görevli hisseli tapuyu teminat olarak kabul etmez.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 41:01",
+          "sourceUrl": "https://www.youtube.com/watch?v=kQ4Y6EPljPk&t=2461s",
+          "provider": "youtube",
+          "videoId": "kQ4Y6EPljPk",
+          "title": "Adını Feriha Koydum 3. Bölüm — bankada hisseli tapu",
+          "channel": "Adını Feriha Koydum",
+          "start": 2461,
+          "end": 2488,
+          "poster": "assets/evidence/q12/q12-banka-hisseli-tapu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "photo",
+          "id": "q12-tapu-bankada",
+          "caption": "Bankada Rıza, fotoğraflı kimlik sayfası açık tapu belgesini görevlinin karşısında tutuyor; belgenin beş kardeşe ait olduğu ve kabul edilmediği bağlantılı video klipte anlatılır.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 00:14",
+          "sourceUrl": "https://www.youtube.com/watch?v=MUDfNNrgyOU&t=14s",
+          "src": "assets/evidence/q12/q12-tapu-bankada-1400.webp",
+          "thumb": "assets/evidence/q12/q12-tapu-bankada-480.webp",
+          "width": 1400,
+          "height": 788,
+          "visualKind": "frame",
+          "alt": "Bankada Rıza, fotoğraflı kimlik sayfası açık tapu belgesini banko görevlisinin karşısında elinde tutuyor."
+        }
       ]
     },
     "13": {
@@ -456,6 +510,40 @@
       ],
       "evidence": [
         "3. bölümde karakolda komiser, Ünal ile Emir’e görevlilerin neden kasten hırsızlıktan şüphelendiğini anlatır: Mehmet yanında tam da o lüks arabanın dergiden kesilmiş bir fotoğrafını taşımaktadır: “Adam dergiden arabanın resmini kesmiş ya.”"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q13-dergi-kesigi",
+          "caption": "Mehmet’in üzerinde çıkan dergiden kesilmiş araba fotoğrafı; görevliler bu kesik fotoğrafı planlı hırsızlık şüphesinin gerekçesi olarak anlatır.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 03:25",
+          "sourceUrl": "https://www.youtube.com/watch?v=RqbSSOQjgCA&t=205s",
+          "src": "assets/evidence/q13/q13-dergi-kesigi-1400.webp",
+          "thumb": "assets/evidence/q13/q13-dergi-kesigi-480.webp",
+          "width": 1400,
+          "height": 788,
+          "visualKind": "frame",
+          "alt": "Karakolda bir görevlinin elleri, dergi sayfasından kesilmiş siyah araba fotoğrafını tutuyor; arkada derginin diğer araç fotoğrafları görünüyor."
+        },
+        {
+          "type": "video",
+          "id": "q13-karakol-dergi-ittihami",
+          "caption": "Karakolda görevliler, Mehmet’in yanında çıkan dergiden kesilmiş araba fotoğrafını planlı hırsızlık şüphesine dayanak gösterir; sorguda fotoğrafın dergiden kesildiği söylenir.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 05:51",
+          "sourceUrl": "https://www.youtube.com/watch?v=kQ4Y6EPljPk&t=351s",
+          "provider": "youtube",
+          "videoId": "kQ4Y6EPljPk",
+          "title": "Adını Feriha Koydum 3. Bölüm — karakolda dergi kesiği",
+          "channel": "Adını Feriha Koydum",
+          "start": 351,
+          "end": 396,
+          "poster": "assets/evidence/q13/q13-karakol-dergi-ittihami-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "14": {
@@ -466,6 +554,26 @@
       ],
       "evidence": [
         "16. bölümde Ünal kendisini bir saat beklettikten sonra Aysun yıkılır ve ona şöyle der: “Ünal. Ben... kanserim. Meme kanserim. İkinci evre.” Emir’i de ona emanet eder."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q14-aysun-unali-kanser",
+          "caption": "(a, b) Aysun, Ünal’ı bir saat beklettikten sonra ona meme kanseri olduğunu ve hastalığının ikinci evrede olduğunu söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 01:02",
+          "sourceUrl": "https://www.youtube.com/watch?v=ukt8tBi3574&t=62s",
+          "provider": "youtube",
+          "videoId": "ukt8tBi3574",
+          "title": "Ünal’ı kahreden olay — 16. Bölüm (Aysun’un itirafı)",
+          "channel": "Adını Feriha Koydum",
+          "start": 62,
+          "end": 84,
+          "poster": "assets/evidence/q14/q14-aysun-unali-kanser-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "15": {
@@ -477,6 +585,58 @@
       ],
       "evidence": [
         "12, 13, 14 ve 24. bölümlerin altyazıları Halil’in annesinin Şerife, babasının Yunus olduğunu doğrular. 14. bölümde Seher, Halil’in tuhafiye dükkânını ziyaret eder ve Halil Feriha’ya sürpriz bir hediye sepeti hazırlarken raftaki “incikler boncuklar” (boncuklar, kurdeleler, düğmeler, ıvır zıvır) karşısında hayranlığını dile getirir."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q15-serif-yunus",
+          "caption": "(a, b) Zehra dükkânın önünde Şerife’ye seslenir; Şerife karşılık verip Yunus’un çarşıya gittiğini, onun yerine dükkânı süpürdüğünü söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 01:49:24",
+          "sourceUrl": "https://www.youtube.com/watch?v=0cCZkBCbZco&t=6564s",
+          "provider": "youtube",
+          "videoId": "0cCZkBCbZco",
+          "title": "Adını Feriha Koydum 12. Bölüm — Şerife ve Yunus’un dükkânı",
+          "channel": "Adını Feriha Koydum",
+          "start": 6564,
+          "end": 6571,
+          "poster": "assets/evidence/q15/q15-serif-yunus-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "video",
+          "id": "q15-halil-dukkan-incik-boncuk",
+          "caption": "(c) Seher Halil’in dükkânına gelir; tezgâhın ardında Halil ile kumaş, kurdele ve boncuk türü eşyalar görünür, Seher dükkânda her yerde incikler boncuklar olduğunu söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 42:04",
+          "sourceUrl": "https://www.youtube.com/watch?v=SQP3Dn58-VM&t=2524s",
+          "provider": "youtube",
+          "videoId": "SQP3Dn58-VM",
+          "title": "Adını Feriha Koydum 14. Bölüm — Seher Halil’in dükkânında",
+          "channel": "Adını Feriha Koydum",
+          "start": 2524,
+          "end": 2561,
+          "poster": "assets/evidence/q15/q15-halil-dukkan-incik-boncuk-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "photo",
+          "id": "q15-dukkan-ic-gorunum",
+          "caption": "(c) Halil’in dükkânının içi: raflarda katlı kumaşlar, asılı tekstil ürünleri, kurdele ve süs eşyaları; tezgâhta makas, mezura ve renkli gereçler görülüyor.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 02:02",
+          "sourceUrl": "https://www.youtube.com/watch?v=AabngRsQ2hY&t=122s",
+          "src": "assets/evidence/q15/q15-dukkan-ic-gorunum-1400.webp",
+          "thumb": "assets/evidence/q15/q15-dukkan-ic-gorunum-480.webp",
+          "width": 1400,
+          "height": 788,
+          "visualKind": "frame",
+          "alt": "Dükkânın içi: sol ve sağ raflarda katlı kumaşlar, asılı tekstil ürünleri, tezgâhta makas ve renkli süs eşyaları; koridorda iki adam."
+        }
       ]
     },
     "16": {
@@ -487,6 +647,44 @@
       ],
       "evidence": [
         "42. bölümde Halil, esir tuttuğu Feriha’ya çocukken yaramazlık yaptığında annesinin eteğine takılı yorgan iğnesini çıkarıp etine batırdığını ve ağzına vurduğunu soğukkanlılıkla anlatır. O sabah erken saatlerde yumurtanın kayısını pişirmiş, ancak Feriha’nın ağzının hâlâ bantla kapalı olduğunu fark etmemiştir: “Aptal Halil. Ağzını açmayı unuttum.”"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q16-yorgan-ignesi-itiraf",
+          "caption": "(a) Halil, Feriha’ya çocukluğunda annesinin eteğine taktığı yorgan iğnesini etine batırdığını ve ağzına vurduğunu anlatır.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 01:24:12",
+          "sourceUrl": "https://www.youtube.com/watch?v=3m-eMO0qpQc&t=5052s",
+          "provider": "youtube",
+          "videoId": "3m-eMO0qpQc",
+          "title": "Adını Feriha Koydum 42. Bölüm — Halil’in çocukluk itirafı",
+          "channel": "Adını Feriha Koydum",
+          "start": 5052,
+          "end": 5087,
+          "poster": "assets/evidence/q16/q16-yorgan-ignesi-itiraf-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "video",
+          "id": "q16-yumurtanin-kayisi",
+          "caption": "(b) Halil, Feriha’ya kahvaltıda yumurtanın kayısını yaptığını söyler; elinde kahvaltı tepsisiyle odaya girer.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 17:50",
+          "sourceUrl": "https://www.youtube.com/watch?v=3m-eMO0qpQc&t=1070s",
+          "provider": "youtube",
+          "videoId": "3m-eMO0qpQc",
+          "title": "Adını Feriha Koydum 42. Bölüm — yumurtanın kayısı",
+          "channel": "Adını Feriha Koydum",
+          "start": 1070,
+          "end": 1079,
+          "poster": "assets/evidence/q16/q16-yumurtanin-kayisi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "17": {
@@ -496,6 +694,26 @@
       ],
       "evidence": [
         "43. bölümde Emir’i uyuşturucu iğnelerle tuzağa düşürüp Feriha’yı kurduğu hayalî düğün dansı için gelinliğe zorlayan Halil, bağlı Emir’e işkence etmek için doğrudan bedeninin üzerinde plastik eritir."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q17-plastik-eritme",
+          "caption": "Halil, karşısındaki Emir’e doğru büyük şeffaf plastik şişeyi tutar; resmî klip başlığı “Halil, Emir’in üstünde plastik eritti” (43. bölüm).",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 00:38",
+          "sourceUrl": "https://www.youtube.com/watch?v=fVt3IFaUQ9s&t=38s",
+          "provider": "youtube",
+          "videoId": "fVt3IFaUQ9s",
+          "title": "Halil, Emir’in üstünde plastik eritti — 43. Bölüm",
+          "channel": "Adını Feriha Koydum",
+          "start": 38,
+          "end": 46,
+          "poster": "assets/evidence/q17/q17-plastik-eritme-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "18": {
@@ -508,6 +726,44 @@
       ],
       "evidence": [
         "27. bölümde Sophie, “Annem Belçika, babam Türk” diyerek anne ve babasının milliyetlerini açıklar. 34. bölümde Hasan, onu hastaymış gibi kandırıp Zehra’yı ziyarete getirdiği için “Sofi” diye azarlayınca Sophie, “İyiyken Zehra’m, kötüyken Sofi” diye karşılık verir."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q18-belcika-annem-babam",
+          "caption": "(b, c) Sophie, Zehra’nın memleketini sorması üzerine Belçika’dan geldiğini, annesinin Belçikalı ve babasının Türk olduğunu söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 01:39",
+          "sourceUrl": "https://www.youtube.com/watch?v=A2jpo9vEtfY&t=99s",
+          "provider": "youtube",
+          "videoId": "A2jpo9vEtfY",
+          "title": "Zehra gizemli müşterisinin evine gitti — 27. Bölüm (Sofie)",
+          "channel": "Adını Feriha Koydum",
+          "start": 99,
+          "end": 110,
+          "poster": "assets/evidence/q18/q18-belcika-annem-babam-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "video",
+          "id": "q18-iyiyken-zehram-kotuyken-sofi",
+          "caption": "(d) Hasan, Sophie’ye kızdığında ona Sofi diye seslenir; Sophie de iyiyken kendisine Zehra, kötüyken Sofi dendiğini söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 01:22",
+          "sourceUrl": "https://www.youtube.com/watch?v=KssQ4nJRX6s&t=82s",
+          "provider": "youtube",
+          "videoId": "KssQ4nJRX6s",
+          "title": "Zehra merakına engel olamadı — 34. Bölüm (Sofi)",
+          "channel": "Adını Feriha Koydum",
+          "start": 82,
+          "end": 105,
+          "poster": "assets/evidence/q18/q18-iyiyken-zehram-kotuyken-sofi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "19": {
@@ -518,6 +774,26 @@
       ],
       "evidence": [
         "27. bölümde Zehra, Sophie’ye bu üç geleneksel yöresel yemeği sıralar ve kül tatlısının, yakılmış ve dinlendirilmiş meşe ağacı külüyle yapıldığını açıklar: “Meşe ağacından yapılır. Yakılmış, dinlenmiş.”"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q19-yoresel-yemekler-kul-tatlisi",
+          "caption": "(a, b) Zehra yöresel yemek olarak firikli dolma, fellah köftesi ve kül tatlısından söz eder; kül tatlısının yakılmış, dinlenmiş meşe ağacından yapıldığını söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 04:45",
+          "sourceUrl": "https://www.youtube.com/watch?v=A2jpo9vEtfY&t=285s",
+          "provider": "youtube",
+          "videoId": "A2jpo9vEtfY",
+          "title": "Zehra gizemli müşterisinin evine gitti — 27. Bölüm (yöresel yemekler)",
+          "channel": "Adını Feriha Koydum",
+          "start": 285,
+          "end": 332,
+          "poster": "assets/evidence/q19/q19-yoresel-yemekler-kul-tatlisi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "20": {
@@ -528,6 +804,58 @@
       ],
       "evidence": [
         "34. bölümde Sanem, Levent’in diplomalarını alıp işe dönme kararıyla alay ederken ona “Kemal Seymen’in asi oğlu” diye seslenir. 39. bölümde Nevbahar Seymen’in ani davranışı karşısında şaşıran Bülent ise 2012 Maya takviminin aslında doğru çıktığını söyler."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q20-kemal-seymen-asil-oglu",
+          "caption": "(a) Sanem, diplomalarını alıp işe dönmeye karar veren Levent’e Kemal Seymen’in asi oğlu diyerek seslenir; diplomasında Levent Seymen adı okunur.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 02:10",
+          "sourceUrl": "https://www.youtube.com/watch?v=99CEZzlUgR4&t=130s",
+          "provider": "youtube",
+          "videoId": "99CEZzlUgR4",
+          "title": "Levent, Sanem’i hayatında istemiyor — 34. Bölüm (diploma)",
+          "channel": "Adını Feriha Koydum",
+          "start": 130,
+          "end": 160,
+          "poster": "assets/evidence/q20/q20-kemal-seymen-asil-oglu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "photo",
+          "id": "q20-levent-seymen-diploma",
+          "caption": "(a) Levent’in diplomasında “Levent Seymen” ve “Bachelor of Business Administration” yazıyor; “Ashbourne University” de okunur, Kemal adı yalnızca diyalogda geçer.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî klip · 02:24",
+          "sourceUrl": "https://www.youtube.com/watch?v=99CEZzlUgR4&t=144s",
+          "src": "assets/evidence/q20/q20-levent-seymen-diploma-1400.webp",
+          "thumb": "assets/evidence/q20/q20-levent-seymen-diploma-480.webp",
+          "width": 1280,
+          "height": 720,
+          "visualKind": "frame",
+          "alt": "Levent’in diploması yakın planda: Ashbourne University, Levent Seymen ve Bachelor of Business Administration yazıyor."
+        },
+        {
+          "type": "video",
+          "id": "q20-maya-takvimi",
+          "caption": "(b) Nevbahar’ın ne yapmak istediğini sormasına Bülent, 2012 Maya takviminin gerçekten doğruyu işaret ettiğini söyleyip bunu Twitter’a yazacağından söz ederek kıyamet göndermesi yapar.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "Resmî bölüm · 50:22",
+          "sourceUrl": "https://www.youtube.com/watch?v=ob5auOJ5mS8&t=3022s",
+          "provider": "youtube",
+          "videoId": "ob5auOJ5mS8",
+          "title": "Adını Feriha Koydum 39. Bölüm — Bülent ve 2012 Maya takvimi",
+          "channel": "Adını Feriha Koydum",
+          "start": 3022,
+          "end": 3044,
+          "poster": "assets/evidence/q20/q20-maya-takvimi-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "21": {
