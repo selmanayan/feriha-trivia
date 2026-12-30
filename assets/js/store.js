@@ -1,8 +1,9 @@
 // Persistent quiz state + pure scoring helpers.
 // State lives in localStorage and is versioned so schema changes never crash old saves.
 
-export const STORAGE_KEY = 'feriha-trivia-v2';
-export const SCHEMA_VERSION = 2;
+export const STORAGE_KEY = 'feriha-trivia-v3';
+export const LEGACY_STORAGE_KEY = 'feriha-trivia-v2';
+export const SCHEMA_VERSION = 3;
 
 export function randomSeed() {
   if (globalThis.crypto && typeof globalThis.crypto.getRandomValues === 'function') {
@@ -17,6 +18,12 @@ export function clampInt(value, min, max, fallback) {
   const n = Number(value);
   if (!Number.isFinite(n)) return fallback;
   return Math.min(max, Math.max(min, Math.trunc(n)));
+}
+
+// The exam schema has exactly four options, identified a–d. Anything else in a
+// saved response is treated as corrupt rather than as a wrong answer.
+function validOptionId(value) {
+  return typeof value === 'string' && /^[a-d]$/.test(value) ? value : null;
 }
 
 export function emptyState(seed = randomSeed()) {
@@ -43,13 +50,37 @@ export function normalizeState(raw, total = 50) {
     for (const [key, r] of Object.entries(raw.responses)) {
       const id = Number(key);
       if (!Number.isInteger(id) || id < 1 || id > total || !r || typeof r !== 'object') continue;
-      const selected = r.selected === null || r.selected === undefined
-        ? null
-        : (Number.isInteger(r.selected) && r.selected >= 0 && r.selected <= 3 ? r.selected : null);
-      state.responses[id] = { selected, submitted: true, at: Number.isFinite(r.at) ? r.at : null };
+      // A stored null means the question was deliberately submitted blank.
+      // An invalid/missing id also degrades to blank so corrupted saves never crash.
+      const selectedId = validOptionId(r.selectedId);
+      state.responses[id] = { selectedId, submitted: true, at: Number.isFinite(r.at) ? r.at : null };
     }
   }
   return state;
+}
+
+// Returns true when an old v2 attempt exists that cannot be read by the v3 store.
+// v2 saved option positions; rewriting option text under those positions would
+// silently re-score old attempts, so the app resets them with an explicit notice.
+export function hasLegacyAttempt(storage) {
+  if (!storage) return false;
+  try {
+    const raw = storage.getItem(LEGACY_STORAGE_KEY);
+    if (!raw) return false;
+    const parsed = JSON.parse(raw);
+    return !!(parsed && typeof parsed === 'object' && (parsed.startedAt || parsed.finishedAt || Object.keys(parsed.responses || {}).length));
+  } catch {
+    return false;
+  }
+}
+
+export function clearLegacyAttempt(storage) {
+  if (!storage) return;
+  try {
+    storage.removeItem(LEGACY_STORAGE_KEY);
+  } catch {
+    /* Storage can be blocked; the old key is simply ignored. */
+  }
 }
 
 export function createStore({ storage, now = () => Date.now(), total = 50 } = {}) {
@@ -84,13 +115,13 @@ export function createStore({ storage, now = () => Date.now(), total = 50 } = {}
       if (!state.startedAt) mutate((s) => ({ ...s, startedAt: now() }));
       return state;
     },
-    submit(id, selected) {
+    submit(id, selectedId) {
       return mutate((s) => {
         if (s.finishedAt || s.responses[id]) return null;
-        const pick = selected === null ? null : clampInt(selected, 0, 3, null);
+        const pick = selectedId === null || selectedId === undefined ? null : validOptionId(selectedId);
         return {
           ...s,
-          responses: { ...s.responses, [id]: { selected: pick, submitted: true, at: now() } },
+          responses: { ...s.responses, [id]: { selectedId: pick, submitted: true, at: now() } },
         };
       });
     },
@@ -120,14 +151,14 @@ export function submittedCount(state) {
 export function isCorrect(state, key, id) {
   const r = state.responses[id];
   const k = key && key.answers && key.answers[String(id)];
-  return !!(r && k && r.selected !== null && r.selected === k.correct);
+  return !!(r && k && r.selectedId !== null && r.selectedId === k.correctId);
 }
 
 export function resultKind(state, key, id) {
   const r = state.responses[id];
   if (!r) return 'unanswered';
   if (isCorrect(state, key, id)) return 'correct';
-  return r.selected === null ? 'blank' : 'wrong';
+  return r.selectedId === null ? 'blank' : 'wrong';
 }
 
 export function scoreOf(state, key) {
@@ -136,6 +167,7 @@ export function scoreOf(state, key) {
 }
 
 // Next unanswered question in cyclic order strictly after `after` (1-based).
+// Used for "Kalan sorulara git"; sequential next/previous is handled by index.
 export function nextUnanswered(state, total = 50, after = 0) {
   for (let step = 1; step <= total; step++) {
     const id = ((after - 1 + step) % total) + 1;

@@ -19,18 +19,22 @@ export function createAtlas({ dialog, store, onUnlock }) {
 
   function renderGate(errorMessage = '') {
     current = null;
+    const unlocked = store.get().atlasUnlocked;
     dialog.innerHTML = `
       <div class="modal__card atlas-gate">
         <button type="button" class="modal__close" data-atlas-close aria-label="Kapat">${SVG.x}</button>
         <div class="atlas-gate__seal" aria-hidden="true">${SVG.lock}</div>
-        <p class="eyebrow">Rehber Atlası · Mühürlü</p>
-        <h2 class="modal__title" id="atlas-title">Bu üç pafta cevap anahtarının parçası.</h2>
-        <p class="modal__text">Paftalar; mimari kesit, bölüm kronolojisi ve yayın haritası gibi doğrudan soruların cevaplarını gösteren görseller içerir. Sınav sırasında açmak sana spoiler verir.</p>
-        <p class="modal__hint">Sınavı bitirdiğinde mühür kendiliğinden açılır.</p>
+        <p class="eyebrow">Rehber Atlası${unlocked ? '' : ' · Kilitli'}</p>
+        <h2 class="modal__title" id="atlas-title">${unlocked ? 'Atlas şu anda yüklenemedi.' : 'Bu üç pafta soruların cevaplarını gösterir.'}</h2>
+        <p class="modal__text">${unlocked
+          ? 'Paftalar getirilemedi. Bağlantını kontrol edip yeniden dene.'
+          : 'Paftalarda mimari kesit, bölüm kronolojisi ve yayın haritası yer alır. Sınav sırasında açarsan bazı soruların cevaplarını önceden görmüş olursun.'}</p>
+        ${unlocked ? '' : '<p class="modal__hint">Sınavı bitirdiğinde atlasın kilidi kendiliğinden açılır.</p>'}
         ${errorMessage ? `<p class="modal__error" role="alert">${esc(errorMessage)}</p>` : ''}
         <div class="modal__actions">
-          <button type="button" class="btn btn--ghost" data-atlas-close>Vazgeç</button>
-          <button type="button" class="btn btn--primary" data-atlas-confirm>Spoiler’ı kabul et, mührü aç</button>
+          <button type="button" class="btn btn--ghost" data-atlas-close>${unlocked ? 'Kapat' : 'Vazgeç'}</button>
+          ${unlocked || errorMessage ? '<button type="button" class="btn btn--primary" data-atlas-confirm>Tekrar Dene</button>' : ''}
+          ${!unlocked && !errorMessage ? '<button type="button" class="btn btn--primary" data-atlas-confirm>Spoiler’ı kabul et, atlası aç</button>' : ''}
         </div>
       </div>`;
   }
@@ -40,7 +44,7 @@ export function createAtlas({ dialog, store, onUnlock }) {
       <div class="modal__card atlas-gate">
         <button type="button" class="modal__close" data-atlas-close aria-label="Kapat">${SVG.x}</button>
         <p class="eyebrow">Rehber Atlası</p>
-        <p class="modal__text">Paftalar hazırlanıyor…</p>
+        <p class="modal__text">Atlas hazırlanıyor…</p>
       </div>`;
   }
 
@@ -55,7 +59,7 @@ export function createAtlas({ dialog, store, onUnlock }) {
         <header class="atlas-viewer__bar">
           <div class="atlas-viewer__brand">
             <p class="eyebrow">Rehber Atlası</p>
-            <h2 class="atlas-viewer__title" id="atlas-title">Cevap anahtarının görsel eki</h2>
+            <h2 class="atlas-viewer__title" id="atlas-title">Sınavın görsel atlası</h2>
           </div>
           <button type="button" class="modal__close" data-atlas-close aria-label="Atlası kapat">${SVG.x}</button>
         </header>
@@ -122,6 +126,9 @@ export function createAtlas({ dialog, store, onUnlock }) {
     try {
       await fetchPlates();
       renderViewer(pending || plates[0].id);
+      // Keep the page behind the dialog in sync if an earlier open() failed
+      // after the unlock had already been saved.
+      onUnlock?.();
     } catch {
       renderGate('Paftalar yüklenemedi. Bağlantını kontrol edip tekrar dene.');
     }
@@ -146,13 +153,14 @@ export function createAtlas({ dialog, store, onUnlock }) {
     const confirmBtn = e.target.closest('[data-atlas-confirm]');
     if (confirmBtn) {
       confirmBtn.disabled = true;
-      confirmBtn.textContent = 'Mühür açılıyor…';
-      store.unlockAtlas();
+      confirmBtn.textContent = store.get().atlasUnlocked ? 'Atlas yükleniyor…' : 'Atlas açılıyor…';
       try {
         await fetchPlates();
+        store.unlockAtlas();
         renderViewer(pending || plates[0].id);
         onUnlock?.();
       } catch {
+        // Only persist the unlock after the key (and therefore the gate) actually loads.
         renderGate('Paftalar yüklenemedi. Bağlantını kontrol edip tekrar dene.');
       }
       return;
