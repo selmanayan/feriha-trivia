@@ -1827,7 +1827,59 @@
       "evidence": [
         "Yapım künyelerine göre 1–24. bölümleri Merve Girgin yönetti; Tolga Kutluay yalnızca 2. sezonun açılış ikilisi olan 25–26. bölümler (9 ve 16 Eylül 2011) için göreve geldi; Barış Yöş ise 27. bölümden 67. bölüme kadar uzanan dönemde ve Emir’in Yolu’nun 13 bölümünün tamamında yönetmenliği devraldı."
       ],
-      "plate": "kronoloji"
+      "plate": "kronoloji",
+      "media": [
+        {
+          "type": "video",
+          "id": "q41-yonetmen-25",
+          "caption": "(a, b) Resmî YouTube yüklemesindeki 25. bölüm açılış jeneriğinde “Yönetmen Tolga Kutluay” künyesi görünür.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "YouTube · 25. bölüm jeneriği · 03:04",
+          "sourceUrl": "https://www.youtube.com/watch?v=mWzYikgGAuE&t=184s",
+          "provider": "youtube",
+          "videoId": "mWzYikgGAuE",
+          "title": "Adını Feriha Koydum'u Hatırla 25. Bölüm – jenerik künyesi",
+          "channel": "Adını Feriha Koydum",
+          "start": 184,
+          "end": 189,
+          "poster": "assets/evidence/q41/q41-yonetmen-25-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "video",
+          "id": "q41-yonetmen-26",
+          "caption": "(b) 26. bölüm açılış jeneriğinde de “Yönetmen Tolga Kutluay” künyesi görünür.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "YouTube · 26. bölüm jeneriği · 03:03",
+          "sourceUrl": "https://www.youtube.com/watch?v=sR7uxmgP2pM&t=183s",
+          "provider": "youtube",
+          "videoId": "sR7uxmgP2pM",
+          "title": "Adını Feriha Koydum'u Hatırla 26. Bölüm – jenerik künyesi",
+          "channel": "Adını Feriha Koydum",
+          "start": 183,
+          "end": 187,
+          "poster": "assets/evidence/q41/q41-yonetmen-26-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "photo",
+          "id": "q41-yonetmen-karsilastirma",
+          "caption": "(a, b) Karşılaştırma: Dört resmî bölüm jeneriğinden derleme. Üst sol 24. bölüm (Merve Girgin), üst sağ 25. ve alt sol 26. bölüm (Tolga Kutluay), alt sağ 27. bölüm (Barış Yöş).",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "YouTube · 4 bölüm jeneriği karşılaştırması",
+          "sourceUrl": "https://www.youtube.com/watch?v=mWzYikgGAuE&t=184s",
+          "src": "assets/evidence/q41/q41-yonetmen-karsilastirma-1400.webp",
+          "thumb": "assets/evidence/q41/q41-yonetmen-karsilastirma-480.webp",
+          "width": 1400,
+          "height": 788,
+          "visualKind": "comparison",
+          "alt": "Dört resmî bölüm jeneriği karesinden 2x2 karşılaştırma: Merve Girgin (24), Tolga Kutluay (25), Tolga Kutluay (26) ve Barış Yöş (27) yönetmen künyeleri."
+        }
+      ]
     },
     "42": {
       "correctId": "a",
@@ -1837,6 +1889,36 @@
       ],
       "evidence": [
         "Emir’in Yolu’nun 73. bölümünde (devam serisinin 6. bölümü) Yavuz Sancaktar’ın gece kulübünün açılış gecesinde Ünal Sarrafoğlu, Yavuz’un yaptıklarına daha fazla dayanamayarak hayatına son verir. Resmî bölüm özeti de olayı bu şekilde duyurur."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q42-medyapim-73-ozeti",
+          "caption": "(a, b) Medyapım'ın resmî 73. bölüm özetine göre Yavuz'un kulübünün açılışında büyük bir trajedi yaşanır; Yavuz'un yaptıklarına dayanamayan Ünal hayatına son verir.",
+          "credit": "Medyapım (resmî bölüm sayfası)",
+          "sourceLabel": "Medyapım · Emir'in Yolu 73. bölüm · 12 Ekim 2012",
+          "sourceUrl": "https://medyapim.com/bolumler/adini-feriha-koydum-emirin-yolu-bolum-73/",
+          "src": "assets/evidence/q42/q42-medyapim-73-ozeti-1400.webp",
+          "thumb": "assets/evidence/q42/q42-medyapim-73-ozeti-480.webp",
+          "width": 1400,
+          "height": 400,
+          "visualKind": "document",
+          "alt": "Medyapım sitesindeki 73. bölüm sayfası: başlık, 3. Sezon 6. Bölüm 12 Ekim 2012 bilgisi ve Yavuz'un kulübünün açılışındaki trajediyi anlatan özet."
+        },
+        {
+          "type": "photo",
+          "id": "q42-haberturk-gunes-doguyor",
+          "caption": "(a, b) Habertürk'ün 26.10.2012 tarihli haberinde başlık ve spot, Yavuz'un kulübünün açılışında yaşanan trajediyi ve Ünal'ın Yavuz'un yaptıklarına dayanamayarak hayatına son verişini duyurur.",
+          "credit": "Habertürk",
+          "sourceLabel": "Habertürk · 26.10.2012",
+          "sourceUrl": "https://www.haberturk.com/medya/haber/788482-emirin-yoluna-gunes-doguyor",
+          "src": "assets/evidence/q42/q42-haberturk-gunes-doguyor-1400.webp",
+          "thumb": "assets/evidence/q42/q42-haberturk-gunes-doguyor-480.webp",
+          "width": 900,
+          "height": 1145,
+          "visualKind": "document",
+          "alt": "Habertürk haberi: “Emir'in yoluna Güneş doğuyor!” başlığı, “Yavuz'un yaptıklarına dayanamayan Ünal hayatına son veriyor” spotu ve Emir'in fotoğraflı sayfası."
+        }
       ]
     },
     "43": {
@@ -1849,7 +1931,51 @@
       "evidence": [
         "67. bölüm finali 7,95 reyting aldı. Emir’in Yolu’nun 13 bölümü 7 Eylül – 30 Kasım 2012 arasında Cuma akşamları yayımlandı. Hazal Kaya, sözleşmesi bitince diziden ayrıldı ve ATV’nin Son Yaz - Balkanlar 1912 dizisinde Emine rolünü üstlendi."
       ],
-      "plate": "kronoloji"
+      "plate": "kronoloji",
+      "media": [
+        {
+          "type": "photo",
+          "id": "q43-emirin-yolu-tarihler",
+          "caption": "(b) Vikipedi'deki Emir'in Yolu infobox'ında yayın tarihi 7 Eylül 2012 – 30 Kasım 2012 ve bölüm sayısı 13 olarak görünür; tabloda dizi 7 Eylül'de başlayıp 30 Kasım 2012'de sona erer.",
+          "credit": "Vikipedi (CC BY-SA)",
+          "sourceLabel": "Vikipedi · Emir'in Yolu maddesi",
+          "sourceUrl": "https://tr.wikipedia.org/wiki/Ad%C4%B1n%C4%B1_Feriha_Koydum:_Emir%27in_Yolu",
+          "src": "assets/evidence/q43/q43-emirin-yolu-tarihler-1400.webp",
+          "thumb": "assets/evidence/q43/q43-emirin-yolu-tarihler-480.webp",
+          "width": 1110,
+          "height": 1240,
+          "visualKind": "document",
+          "alt": "Vikipedi'nin Emir'in Yolu maddesi: 13 bölümlük dizinin infobox'ında 7 Eylül 2012 – 30 Kasım 2012 yayın tarihleri ve sezon tablosu."
+        },
+        {
+          "type": "photo",
+          "id": "q43-son-yaz-emine",
+          "caption": "(c) atv'nin resmî Son Yaz: Balkanlar 1912 kadro sayfasında Hazal Kaya, Emine karakteriyle listelenir.",
+          "credit": "atv (resmî dizi kadro sayfası)",
+          "sourceLabel": "atv · Son Yaz Balkanlar 1912 · Kadro",
+          "sourceUrl": "https://www.atv.com.tr/son-yaz-balkanlar-1912/kadro/emine",
+          "src": "assets/evidence/q43/q43-son-yaz-emine-1400.webp",
+          "thumb": "assets/evidence/q43/q43-son-yaz-emine-480.webp",
+          "width": 860,
+          "height": 520,
+          "visualKind": "document",
+          "alt": "atv'nin Emine karakter sayfası: atv logosu, Hazal Kaya'nın kostümlü yuvarlak portresi, “Son Yaz / Hazal Kaya / Emine” başlıkları ve karakter açıklaması."
+        },
+        {
+          "type": "photo",
+          "id": "q43-reyting-795",
+          "caption": "(a) Onedio'nun 21.12.2026 tarihli derlemesinde Adını Feriha Koydum'un 67. bölümle yaptığı finalde 7,95 reyting aldığı yazar; bu ikincil bir derlemedir, TİAK tablosu değildir.",
+          "credit": "Onedio (ikincil derleme)",
+          "sourceLabel": "Onedio · 21.12.2026 · ikincil derleme",
+          "sourceUrl": "https://onedio.com/haber/en-yuksek-hangisi-cagatay-ulusoy-un-rol-aldigi-dizilerin-ilk-ve-son-bolum-reytingleri-1403734",
+          "src": "assets/evidence/q43/q43-reyting-795-1400.webp",
+          "thumb": "assets/evidence/q43/q43-reyting-795-480.webp",
+          "width": 850,
+          "height": 700,
+          "visualKind": "document",
+          "alt": "Onedio haberi: “Adını Feriha Koydum 67. bölümle yaptığı finalde 7,95 reyting aldı” ara başlığı, dizinin afişi ve final reytingini anlatan paragraf."
+        }
+      ]
     },
     "44": {
       "correctId": "d",
@@ -1859,6 +1985,36 @@
       ],
       "evidence": [
         "Çağatay Ulusoy’la yapılan basın röportajlarına göre oyuncu, koç olmayı planlayarak 7 yıl lisanslı basketbol oynadı. Arkadaşları onu Best Model of Turkey yarışmasına girmeye teşvik etti. Ulusoy 15 Ekim 2010’da birinci oldu ve aynı gece Adını Feriha Koydum’un başrol teklifini aldı."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q44-best-model-2010",
+          "caption": "(a) Habertürk'ün 16 Ekim 2010 tarihli haberine göre 23. Best Model of Turkey finali önceki gece yapıldı ve erkeklerde birinci Çağatay Ulusoy oldu.",
+          "credit": "Habertürk",
+          "sourceLabel": "Habertürk · 16.10.2010",
+          "sourceUrl": "https://www.haberturk.com/magazin/fiskos/haber/561957-bir-juri-uyesi-bile-hayir-demedi",
+          "src": "assets/evidence/q44/q44-best-model-2010-1400.webp",
+          "thumb": "assets/evidence/q44/q44-best-model-2010-480.webp",
+          "width": 900,
+          "height": 945,
+          "visualKind": "document",
+          "alt": "Habertürk haberi: “Bir jüri üyesi bile hayır demedi” başlığı, 16 Ekim 2010 tarihi, BEST MODEL TURKEY 2010 kuşaklı yarışmacı fotoğrafı ve final sonucunu veren paragraf."
+        },
+        {
+          "type": "photo",
+          "id": "q44-basketbol-7-yil",
+          "caption": "(b) Milliyet Cadde'nin 27.02.2014 tarihli GQ röportajı derlemesinde Ulusoy'un “Yedi sene lisanslı basketbol oynadım” sözü yer alır.",
+          "credit": "Milliyet Cadde (GQ Türkiye röportajı)",
+          "sourceLabel": "Milliyet Cadde · 27.02.2014",
+          "sourceUrl": "https://www.milliyet.com.tr/cadde/cagatay-in-gel-gitleri-1843207",
+          "src": "assets/evidence/q44/q44-basketbol-7-yil-1400.webp",
+          "thumb": "assets/evidence/q44/q44-basketbol-7-yil-480.webp",
+          "width": 993,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Milliyet Cadde sayfası: “Çağatay'ın Gel-Gitleri” başlığı, 27.02.2014 tarihi ve “Yedi sene lisanslı basketbol oynadım” cümlesiyle başlayan röportaj alıntısı."
+        }
       ]
     },
     "45": {
@@ -1870,6 +2026,36 @@
       ],
       "evidence": [
         "Onedio’daki kamera arkası haberine göre Hazal Kaya 1,58 m, Çağatay Ulusoy 1,84 m boyundadır. Aralarındaki 26 cm’lik farkı azaltmak için ortak planlarda Kaya, ahşap bir takozun üzerine çıkar."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q45-haber7-takoz",
+          "caption": "(a) Haber7'nin 28.11.2011 tarihli haberinde Hazal Kaya'nın boyunu yükseltmek için takoz kullanıldığı belirtilir; Kaya'nın “8 santimlik bir takoz koyuyoruz” sözü ve takozların göründüğü set fotoğrafı sayfadadır.",
+          "credit": "Haber7",
+          "sourceLabel": "Haber7 · 28.11.2011",
+          "sourceUrl": "https://www.haber7.com/televizyon/haber/811027-set-arkasi-fotograflarda-cekim-hileleri",
+          "src": "assets/evidence/q45/q45-haber7-takoz-1400.webp",
+          "thumb": "assets/evidence/q45/q45-haber7-takoz-480.webp",
+          "width": 868,
+          "height": 1400,
+          "visualKind": "document",
+          "alt": "Haber7 haberi: “Set arkası fotoğraflarda çekim hileleri” başlığı, takozları anlatan spot, set çalışanları ve oyuncuların fotoğrafı ile 28.11.2011 tarihli metin."
+        },
+        {
+          "type": "photo",
+          "id": "q45-aksam-158",
+          "caption": "(b) Akşam'ın 29.11.2011 tarihli sayfasında başlık ve spotta Hazal Kaya'nın boyu 1,58 m olarak verilir: “1.58 boyundaki Hazal Kaya'nın takozlu fotoğrafları ortaya çıktı.”",
+          "credit": "Akşam",
+          "sourceLabel": "Akşam · 29.11.2011",
+          "sourceUrl": "https://www.aksam.com.tr/guncel/kisaca-star-olacagim--81958h/haber-81958",
+          "src": "assets/evidence/q45/q45-aksam-158-1400.webp",
+          "thumb": "assets/evidence/q45/q45-aksam-158-480.webp",
+          "width": 665,
+          "height": 1225,
+          "visualKind": "document",
+          "alt": "Akşam sayfası: AKŞAM logosu, 29 Kasım 2011 tarihi, “'Kısa'ca star olacağım” başlığı ve 1.58 boyundaki Hazal Kaya'nın takozlu fotoğraflarından söz eden spot."
+        }
       ]
     },
     "46": {
@@ -1882,6 +2068,64 @@
       ],
       "evidence": [
         "Vahide Perçin ile Deniz Uğur, 2. sezon boyunca meme kanseri tedavisi gördü. Vahide Perçin tedavi için diziden ayrıldı ve Zehra’nın köye gittiği söylendi; Deniz Uğur ise perukla ekrana döndü. Ayşegül Çıdamlı, Hazal Kaya’nın senaryodaki bekaret kontrolü sahnesini reddettiğini ve Kaya’nın annesinin kurucu ortaklarından olduğu Mor Çatı’yı gerekçe gösterdiğini öne sürdü. Kaya ise senaryo travmayı gereğince işleseydi sahneyi çekebileceğini, ancak Feriha’nın hemen ardından sevgilisiyle buluşmaya gönderildiği için itiraz ettiğini söyledi."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q46-vahide-gordum-tedavi",
+          "caption": "(a) Habertürk'ün 18.11.2011 tarihli haberine göre Vahide Gördüm kemoterapi tedavisi bitene kadar oyunculuğa ara verdi; yapımcı Fatih Aksoy, Zehra'yı diziden çıkarmak yerine bir süreliğine köye gönderdi.",
+          "credit": "Habertürk",
+          "sourceLabel": "Habertürk · 18.11.2011",
+          "sourceUrl": "https://www.haberturk.com/medya/haber/689287-adini-feriha-koydu-tedavi-icin-koyunun-yolunu-tuttu",
+          "src": "assets/evidence/q46/q46-vahide-gordum-tedavi-1400.webp",
+          "thumb": "assets/evidence/q46/q46-vahide-gordum-tedavi-480.webp",
+          "width": 900,
+          "height": 1085,
+          "visualKind": "document",
+          "alt": "Habertürk haberi: “'Adını Feriha Koydu' tedavi için köyünün yolunu tuttu” başlığı, 18 Kasım 2011 tarihi ve Zehra'nın köye gönderildiğini yazan metin."
+        },
+        {
+          "type": "photo",
+          "id": "q46-deniz-ugur-protez-sac",
+          "caption": "(b) Hürriyet Kelebek'teki 25.02.2012 tarihli röportajda Deniz Uğur, dizi devam ederken görünüşünün sürekliliği için protez saç kullanmaya başladığını söyler.",
+          "credit": "Hürriyet Kelebek · Elele röportajı",
+          "sourceLabel": "Hürriyet Kelebek · 25.02.2012",
+          "sourceUrl": "https://www.hurriyet.com.tr/kelebek/deniz-ugur-da-saclarini-kazitti-19992089",
+          "src": "assets/evidence/q46/q46-deniz-ugur-protez-sac-1400.webp",
+          "thumb": "assets/evidence/q46/q46-deniz-ugur-protez-sac-480.webp",
+          "width": 920,
+          "height": 920,
+          "visualKind": "document",
+          "alt": "Hürriyet Kelebek sayfası: Kelebek logosu, “25'İMDE DE SAÇLARIMI ÜÇ NUMARAYA VURDURMUŞTUM” ara başlığı ve protez saç kullanımını anlatan yanıt."
+        },
+        {
+          "type": "photo",
+          "id": "q46-aysegul-cidamli-mor-cati",
+          "caption": "(c) Sözcü'nün 28.12.2012 tarihli haberinde Ayşegül Çıdamlı'nın Hazal Kaya hakkındaki sözleri ve “Meğer annesi de Mor Çatı'nın kurucuları arasındaymış” cümlesiyle Mor Çatı iddiası aktarılır.",
+          "credit": "Sözcü",
+          "sourceLabel": "Sözcü · 28.12.2012",
+          "sourceUrl": "https://www.sozcu.com.tr/bekaret-kontrolu-ayrilik-getirdi-wp169305",
+          "src": "assets/evidence/q46/q46-aysegul-cidamli-mor-cati-1400.webp",
+          "thumb": "assets/evidence/q46/q46-aysegul-cidamli-mor-cati-480.webp",
+          "width": 900,
+          "height": 1280,
+          "visualKind": "document",
+          "alt": "Sözcü haberi: masthead, Ayşegül Çıdamlı ile Hazal Kaya'nın ekran görüntüsü, bekaret kontrolü sahnesiyle ilgili sözleri ve Mor Çatı'yı anlatan alt başlık."
+        },
+        {
+          "type": "photo",
+          "id": "q46-hazal-kaya-aciklamasi",
+          "caption": "(d) T24'ün 17.10.2024 tarihli video haberinde Hazal Kaya, sahneyi neden çekmediğini açıklar: sahne beden şiddetini anlatıyordu ama devamında kız sevgilisine gidiyordu; ya travma doğru aktarılacak ya da sahne çekilmeyecekti.",
+          "credit": "T24 Video (Gain · Mevzular Açık Mikrofon)",
+          "sourceLabel": "T24 Video · 17.10.2024",
+          "sourceUrl": "https://t24.com.tr/video/hazal-kaya-adini-feriha-koydum-dizisinde-bekaret-kontrolu-sahnesini-neden-cekmedigini-anlatti,61779",
+          "src": "assets/evidence/q46/q46-hazal-kaya-aciklamasi-1400.webp",
+          "thumb": "assets/evidence/q46/q46-hazal-kaya-aciklamasi-480.webp",
+          "width": 820,
+          "height": 1290,
+          "visualKind": "document",
+          "alt": "T24 Video sayfası: T24 logosu, Hazal Kaya'nın bekaret kontrolü sahnesini neden çekmediğini anlatan başlık, 17 Ekim 2024 tarihi ve gerekçesini aktaran paragraf."
+        }
       ]
     },
     "47": {
@@ -1892,6 +2136,22 @@
       ],
       "evidence": [
         "Devamlılık derlemelerine göre ekranda gösterilen kimlik kartlarında Feriha ile Cansu’ya birebir aynı ulusal kimlik numarası verilmiştir. 1. sezon finalindeki (24. bölüm) Hande ile Koray arasındaki yatak sahnesinde bir kamera aynadan yansıyarak kadraja girer: “Aynadan yansıyan yatak görüntüleri sırasında kadraja giren kamera.”"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q47-ayni-tc-kimlik",
+          "caption": "(a) Karşılaştırma: Onedio derlemesindeki yan yana iki ÖSYM 2010 sonuç ekranı fotoğrafında Feriha Yılmaz ve Cansu İlhanlı adlarına aynı T.C. kimlik numarası (33876543211) verildiği görülür.",
+          "credit": "Onedio · 17.02.2021 (ekran görüntüleri: Medyapım/Show TV)",
+          "sourceLabel": "Onedio · 17.02.2021 · 14. madde",
+          "sourceUrl": "https://onedio.com/haber/dizi-ve-filmleri-izlerken-hepimizin-gozunden-kacan-basit-ama-onemli-15-cekim-hatasi-966342",
+          "src": "assets/evidence/q47/q47-ayni-tc-kimlik-1400.webp",
+          "thumb": "assets/evidence/q47/q47-ayni-tc-kimlik-480.webp",
+          "width": 1200,
+          "height": 674,
+          "visualKind": "comparison",
+          "alt": "İki bilgisayar ekranı fotoğrafından yan yana karşılaştırma: sol ekranda Feriha Yılmaz, sağ ekranda Cansu İlhanlı için aynı T.C. kimlik numarası 33876543211 yazıyor."
+        }
       ]
     },
     "48": {
@@ -1903,6 +2163,36 @@
       ],
       "evidence": [
         "Hürriyet ve Gecce’de yayımlanan izleyici ihbarları üç hatanın da altını çizdi: 30 Aralık 2011’de (41. bölüm) Emir’in kaş kesiği merdiven boşluğuyla dışarıdaki kaldırım arasında kaybolur, ardından Koray’la içerideki sahnede yeniden belirir. Koray’ın düğününde Emir, Hande’yi dışarı çıkardıktan hemen sonra sakallı hâlinden tertemiz tıraşlı hâline geçer. 46. bölümde ise Feriha’nın dayak izleri yaşlı çiftin evinde görünür, dışarıdaki kartopu savaşında tamamen kaybolur ve bir sonraki kesmede geri döner."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q48-kas-yarasi",
+          "caption": "(a) Karşılaştırma: Hürriyet Mahmure'nin 15.03.2012 tarihli okur ihbarı görseli. Sol karede Emir'in kaşında kızarık yara izi vardır (sarı ok), sağ karede aynı kaşta iz görünmez; ihbarda yaranın dışarıda kaybolup evde geri geldiği anlatılır.",
+          "credit": "Hürriyet Mahmure · 15.03.2012 (okur ihbarı: Soner Sezen)",
+          "sourceLabel": "Hürriyet Mahmure · 15.03.2012 · 29/32",
+          "sourceUrl": "https://www.hurriyet.com.tr/mahmure/galeri-dizilerde-oyle-hatalar-var-ki-34932665",
+          "src": "assets/evidence/q48/q48-kas-yarasi-1400.webp",
+          "thumb": "assets/evidence/q48/q48-kas-yarasi-480.webp",
+          "width": 1400,
+          "height": 726,
+          "visualKind": "comparison",
+          "alt": "Yan yana iki Emir yakın çekimi: solda kaş üstünde kızarık yara izi ve sarı ok, sağda aynı bölgede iz olmayan hâli."
+        },
+        {
+          "type": "photo",
+          "id": "q48-tiras",
+          "caption": "(b) Karşılaştırma: Hürriyet Mahmure okur ihbarı görseli. Sol karede Emir'in çenesinde sakal gölgesi, sağ karede arabada temiz tıraşlı hâli görünür; ihbar nikâhtaki sakallı hâl ile Hande'yi çıkardıktan sonraki tıraşlı hâli anlatır.",
+          "credit": "Hürriyet Mahmure · 15.03.2012 (okur ihbarı: Murat Yiğit)",
+          "sourceLabel": "Hürriyet Mahmure · 15.03.2012 · 15/32",
+          "sourceUrl": "https://www.hurriyet.com.tr/mahmure/galeri-dizilerde-oyle-hatalar-var-ki-34932665",
+          "src": "assets/evidence/q48/q48-tiras-1400.webp",
+          "thumb": "assets/evidence/q48/q48-tiras-480.webp",
+          "width": 1400,
+          "height": 635,
+          "visualKind": "comparison",
+          "alt": "Yan yana iki Emir karesi: solda beyaz yakalı yakın çekimde çenede hafif sakal gölgesi, sağda arabada kemer takılı, temiz tıraşlı hâli."
+        }
       ]
     },
     "49": {
@@ -1912,6 +2202,44 @@
       ],
       "evidence": [
         "24. bölümde Emir, Feriha’ya evlenme teklif eder ve yüzüğü verir. Teklif karşısında neye uğradığını şaşıran Feriha kararsız kalır; Zehra’ya “Kabul edemedim... Ne evet ne hayır diyemedim. Evleneceğim zaman takacağımı söyledim.” der. Yüzük Feriha’da kalır ama parmağına hemen takılmaz."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "id": "q49-teklif-zehra-yaniti",
+          "caption": "Feriha, Zehra'ya Emir'in evlenme teklifini kabul edemediğini, ne evet ne hayır diyemediğini ve yüzüğü evleneceği zaman takacağını söylediğini anlatır.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "YouTube · 24. bölüm · 21:45",
+          "sourceUrl": "https://www.youtube.com/watch?v=Okxkv9ulhGQ&t=1305s",
+          "provider": "youtube",
+          "videoId": "Okxkv9ulhGQ",
+          "title": "Adını Feriha Koydum'u Hatırla 24. Bölüm – teklif ve Feriha'nın yanıtı",
+          "channel": "Adını Feriha Koydum",
+          "start": 1305,
+          "end": 1345,
+          "poster": "assets/evidence/q49/q49-teklif-zehra-yaniti-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        },
+        {
+          "type": "video",
+          "id": "q49-yuzuk-kutusu",
+          "caption": "Emir kırmızı yüzük kutusunu Feriha'ya uzatır; Feriha yüzüğü parmağına takmaz ve evleneceği zaman takacağını söyler.",
+          "credit": "Medyapım / Adını Feriha Koydum resmî YouTube kanalı",
+          "sourceLabel": "YouTube · 24. bölüm · 16:34",
+          "sourceUrl": "https://www.youtube.com/watch?v=Okxkv9ulhGQ&t=994s",
+          "provider": "youtube",
+          "videoId": "Okxkv9ulhGQ",
+          "title": "Adını Feriha Koydum'u Hatırla 24. Bölüm – yüzük kutusu ve teklif",
+          "channel": "Adını Feriha Koydum",
+          "start": 994,
+          "end": 1032,
+          "poster": "assets/evidence/q49/q49-yuzuk-kutusu-poster-640.webp",
+          "posterWidth": 640,
+          "posterHeight": 360,
+          "embed": false
+        }
       ]
     },
     "50": {
@@ -1924,6 +2252,36 @@
       ],
       "evidence": [
         "Şubat 2026’da Türk mahkemeleri, 14 yıldır süren telif davasını sonuçlandırdı. Davayı ilk olarak Gülten Dayıoğlu’nun oğlu Murat Dayıoğlu ve merhum eşi Cevdet Dayıoğlu açtı. Mahkeme, Adını Feriha Koydum’un senaryosunun Gülten Dayıoğlu’nun Yeşil Kiraz romanıyla benzerlik ve bağlantı taşıdığına hükmetti (Birsen Altuntaş’ın Onedio ve BirGün’deki haberlerine göre). Kararın ardından Fatih Aksoy, Melis Civelek ve Murat Saygı, Dayıoğlu’nu şahsen ziyaret etti. Medyapım, Gülten Dayıoğlu Çocuk ve Gençlik Edebiyatı Vakfı’na 10 yıl boyunca ana sponsor olma sözü verdi; şirket ayrıca Dayıoğlu Sanat Ltd. ile ekran uyarlamaları ve biyografik bir belgesel geliştirmek üzere ilke anlaşması imzaladı."
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "id": "q50-birsen-altuntas-dava",
+          "caption": "(b, c) Birsen Altuntaş'ın 13.02.2026 tarihli haberinde mahkemenin Yeşil Kiraz romanıyla benzerlik tespit ettiği, Fatih Aksoy, Melis Civelek ve Murat Saygı'nın Gülten Dayıoğlu'nu evinde ziyaret ettiği yazılır.",
+          "credit": "Birsen Altuntaş",
+          "sourceLabel": "Birsen Altuntaş · 13.02.2026",
+          "sourceUrl": "https://www.birsenaltuntas.com/dizi/14-yillik-adini-feriha-koydum-davasi-sonuclandi/69880/",
+          "src": "assets/evidence/q50/q50-birsen-altuntas-dava-1400.webp",
+          "thumb": "assets/evidence/q50/q50-birsen-altuntas-dava-480.webp",
+          "width": 895,
+          "height": 700,
+          "visualKind": "document",
+          "alt": "Birsen Altuntaş sitesi haberi: masthead, “14 yıllık Adını Feriha Koydum davası sonuçlandı” başlığı, 13 Şubat 2026 tarihi ve Yeşil Kiraz ile ziyaretçileri aktaran özet."
+        },
+        {
+          "type": "photo",
+          "id": "q50-cumhuriyet-dava",
+          "caption": "(b, c, d) Cumhuriyet'in 14.02.2026 tarihli haberine göre mahkeme Yeşil Kiraz ile benzerlik buldu; Fatih Aksoy ve Melis Civelek Dayıoğlu'nu ziyaret etti; Med Yapım vakfa 10 yıl boyunca sponsor olacak.",
+          "credit": "Cumhuriyet",
+          "sourceLabel": "Cumhuriyet · 14.02.2026",
+          "sourceUrl": "https://www.cumhuriyet.com.tr/yasam/adini-feriha-koydum-dizisinin-telif-davasi-14-yil-sonra-sonuclandi-2478747",
+          "src": "assets/evidence/q50/q50-cumhuriyet-dava-1400.webp",
+          "thumb": "assets/evidence/q50/q50-cumhuriyet-dava-480.webp",
+          "width": 1000,
+          "height": 885,
+          "visualKind": "document",
+          "alt": "Cumhuriyet haberi: gazete logosu ve başlık çubuğu, Yeşil Kiraz benzerlik kararını, ziyaretçileri ve vakfa 10 yıllık sponsorluğu anlatan paragraflar."
+        }
       ]
     }
   },
