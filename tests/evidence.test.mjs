@@ -372,8 +372,19 @@ test('gallery count and grid variant follow the number of valid items', async ()
 
 /* ------------------------------ controller ------------------------------ */
 
-function createEvidenceHarness(media, { questionId = 1 } = {}) {
+function createEvidenceHarness(media, { questionId = 1, imageComplete = false, imageNaturalWidth = 0 } = {}) {
   const window = new Window({ url: 'http://127.0.0.1:4173/' });
+  // happy-dom never fetches images and reports `complete === true, naturalWidth === 0`
+  // for every <img>. Model a browser instead: a freshly rendered lightbox image is
+  // incomplete until its load/error event, unless a test opts into a cached state.
+  Object.defineProperty(window.HTMLImageElement.prototype, 'complete', {
+    configurable: true,
+    get() { return imageComplete; },
+  });
+  Object.defineProperty(window.HTMLImageElement.prototype, 'naturalWidth', {
+    configurable: true,
+    get() { return imageNaturalWidth; },
+  });
   const document = window.document;
   document.body.innerHTML = `<main>${mediaGalleryHtml(media, { questionId })}</main>
     <dialog id="evidence-dialog" class="modal modal--evidence" aria-labelledby="evidence-title"></dialog>`;
@@ -553,6 +564,39 @@ test('lightbox image errors show a fallback while caption, credit and source rem
     assert.equal(img.hidden, true);
     assert.match(h.dialog.querySelector('.evidence-viewer__caption').textContent, /Aksoy Apartmanı’nın Etiler’deki girişi/);
     assert.equal(h.dialog.querySelector('.evidence-viewer__source').getAttribute('href'), 'https://example.com/aksoy');
+  } finally {
+    await h.close();
+  }
+});
+
+test('lightbox image that is already complete with naturalWidth 0 fails at bind time without waiting for an error event', async () => {
+  const h = createEvidenceHarness([photo()], { questionId: 3, imageComplete: true, imageNaturalWidth: 0 });
+  try {
+    h.document.querySelector('[data-evidence-open]').click();
+    const frame = h.dialog.querySelector('[data-evidence-viewer-frame]');
+    assert.equal(frame.classList.contains('is-error'), true);
+    assert.equal(h.dialog.querySelector('.evidence-viewer__loading'), null);
+    const fallback = h.dialog.querySelector('[data-evidence-viewer-error]');
+    assert.ok(fallback);
+    assert.equal(fallback.hidden, false);
+    assert.equal(h.dialog.querySelector('[data-evidence-viewer-img]').hidden, true);
+    assert.match(h.dialog.querySelector('.evidence-viewer__caption').textContent, /Aksoy Apartmanı’nın Etiler’deki girişi/);
+    assert.equal(h.dialog.querySelector('.evidence-viewer__source').getAttribute('href'), 'https://example.com/aksoy');
+  } finally {
+    await h.close();
+  }
+});
+
+test('lightbox image that is already complete with naturalWidth > 0 settles as loaded at bind time', async () => {
+  const h = createEvidenceHarness([photo()], { questionId: 3, imageComplete: true, imageNaturalWidth: 1400 });
+  try {
+    h.document.querySelector('[data-evidence-open]').click();
+    const frame = h.dialog.querySelector('[data-evidence-viewer-frame]');
+    assert.equal(frame.classList.contains('is-loaded'), true);
+    assert.equal(frame.classList.contains('is-error'), false);
+    assert.equal(h.dialog.querySelector('.evidence-viewer__loading'), null);
+    assert.equal(h.dialog.querySelector('[data-evidence-viewer-error]').hidden, true);
+    assert.equal(h.dialog.querySelector('[data-evidence-viewer-img]').hidden, false);
   } finally {
     await h.close();
   }

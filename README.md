@@ -1,6 +1,6 @@
 # Adını Feriha Koydum · Derin Trivia
 
-50 soruluk, tamamen Türkçe, çoktan seçmeli bir bilgi sınavı. Beş zorluk seviyesi, dört seçenekli sorular, bölüm kanıtlı cevap anahtarı ve sınav sırasında kilitli kalan üç görsel rehber paftası içerir.
+50 soruluk, tamamen Türkçe, çoktan seçmeli bir bilgi sınavı. Beş zorluk seviyesi, dört seçenekli sorular, bölüm kanıtlı cevap anahtarı, cevap sonrası açılan fotoğraf ve video kanıtları ve sınav sırasında kilitli kalan üç görsel rehber paftası içerir.
 
 **Canlı site:** <https://selmanayan.github.io/feriha-trivia/>
 
@@ -12,6 +12,7 @@
 - **Açık Türkçe:** Sorular kısa bir bağlam, doğrudan bir soru ve gerekiyorsa en fazla dört etiketli alt sorudan oluşur. Çok parçalı sorularda seçenekler hizalanmış hücrelerle gösterilir.
 - **İki adımlı cevap:** Önce bir seçenek işaretlenir, ardından “Cevabı kilitle”ye basılır. Böylece yanlışlıkla cevap kilitlenmez. Kilitlendikten sonra cevap değiştirilemez.
 - **Anında geri bildirim:** Cevap kilitlenince doğru seçenek tam metniyle, bölüm kanıtı ve varsa ilgili rehber paftası gösterilir. “Sonraki soru” her zaman aynı konumda kalır.
+- **Fotoğraf ve video kanıtı:** Cevap kilitlenince o soruya ait fotoğraf ve video kanıtları galeri olarak gösterilir. Fotoğraflar ışık kutusunda büyütülür; gömülebilir resmî videolar tıklandığında sayfa içinde oynatılır, diğer videolar zaman damgalı resmî YouTube bağlantı kartlarıdır. Görsel önizlemeler yerelden yüklenir; video oynatıcı yalnızca tıklamadan sonra oluşturulur. Videolar yeniden barındırılmaz; her kanıt hak sahibi künyesi ve kaynak bağlantısı taşır.
 - **Soru haritası:** Beş seviyedeki tüm sorular tek ekranda görülür. Cevaplanan sorulara dönülebilir, kalan sorulara atlanabilir; sınav özeti, süre ve skor burada yer alır.
 - **Cevap dökümü:** Sınav sonunda 50 soru doğru / yanlış / boş olarak filtrelenebilir, seviyeye göre daraltılabilir ve tek tek incelenebilir. Seviye kırılımındaki bir satıra basmak ilgili cevapları açar.
 - **Rehber Atlası:** Kesit, kronoloji ve küresel yayın haritasından oluşan üç görsel pafta; sınav sırasında kilitlidir, spoiler uyarısı kabul edilerek açılabilir.
@@ -48,11 +49,12 @@ Soruları çözerken cevap anahtarının yanlışlıkla sızmaması için veri i
 | Dosya | Ne zaman yüklenir? | İçerik |
 | --- | --- | --- |
 | `data/exam.json` | Sayfa açılırken | Seviyeler, unvanlar, soru metinleri ve dört seçenek. Doğru cevap işareti **yoktur**. |
-| `data/key.json` | İlk cevap kilitlenirken, atlas açılırken veya sınav bittiğinde | Doğru seçeneğin kimliği (`correctId`), kısa cevap, bölüm kanıtı ve rehber paftası künyeleri. |
+| `data/key.json` | İlk cevap kilitlenirken, atlas açılırken veya sınav bittiğinde | Doğru seçeneğin kimliği (`correctId`), kısa cevap, bölüm kanıtı, rehber paftası künyeleri ve varsa fotoğraf/video `media` kayıtları. |
 
 Ek önlemler:
 
 - Rehber paftalarının asıl dosyaları (`assets/atlas/*.webp`) yalnızca `data/key.json` içinden referans alınır. Ana sayfada yalnızca `assets/img/sealed-01…03.webp` adlı bulanık yer tutucular görünür.
+- Kanıt galerisinin fotoğraf, küçük resim ve poster dosyaları (`assets/evidence/qNN/…`) da yalnızca `data/key.json` içinden referans alınır; `data/exam.json` içinde `media` alanı bulunmaz.
 - Seçenekler her denemede deterministik bir karıştırıcıyla yeniden sıralanır; doğru cevabın ekrandaki harfi (A–D) sabit değildir. Kayıtlı cevaplar seçenek konumunu değil seçenek kimliğini tutar.
 - Çeldiriciler doğru cevapla benzer yapıdadır; “hepsi”, “hiçbiri” gibi eleyici seçenekler yoktur.
 - Soru ekranında ipucu, süre baskısı veya kısmi puanlama gösterilmez. Toplam skor ve geçen süre yalnızca Sorular haritasında görünür.
@@ -75,11 +77,11 @@ npm start            # http://127.0.0.1:4173 adresinde basit bir statik sunucu a
 ### Testler
 
 ```bash
-npm install          # yalnızca test bağımlılığı: happy-dom
-npm test             # Node'un yerleşik test koşucusuyla 27 birim, veri ve DOM testi
+npm install          # yalnızca test bağımlılığı: happy-dom (package-lock.json için npm ci da kullanılabilir)
+npm test             # Node'un yerleşik test koşucusuyla 76 birim, veri, DOM ve kanıt testi
 ```
 
-Testler şunları doğrular: puanlama, seçenek kimlikleri ve durum makinesi; bozuk kayıtların temizlenmesi; eski `v2` kayıtlarının algılanması; seçenek karıştırmanın deterministik bir permütasyon olması; 50 soru / 5 seviye bütünlüğü; yapılandırılmış soru şeması ve parça–seçenek hizası; cevap anahtarının eksiksizliği ve eski doğru seçeneklerle anlam eşliği; ipucu/başlık sızıntısı kontrolü; Türkçe metinlerde gereksiz vurgu sözcüklerinin bulunmaması; doğru cevabın uzunlukla öne çıkmaması; rehber paftalarının yalnızca `key.json` üzerinden referans alınması. DOM testleri; iki adımlı cevap kilitlemeyi, odak yönetimini, atlama ve erken bitirme onaylarını, boş sayılan soruları, seviye/durum filtrelerini, toplu aç–kapat etiketini, eski kayıt uyarısını ve atlasın yükleme hatası sonrası kilitli kalıp yeniden denenebilmesini kapsar.
+Testler şunları doğrular: puanlama, seçenek kimlikleri ve durum makinesi; bozuk kayıtların temizlenmesi; eski `v2` kayıtlarının algılanması; seçenek karıştırmanın deterministik bir permütasyon olması; 50 soru / 5 seviye bütünlüğü; yapılandırılmış soru şeması ve parça–seçenek hizası; cevap anahtarının eksiksizliği ve eski doğru seçeneklerle anlam eşliği; ipucu/başlık sızıntısı kontrolü; Türkçe metinlerde gereksiz vurgu sözcüklerinin bulunmaması; doğru cevabın uzunlukla öne çıkmaması; rehber paftalarının yalnızca `key.json` üzerinden referans alınması; kanıt galerisi verisinin şema, WebP boyut/bayt sınırları, kaynak bağlantıları, yetim dosya ve sızıntı kontrolleri. DOM testleri; iki adımlı cevap kilitlemeyi, odak yönetimini, atlama ve erken bitirme onaylarını, boş sayılan soruları, seviye/durum filtrelerini, toplu aç–kapat etiketini, eski kayıt uyarısını, atlasın yükleme hatası sonrası kilitli kalıp yeniden denenebilmesini; kanıt galerisi kartlarını, ışık kutusunu, tıklanınca yüklenen video oynatıcıyı ve önbellekten gelen bozuk görsel hatasını kapsar.
 
 ## Proje yapısı
 
@@ -91,17 +93,20 @@ Testler şunları doğrular: puanlama, seçenek kimlikleri ve durum makinesi; bo
 │   ├── exam.json               # Sorular + hizalanmış seçenekler (cevapsız)
 │   └── key.json                # Cevap kimlikleri, kısa cevaplar, kanıtlar, atlas künyeleri
 ├── docs/
+│   ├── EVIDENCE.md             # Kanıt galerisi bakımı, kaynak/atıf kuralları ve kapsam notları
 │   └── turkce-kilavuzu.md      # Türkçe soru yazımı ve yayın öncesi kontrol listesi
 ├── assets/
 │   ├── css/styles.css          # Tema, bileşenler, duyarlı düzen
 │   ├── js/
 │   │   ├── app.js              # Yönlendirme, görünümler, etkileşimler
+│   │   ├── evidence.js         # Fotoğraf/video kanıt galerisi, ışık kutusu ve tıklanınca yüklenen oynatıcı
 │   │   ├── store.js            # Durum, localStorage, puanlama, karıştırma
 │   │   ├── data.js             # Tembel JSON yükleme
 │   │   └── atlas.js            # Spoiler kapısı + tam ekran pafta görüntüleyici
+│   ├── evidence/               # Soru klasörlerine (qNN/) ayrılmış WebP kanıt görselleri ve posterleri
 │   ├── atlas/                  # Üç rehber paftası (Türkçe edisyon, WebP)
 │   └── img/                    # Favicon, OG görseli, bulanık kilitli yer tutucular
-├── tests/                      # Veri, durum, DOM ve atlas testleri + eski cevap eşliği fixture'ları
+├── tests/                      # Veri, durum, DOM, atlas ve kanıt testleri + eski cevap eşliği fixture'ları
 └── package.json
 ```
 
@@ -111,6 +116,7 @@ Testler şunları doğrular: puanlama, seçenek kimlikleri ve durum makinesi; bo
 - **Doğru cevap:** `data/key.json` → `answers["<id>"].correctId`, doğru seçeneğin `a`–`d` kimliğidir.
 - **Kısa cevap:** `answers["<id>"].answer`, doğru seçeneğin hücrelerini `parts` etiketleriyle aynı sırada yansıtır.
 - **Kanıt:** `answers["<id>"].evidence` dizisi.
+- **Kanıt galerisi (`media`):** `answers["<id>"].media` isteğe bağlı bir dizidir (1–4 öğe). Fotoğraflar `type: "photo"` (`src`, `thumb`, `width`, `height`, `visualKind`, `alt`), videolar `type: "video"` (`provider`, `videoId`, `title`, `channel`, `start`, `end`, `poster`, `posterWidth`, `posterHeight`, `embed`) alanlarını taşır; her öğede ortak `id`, `caption`, `credit`, `sourceLabel` ve `sourceUrl` bulunur. Yerel dosyalar `assets/evidence/qNN/` altında durur. Ayrıntılı şema, boyut sınırları, kaynak/atıf kuralları ve kapsam notları için [docs/EVIDENCE.md](docs/EVIDENCE.md) dosyasına bakın.
 - **Atlas:** `key.json` → `plates[]` ve ilgili soruda `answers["<id>"].plate` alanı.
 
 Değişiklikten sonra `npm test` çalıştırın. Seçeneklerin sırasını değiştirmek yerine kimlikleri ve `correctId` değerini birlikte güncelleyin.
@@ -133,4 +139,4 @@ Site, çerez kullanmayan Cloudflare Web Analytics ile ölçülür. `index.html` 
 - Sorular, cevap anahtarı ve bölüm kanıtları, "Adını Feriha Koydum Deep Trivia" dosyasındaki 50 soruluk sınav bankasından Türkçeye uyarlanmıştır.
 - Sorular 2026 Aralık'ta daha kısa ve açık Türkçe için yeniden düzenlenmiş; her sorunun doğru seçeneği önceki sürümle eşleşecek şekilde korunmuştur.
 - Rehber paftaları, aynı dosyadaki üç görselin (bina kesiti, yapım/yayın kronolojisi, küresel yayın atlası) Türkçe edisyonudur.
-- Dizi ve karakterler ilgili yapımcı ve hak sahiplerine aittir.
+- Dizi, karakterler, fotoğraf ve video kanıtları ilgili yapımcı ve hak sahiplerine aittir; kanıt künyeleri ve kaynak bağlantıları `data/key.json` içinde tutulur. Bakım, atıf ve kaldırma talepleri için [docs/EVIDENCE.md](docs/EVIDENCE.md) dosyasına bakın.
